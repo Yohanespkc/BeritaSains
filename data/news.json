@@ -1,7 +1,119 @@
 {
-  "last_updated": "2026-11-29T06:24:04.327455+00:00",
-  "total_articles": 169,
+  "last_updated": "2026-11-30T07:04:45.767555+00:00",
+  "total_articles": 173,
   "articles": [
+    {
+      "title": "Konvergensi Genomik, Patologi, dan AI Ubah Wajah Pengobatan Kanker Presisi",
+      "original_title": "Genomics, pathology and AI converge to redefine precision oncology",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEhIZUxSbEU2clRIZkJjOWJNSnpuMVJXNk5MeWRGV1ZRc1AtZkJKRENlSDF5eUdwb3dUazNlYlFjUDREeE9vWWY1VU5WV0xXWGlSbjdFVmJXSFhuTEhDRkl4XzctMHFsTDlqeTc1LVIzeWZZN182bmg2MXVkUnVqVXlCRmFBWnBSMWE1MHZjRDl3dVZUX3JiTC1OZFNOZEw0MVkwbGhfYmRLR0k?oc=5",
+      "source": "BioSpace",
+      "published_date": "2026-11-30",
+      "summary": "Penggabungan analisis genomik, patologi digital, dan kecerdasan buatan membuka era baru dalam perawatan kanker yang lebih terpersonalisasi. Pendekatan terpadu ini memungkinkan dokter mengidentifikasi varian genetik spesifik dan memprediksi respons terapi pasien secara lebih akurat. Hal ini menjadi langkah besar menuju efektivitas pengobatan kanker yang lebih tinggi dengan efek samping minimal.",
+      "takeaways": [
+        "Integrasi genomik dan AI mempercepat penemuan biomarker kanker spesifik.",
+        "Diagnosis patologi berbasis AI meningkatkan akurasi dan kecepatan analisis jaringan medis.",
+        "Onkologi presisi memungkinkan terapi medis disesuaikan secara personal bagi setiap pasien."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Uji Realita Penemuan Obat Berbasis AI Melalui Kompetisi Global",
+      "original_title": "Competitions Give AI Drug Discovery a Reality Check",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5",
+      "source": "The Scientist",
+      "published_date": "2026-11-30",
+      "summary": "Kompetisi sains terbuka kini menjadi tolok ukur nyata untuk menguji sejauh mana model AI dapat membantu penemuan obat baru. Meskipun AI mampu mempercepat prediksi struktur molekul, validasi laboratorium tetap menjadi tahap kritis yang menentukan. Evaluasi objektif ini membantu memilah metode komputasi yang benar-benar efektif di dunia medis nyata.",
+      "takeaways": [
+        "Kompetisi sains mengungkap kesenjangan antara prediksi simulasi AI dan hasil laboratorium riil.",
+        "Validasi eksperimental tetap menjadi kunci penting dalam pengembangan obat berbasis AI.",
+        "Evaluasi transparan membantu memfokuskan riset pada algoritma yang paling tepercaya."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Model AI Mampu Prediksi Risiko Penyakit Hanya dari Bentuk Tubuh Pasien",
+      "original_title": "AI model predicts disease risk using only a patient’s body shape",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeElPYzVHNjltcGNEYkZpVWNFZU5PWGRCZ19FMm1jSGNqVlFRR0hSTjliVHpOZWplT0JGQUFnbTY5TjNEQm95VVNMcUR0c0E2QjZwU2taUGFibDAxUlpsLXE3TVU0Y2IyTU85Y2pKSmVnc1Z6cFRWUUpYWnhiR3NTS3IzRFVQeUF1Sk1IRWxRamYxdjZ3ZmxhMmttcTVvXzl0S1NJdU5CVEc0a2hhWE55WVBUV2IxblNzblJMOXQzZw?oc=5",
+      "source": "Radiology Business",
+      "published_date": "2026-11-30",
+      "summary": "Para peneliti telah mengembangkan model kecerdasan buatan yang mampu mengestimasi risiko berbagai penyakit kronis hanya dengan menganalisis citra bentuk tubuh pasien. Teknologi ini memanfaatkan pembelajaran mendalam untuk menemukan pola pemetaan anatomis yang berkorelasi dengan kondisi kesehatan tertentu. Pendekatan non-invasif ini berpotensi menjadi alat pemindaian awal yang cepat dan terjangkau di fasilitas kesehatan.",
+      "takeaways": [
+        "AI memanfaatkan analisis citra bentuk tubuh untuk memprediksi potensi risiko penyakit kronis.",
+        "Metode skrining non-invasif ini dapat mempermudah deteksi dini kesehatan masyarakat.",
+        "Pola anatomis luar kini dapat dihubungkan dengan risiko penyakit internal secara akurat."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Setelah Mengguncang Dunia Matematika, Bisakah AI Mengubah Fisika?",
+      "original_title": "A.I. Has Upended Math. Is Physics Next?",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5",
+      "source": "The New York Times",
+      "published_date": "2026-11-30",
+      "summary": "Keberhasilan AI dalam memecahkan teorem matematika rumit memicu diskusi mendalam tentang peran teknologi ini dalam ilmu fisika dasar. Para fisikawan mulai menggunakan algoritma AI untuk merumuskan hipotesis baru dan menganalisis fenomena kuantum yang kompleks. Transisi ini menandai pergeseran paradigma di mana AI bukan sekadar alat komputasi, melainkan mitra dalam penemuan ilmiah.",
+      "takeaways": [
+        "Kecerdasan buatan mulai membantu fisikawan merumuskan teori dan simulasi kuantum kompleks.",
+        "Eksplorasi matematika berbasis AI membuka jalan bagi terobosan baru dalam fisika teoritis.",
+        "Peran AI bertransformasi dari alat analisis data menjadi agen penemuan ilmiah mandiri."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Google Ungkap Kemampuan Self-Improvement Jadi Pendorong Utama Kemajuan AI",
+      "original_title": "Google Says Self-Improvement Driving AI Advances",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzJVN1VuNHhxM3ZzUEloTVVabmpjNG1FU0hiekFMVWxpSjVrV0hJMjhkaGdBVkZkYzVyeERNeE9ZX09lMkNZVXg3T1dTOHJmVzhRLURrc21fb1JUMWFBOWhXSi1SN2V5aktiNkZJNlRtODNTS1NtLTFPOU81SUJVeTVwWld3blMtdGU1Y1dLNVVSZGlfaE8xRm91VHp5cHpPd0ZUdVlCdm1UQQ?oc=5",
+      "source": "PYMNTS.com",
+      "published_date": "2026-11-30",
+      "summary": "Google mengemukakan bahwa proses di mana model AI dapat mengevaluasi dan memperbaiki kinerjanya sendiri menjadi kunci akselerasi kecerdasan buatan generasi berikutnya. Teknik pembelajaran mandiri ini meminimalkan ketergantungan pada anotasidata manual oleh manusia. Hasilnya adalah pengembangan model yang lebih adaptif, efisien, dan mampu menyelesaikan tugas penalaran tingkat tinggi.",
+      "takeaways": [
+        "Kemampuan perbaikan mandiri (self-improvement) mengurangi ketergantungan AI pada intervensi manusia.",
+        "Proses iteratif otomatis mempercepat pengembangan algoritma penalaran kompleks.",
+        "Teknologi ini membuka jalan menuju sistem AI yang lebih mandiri dan hemat sumber daya."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Anthropic Incar Pusat Data AI Terbesar di Asia yang Berada di Korea Selatan",
+      "original_title": "Anthropic zeroes in on Asia’s largest AI data center in South Korea",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5",
+      "source": "KED Global",
+      "published_date": "2026-11-30",
+      "summary": "Perusahaan pengembang AI Anthropic menargetkan kerja sama dengan pusat data AI terbesar di Asia yang berlokasi di Korea Selatan untuk memperluas infrastruktur komputasinya. Langkah strategis ini bertujuan mendukung kebutuhan pemrosesan data yang melonjak seiring adopsi AI di wilayah Asia-Pasifik. Kemitraan ini memperkuat posisi Korea Selatan sebagai hub infrastruktur komputasi global.",
+      "takeaways": [
+        "Ekspansi Anthropic ke Korea Selatan menyoroti pentingnya infrastruktur data regional di Asia.",
+        "Pusat data berkapasitas tinggi menjadi fondasi vital untuk pengoperasian model AI generasi baru.",
+        "Korea Selatan semakin mengukuhkan posisinya sebagai hub teknologi komputasi awan global."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Tata Kelola AI di PBB: Mampukah Regulasi Global Mengimbangi Perkembangan AI?",
+      "original_title": "Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGlVbVdZb3BtMUVCUldpZ0pSOVN4czFDeWIyeXBmTTJvOUtqYXVfcXJDSnBWbHptZGg0aDQ4Qk0wOG5kZ29nMU5PcFhRelozZmpjeFBrUFJYazBjVlRCblpjcnRhUGE5V2NwTjdBSkJfZDQ1QzNSTGpMbVp4eUpLQ29zS3BpNHR4blhlSTVpaFloRm5MSUVJVkJJTkVwY2lhbE5sd2dDZWU0SGV1SEpROU14SkVEanJTQnc?oc=5",
+      "source": "Inter Press Service",
+      "published_date": "2026-11-30",
+      "summary": "Perserikatan Bangsa-Bangsa (PBB) menyoroti urgensi pembentukan kerangka kerja regulasi internasional untuk mengendalikan pesatnya perkembangan kecerdasan buatan. Tantangan utama yang dihadapi adalah menyelaraskan aturan global tanpa menghambat inovasi teknologi yang bermanfaat. Langkah ini krusial untuk mencegah risiko eksistensial dan penyalahgunaan AI di tingkat global.",
+      "takeaways": [
+        "PBB mendorong pembentukan regulasi internasional untuk memitigasi risiko keamanan AI global.",
+        "Tantangan utama adalah menciptakan pedoman etis yang tidak membatasi potensi positif teknologi.",
+        "Kerja sama lintas negara diperlukan untuk memastikan tata kelola AI yang inklusif dan adil."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Arsitektur Jaringan Listrik dan Tata Kelola Data Batasi Model Prediksi AI",
+      "original_title": "National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNklTUnpJSXZ6SHR6YzNHZ3hkanN6MC1HVU5DZHpzcFdSb3ZZVURoRlc2LWxJVkJZNEp0bFFXcDVpRnJiOXNzOFdZUWJFRkJaRE14SVVxMDh0MlpPanlLSjVQT2Z2LTNEZzViQ1VVVk1KU3gwMWViWUp6WVczLUZUdmZWbXpWbHFqRDBIVmwzSnBiNTlBUW9DcldGY2lEWEZIeGtKcU9oTy1ERjJJd2JmOXNySEZmaEhJeGNmR2RWSTBkTkYwYXdITkxJODRaQQ?oc=5",
+      "source": "Bioengineer.org",
+      "published_date": "2026-11-30",
+      "summary": "Studi terbaru menunjukkan bahwa efektivitas model AI dalam memprediksi konsumsi listrik sangat bergantung pada arsitektur jaringan nasional dan kualitas tata kelola data. Keterbatasan infrastruktur fisik dan fragmentasi data dapat mengurangi akurasi estimasi energi yang dihasilkan oleh sistem AI. Penelitian ini menekankan pentingnya modernisasi jaringan dan integrasi data secara holistik.",
+      "takeaways": [
+        "Akurasi prediksi AI terhadap kebutuhan energi sangat terikat pada tata kelola data dan infrastruktur fisik.",
+        "Modernisasi jaringan listrik diperlukan agar integrasi solusi pintar AI beroperasi optimal.",
+        "Standardisasi data energi menjadi faktor penentu suksesnya efisiensi manajemen daya."
+      ],
+      "category": "Sains & Teknologi"
+    },
     {
       "title": "Kecerdasan Buatan dan Hak Asasi Manusia: Menjaga Martabat Manusia di Era AI",
       "original_title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
@@ -83,6 +195,34 @@
         "Physical AI menggabungkan pemrosesan sensorik kompleks dengan logika keputusan.",
         "Mesin kini mampu merespons lingkungan fisik dengan tingkat presisi layaknya manusia.",
         "Mendorong lompatan besar dalam pembuatan robot pelayan dan robot manufaktur."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Dunia Matematika Beradaptasi di Tengah Gelombang Solusi Teorema Berbasis AI",
+      "original_title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
+      "source": "The Guardian",
+      "published_date": "2026-11-29",
+      "summary": "Kemampuan AI dalam menyelesaikan masalah matematika yang belum terpecahkan selama puluhan tahun memicu reaksi campuran dari para ilmuwan. Sementara sebagian merayakan efisiensi baru ini, yang lain mempertanyakan peran intuisi manusia dalam pembuktian ilmiah murni. Fenomena ini memaksa komunitas akademis meredefinisi arti penemuan dan pemahaman dalam sains dasar.",
+      "takeaways": [
+        "Solusi AI terhadap masalah matematika lama memicu debat filosofis tentang peran intuisi manusia.",
+        "Komunitas akademis berupaya mengintegrasikan AI tanpa mengabaikan pemahaman konsep murni.",
+        "Kolaborasi antara kecerdasan manusia dan AI mengubah standar pembuktian teoretis."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Kesenjangan AI AS-Tiongkok Berpotensi Melebar Akibat Pembatasan Akses Chip",
+      "original_title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
+      "source": "CNBC",
+      "published_date": "2026-11-29",
+      "summary": "Kebijakan pengetatan ekspor semikonduktor canggih oleh pemerintah Amerika Serikat diperkirakan akan memperlebar jurang kemampuan AI antara AS dan Tiongkok. Pembatasan ini menyulitkan perusahaan teknologi Tiongkok untuk melatih model bahasa besar yang membutuhkan daya komputasi tinggi. Situasi geopolitik ini memicu dorongan kuat bagi Tiongkok untuk mempercepat kemandirian teknologi dalam negeri.",
+      "takeaways": [
+        "Pembatasan akses chip canggih menghambat akselerasi pelatihan model AI skala besar di Tiongkok.",
+        "Persaingan geopolitik mempertegas peran vital rantai pasok semikonduktor global.",
+        "Tekanan ekspor mendorong pengembangan inovasi arsitektur komputasi alternatif."
       ],
       "category": "Artificial Intelligence"
     },
@@ -2283,90 +2423,6 @@
         "Ketegangan terus berlangsung antara tuntutan efisiensi biaya produksi dan nilai otentisitas karya seni."
       ],
       "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Sam Altman Kritik Penggunaan Model AI Lokal di Rumah, Picu Perdebatan Hak Komputasi Mandiri",
-      "original_title": "Sam Altman Absolutely Hates the Idea of People Running Their Own AI Models at Home, Argues They Shouldn't Own Computers",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkZ6TklhOVUtME5HbWptQ2lRZ093djBXay1aMVZqa1U2WFQ0RC1FcFl0TmVHNEoyRWVacVdseUJHajFvX3pSbFBCNjEyZU1TNjUxbkJITUdCS1cxenFzNVVCektvV0dvWC1ZZDZTOU9nRVVsZHNwWWVXTllEQXBndE16X1gxal9Nb05EajNScU0?oc=5",
-      "source": "Futurism",
-      "published_date": "2026-10-30",
-      "summary": "CEO OpenAI, Sam Altman, menyuarakan kekhawatiran terkait tren pengguna yang menjalankan model AI secara independen di perangkat pribadi mereka. Pernyataan ini memicu kontroversi luas di kalangan komunitas open-source dan aktivis hak digital yang memperjuangkan privasi serta kebebasan komputasi lokal. Perdebatan ini mempertegas persaingan mendasar antara ekosistem AI cloud terpusat dan model mandiri yang terdesentralisasi.",
-      "takeaways": [
-        "Sam Altman menyoroti risiko keamanan dan kendali jika model AI dijalankan secara mandiri oleh publik.",
-        "Komunitas open-source menilai pandangan tersebut sebagai ancaman terhadap kebebasan komputasi dan privasi data.",
-        "Perselisihan ini mempertegas ketegangan antara model AI terpusat milik korporasi dan model AI terdesentralisasi."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Rumah Sakit Methodist Manfaatkan AI untuk Deteksi Dini Penyakit Katup Jantung Parah",
-      "original_title": "Methodist uses AI to flag severe heart valve cases sooner",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbGF1cmhRUzJGRHZfVC1tT2xvMHRudWgwSzVadXloNVk4bjEzR1VfVVB2bGNFUUZoT3hFa0VfdExNc0pXVTZpcFFQZFFRVGxlcG5ieThBZ1VmWXh5QmRwUzNjSUVKaXYzcTlPclVMeVZFUjhXSGdvdGVub1Vrb0VyLUg2R0VYZEJJdTU0SXFrSTjSAaQBQVVfeXFMT3ZCQmpFNkhkbWJNRXFqYVhfSmhCbm40TUFwRjVkUm5QWnM1Njd5Z2diY2JEVVhsNnFna250M2J6Zi1wczJadkRoeHd5WGxVSGlTMUlZWXFDSjZfalJMaWdEUHVlbzZZcGFrVUNhM3d4TV8zVVdtOHR2anRXTWZSa1pBNUw3XzBudURFdjNTOGV4dmRKX3Z4SWZaVlBvOEhJYmhkenM?oc=5",
-      "source": "WOWT",
-      "published_date": "2026-10-30",
-      "summary": "Jaringan rumah sakit Methodist mulai menerapkan kecerdasan buatan untuk mendeteksi indikasi awal penyakit katup jantung secara cepat dan akurat. Algoritma AI ini mampu mengevaluasi data medis pasien guna menandai kasus-kasus berisiko tinggi sebelum gejalanya makin memburuk. Penerapan teknologi ini terbukti mempercepat penanganan medis kritis dan menyelamatkan nyawa pasien.",
-      "takeaways": [
-        "AI mampu menganalisis pola medis halus untuk mendeteksi kerusakan katup jantung lebih awal dari metode standar.",
-        "Intervensi medis lebih cepat berpotensi meningkatkan angka harapan hidup pasien secara signifikan.",
-        "Penggunaan AI klinis membantu mengurangi beban kerja dokter dan mempercepat proses diagnosis rumah sakit."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "UU Keselamatan AI Disahkan: Fitur Chatbot Berbahaya Bagi Anak Resmi Dilarang",
-      "original_title": "Senator Kristen Gonzalez Bans Unsafe Chatbot Feature for Minors, Leading AI Safety Bill Signed Into Law",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUx PbTF0SVdxTlFmUGhlQ2pXMFlYeTJsb2t2UUMwTlBuNkw4aUQxXzZ4bHRJRmpfYWszTHlOVUhObTlkdGFfTTNBckxwSzdLeGpDUXVYallrN0pOLVZReGNrNVdpQ3FBZGl6Q2t2NGVPTEs2bXAtZ09ZU0o5SzZmZGExRjgyQ3A2WXdjaVBtMk5hc3pfZVhOTXhDd1pZalpkdzlnZkJmMm9TY3YxdjZHWHdQOVhtMHY2TG4wcE9UR1lYRDg?oc=5",
-      "source": "The New York State Senate (.gov)",
-      "published_date": "2026-10-30",
-      "summary": "Rancangan Undang-Undang Keselamatan AI yang dipelopori Senator Kristen Gonzalez resmi disahkan menjadi hukum, melarang fitur chatbot AI yang berisiko bagi anak di bawah umur. Regulasi ini dirancang untuk melindungi kesehatan mental dan privasi anak dari potensi manipulasi psikologis oleh kecerdasan buatan. Pengesahan hukum ini menjadi tonggak penting dalam pembentukan standar perlindungan konsumen di sektor AI.",
-      "takeaways": [
-        "Hukum baru melarang pengembang AI menyertakan fitur chatbot yang tidak aman bagi pengguna di bawah umur.",
-        "Fokus utama regulasi adalah pencegahan manipulasi emosional serta perlindungan data pribadi anak.",
-        "Langkah regulasi New York ini diprediksi akan menjadi acuan bagi pembuatan UU keselamatan AI di daerah lain."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Musk dan Zuckerberg Kompak Ubah Istilah AI Menjadi 'Super Intelligence' dalam Laporan Keuangan",
-      "original_title": "Musk and Zuckerberg echo Trump's push to rebrand AI as 'super intelligence' on earnings calls. Others do not",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZXZlRGxMZ3BzTFB6M2kxdWMtZDNTQUZqRmRSRTVUTnN5OUxycXdjSFNveEEwR3ZNVnFqZzlsVWhQbVB6emVRT29mUEhyd0g1am1zb1VGTTFGeXItRklfUVphc19JcTlsVFNWWmxhaHQzcUQxMkRXUFNNMW9ObFhFbER3VUg5UmxZSWthbUo4MVF2akIxcUQwZWNXUEoxU1IxSnVkNm5B0gGrAUFVX3lxTE1OR0kySFBiZEQ4eTZPTDR2MEpmMXlVbmVqVVFGbWpBTXBWM252d2wtWFRBYUE3M3dvWHloWHF5bU9penBtQkVkYXVFaTRSb0dtaTdQSTEzT2dtcUJyaktfYk55VU5aT0VSVFRSYlZVWF9oLU5yUDFfb1ZoUW0yVXk1elpWQnU2NTR0Y2E2MnBQWTFjYlN1cERNOUdiQU9Gc0thdkpMYWFMOWlRYw?oc=5",
-      "source": "CNBC",
-      "published_date": "2026-10-30",
-      "summary": "Para pemimpin raksasa teknologi seperti Elon Musk dan Mark Zuckerberg mulai mengadopsi istilah 'Super Intelligence' dalam sesi laporan keuangan mereka kepada investor. Langkah pengubahan branding ini bertujuan untuk membentuk narasi pasar tentang lompatan kemampuan AI generasi berikutnya. Meskipun demikian, sebagian perusahaan teknologi lain memilih tetap menggunakan terminologi standar karena menilai klaim tersebut terlalu berlebihan.",
-      "takeaways": [
-        "Pimpinan Big Tech mulai mengganti istilah AI menjadi 'super intelligence' dalam komunikasi pasar modal.",
-        "Strategi dorongan branding ini bertujuan memikat antusiasme investor terhadap prospek teknologi masa depan.",
-        "Sebagian pelaku industri memilih bersikap skeptis dan menghindari penggunaan istilah yang hiperbolis."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Aksi Jual Saham AI Picu Kekhawatiran Melambatnya Pertumbuhan Finansial Raksasa Teknologi",
-      "original_title": "AI stock selloffs fuel fears Big Tech’s best quarters are over",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTURmZTNlejNMcUxUZFJlZm9WY2t5VVpyOU5XdHNFWmx5ajRKSkxJTmRILWR0ZUVyT2RTdVFESGV5NTJmbC1QMkNHdVh4LVFpQkNoQVllLWlLQnNoSDliaWNQTUJaeDZPMVgtdUp0QnVLLVNyTWVNUDVPelVUOURvM1Nfd2Q0eUtKNmdJR3J5aHVWcnJvOV9pbV81MUpjQk5GdVplNXlLT0YxSHZuUjBCZjVLeFJINHdXS0U0?oc=5",
-      "source": "Los Angeles Times",
-      "published_date": "2026-10-30",
-      "summary": "Gelombang aksi jual saham di sektor kecerdasan buatan memicu kekhawatiran bahwa masa keemasan pertumbuhan pendapatan Big Tech mulai memuncak. Para investor mulai mempertanyakan besarnya belanja modal infrastruktur AI yang belum sebanding dengan peningkatan laba bersih nyata. Fenomena ini menandai perubahan sikap pasar yang kini lebih menuntut bukti profitabilitas ketimbang narasi optimisme.",
-      "takeaways": [
-        "Pasar merespons negatif besarnya belanja modal AI yang belum menghasilkan imbal hasil keuangan setimpal.",
-        "Kekhawatiran investor meningkat terkait potensi melambatnya margin keuntungan perusahaan teknologi utama.",
-        "Fokus industri bergeser dari ekspansi infrastruktur masif menuju monetisasi nyata produk AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Gugatan Hukum Terhadap Alat Perekam AI Medis Atas Dugaan Pelanggaran Privasi Pasien",
-      "original_title": "Lawsuit: AI recording tool used by AHN, Highmark violates patient rights",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFJBdXRuMVlJMTdoWGc5blc2d0sweC1wOUdLNldwa0Yxc1VvODVqdFRncnh0RWN2RGF0Q0U1MmxfYTB6cXNacWdfS1FRSzMwQWlXQ3JBWVlOT1hnWXFXWUo2am5lcGxqd3h5bmFkd1loTzVDOEpNbmJBeDBrclQ4RVRnYklXbzhSa0hkQ0IySzZzZkFzaW9TeWM2cGsweFExSkExSUhNWVBnQlJC?oc=5",
-      "source": "TribLIVE.com",
-      "published_date": "2026-10-30",
-      "summary": "Sebuah gugatan hukum resmi diajukan terhadap penyedia layanan kesehatan atas penggunaan perangkat perekam dan transkripsi AI yang diduga melanggar privasi pasien. Gugatan tersebut menuduh bahwa percakapan medis sensitif direkam dan diolah tanpa persetujuan eksplisit dari pihak pasien. Kasus ini mendesak perlunya regulasi etika dan kepatuhan hukum yang jauh lebih ketat dalam integrasi AI medis.",
-      "takeaways": [
-        "Penggunaan alat perekam AI di rumah sakit memicu perselisihan hukum terkait hak privasi dan persetujuan pasien.",
-        "Kerahasiaan data medis menjadi isu krusial saat diolah oleh perangkat lunak AI pihak ketiga.",
-        "Gugatan ini diperkirakan akan memperketat standar tata kelola privasi data dalam teknologi kesehatan."
-      ],
-      "category": "Artificial Intelligence"
     }
   ]
 }
