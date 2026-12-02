@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-01T15:03:28.375809+00:00",
-  "total_articles": 169,
+  "last_updated": "2026-12-02T20:45:17.493519+00:00",
+  "total_articles": 164,
   "articles": [
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
       "url": "https://example.com/ai-china-model",
       "source": "LinkedIn News",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
       "takeaways": [
         "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
@@ -21,7 +21,7 @@
       "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
       "url": "https://example.com/crispr-approval",
       "source": "Nature Biotechnology",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
       "takeaways": [
         "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
@@ -35,7 +35,7 @@
       "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
       "url": "https://example.com/hybrid-brain",
       "source": "Science Daily",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
       "takeaways": [
         "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
@@ -49,7 +49,7 @@
       "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
       "url": "https://example.com/gemini-pro-update",
       "source": "TechCrunch",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
       "takeaways": [
         "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
@@ -63,7 +63,7 @@
       "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
       "url": "https://example.com/rice-genome",
       "source": "Genomics Journal",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
       "takeaways": [
         "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
@@ -77,7 +77,7 @@
       "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
       "url": "https://example.com/quantum-success",
       "source": "MIT Technology Review",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
       "takeaways": [
         "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
@@ -91,7 +91,7 @@
       "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
       "url": "https://example.com/ai-lung-cancer",
       "source": "The Lancet Digital Health",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
       "takeaways": [
         "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
@@ -105,7 +105,7 @@
       "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
       "url": "https://example.com/ancient-dna-america",
       "source": "Science Magazine",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
       "takeaways": [
         "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
@@ -119,7 +119,7 @@
       "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
       "url": "https://example.com/sodium-battery",
       "source": "Bloomberg Green",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
       "takeaways": [
         "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
@@ -133,7 +133,7 @@
       "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
       "url": "https://example.com/music-llm",
       "source": "Wired",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
       "takeaways": [
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
@@ -2295,76 +2295,6 @@
         "HD Hyundai dan Palantir berkolaborasi mengintegrasikan kecerdasan buatan dalam industri alat berat.",
         "Penerapan Physical AI difokuskan untuk efisiensi galangan kapal dan operasional manufaktur.",
         "Sektor industri berat terus bertransformasi menuju otomatisasi berbasis pemrosesan data AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Microsoft Patenkan Teknologi AI yang Mampu Mengubah Kata-Kata Pembicara Secara Real-Time",
-      "original_title": "Microsoft Patents an AI That Can Literally Put Words in People’s Mouths in Real Time",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS2hoMWw5c2MwUVlFbUxRYVhLLUhvT2pZQXVPMnJPUWVyZU52R2FWbE5ZdENMQTU4dHlQSmVJVHE5WTR3VFlIeE14M3VxOW5OVm5SYlFCeG9vb09ZNHBKMUc2TUtUS3ZMc3p4RkVLUFN4NnpMOHhoRDdMcTBlNFlxWS04dk1Gc3BJdEFNNkgwWkNmS0E?oc=5",
-      "source": "Futurism",
-      "published_date": "2026-11-01",
-      "summary": "Microsoft resmi mematenkan sistem kecerdasan buatan baru yang dapat memanipulasi ucapan seseorang secara langsung saat mereka berbicara. Teknologi ini mampu mensintesis audio dan menyesuaikan gerakan bibir secara akurat dalam waktu nyata. Hal ini memicu kekhawatiran baru terkait potensi penyalahgunaan deepfake dan etika manipulasi media digital.",
-      "takeaways": [
-        "Microsoft memperoleh paten untuk manipulasi audio dan visual pembicara secara real-time.",
-        "Teknologi ini mempermudah dubbing otomatis namun meningkatkan risiko disinformasi.",
-        "Para ahli menekankan perlunya regulasi ketat terkait penggunaan teknologi manipulasi suara."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "OpenAI Pangkas Target Pendanaan Sebesar $10 Miliar di Tengah Kekhawatiran Investor",
-      "original_title": "OpenAI Cuts Funding Target by $10 Billion as Investor Jitters Shake AI Markets",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFlfRFRVcWY1U2JQWW1wSEpaSEE0NDVYLVRvb21mdnpGRzdnbkh0eW9HSGkxNXhWNkVwX1J1RURXR1QtVG5rTnYyQTY0aEdzN1ZmeVZ1MEt5ZVFXMldQbTh1VEh2OWJQN3dsUTBleUdROTVQaVU5ZzJ5MUI1V0o1Vy1nR1hsanZXN3U2a1BrbzNFZ3RfbDQ0M1ljYllrNzFrOXpUWVZ0Vi1HYnA0N3hqTC1Qb0x5UjJiRzQzampJV3lReFk1VGtsVktfdERWcWNN?oc=5",
-      "source": "PYMNTS.com",
-      "published_date": "2026-11-01",
-      "summary": "OpenAI dilaporkan memotong target penggalangan dananya sebesar 10 miliar dolar AS akibat kecemasan pasar atas valuasi AI yang melonjak. Investor mulai bersikap lebih hati-hati terhadap waktu pengembalian modal pada proyek AI bernilai fantastis. Langkah ini menandai perubahan dinamika investasi teknologi kecerdasan buatan global.",
-      "takeaways": [
-        "OpenAI menyesuaikan ekspektasi pendanaan akibat sikap investor yang semakin selektif.",
-        "Kekhawatiran tentang gelembung investasi AI mempengaruhi keputusan modal ventura.",
-        "Perusahaan pengembang AI dituntut menunjukkan skema profitabilitas yang lebih jelas."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Produsen Robot Cina Alihkan Fokus ke Pengembangan Otak Kecerdasan Buatan",
-      "original_title": "China's robot makers have mastered the moves. Now comes the race for brains",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmlUM050M0RzRW9uN2VCN1k4cFZFM1VrVjBnQU0ycHo0U3JLUExLOE9CNUlnS29IMGd5U2oweXE3Y0lTakNLQmgwYlNBU3VsdzJCa2h2MFV2SnVSckVlcnRQMnp4V2FGNVVUTTF3WjJJa1BlaHR3M3c2XzJkU3pDeGl2OGdxWllMOWtZR044d18tZFFWYjlDbEJuOEJCajhENEJHRG50aWdLcTk4S3c?oc=5",
-      "source": "Reuters",
-      "published_date": "2026-11-01",
-      "summary": "Setelah berhasil menguasai pergerakan mekanis robot humanoid, para produsen robot di Cina kini berlomba-lomba mengembangkan perangkat lunak AI sebagai 'otak' robot. Persaingan bergeser ke integrasi kecerdasan artifisial fisik yang mampu beradaptasi dengan lingkungan kompleks secara mandiri. Langkah ini krusial untuk komersialisasi robotika di ranah industri maupun domestik.",
-      "takeaways": [
-        "Fokus industri robotika Cina bergeser dari kecanggihan perangkat keras ke kecerdasan perangkat lunak.",
-        "Pengembangan 'Physical AI' menjadi kunci utama untuk pengoperasian robot mandiri.",
-        "Cina berambisi memimpin pasar global dalam penerapan robot humanoid bernavigasi canggih."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Studi Radiologi Diagnostik: Membandingkan Akurasi Antara AI dan Dokter Spesialis",
-      "original_title": "Artificial Intelligence Versus Human Interpretation in Diagnostic Radiology: A Systematic Review of Diagnostic Accuracy and Operational Efficiency",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPXzRWdm1ncnFCckFlWUh2dUllbTFaeXJEYzUxcEl1VkJWSXo3Rk1kZ1daQU9xUWp5Y2dySzdqSDh2bGJEVzJfdTd4N0pzcFF3dHAySzJYTTh4MUtDNnRDRnhFaXZnMVFtYUxOenJUQzN3ejlMU19sTExQQk8wT2xsMUM2SzVCcHVCWG1ZZXM0MGJ5d3F3bFZGZmV5WTBQbWM3RUFzWHQ1UzNDcUtQRTZ6c1phbmNHRTA0WDV0cS0tMVVTb19SUXpLTmpCZWpzc0NLcW9qRnhoSldoYmV0YTZGYll0bUFUb2puX0VuQ2pobFowNzE5a0VSWktKTGhVVjhKSk02aG16UjlhTGw0c1kyM3dR?oc=5",
-      "source": "Cureus",
-      "published_date": "2026-11-01",
-      "summary": "Tinjauan sistematis terbaru membandingkan performa kecerdasan buatan dengan interpretasi manusia dalam bidang radiologi diagnostik. Hasil studi menunjukkan bahwa AI menawarkan efisiensi operasional yang sangat tinggi dan akurasi setara dalam pemindaian rutin. Kendati demikian, kolaborasi antara AI dan dokter manusia tetap menjadi standar terbaik untuk meminimalkan kesalahan diagnosis.",
-      "takeaways": [
-        "AI mampu meningkatkan efisiensi dan kecepatan pemindaian citra medis secara signifikan.",
-        "Tingkat akurasi AI bersaing ketat dengan radiolog manusia pada berbagai pemindaian standar.",
-        "Pendekatan hibrida (kolaborasi AI dan ahli medis) direkomendasikan untuk hasil diagnostik paling optimal."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Riset Universitas Iowa: Memanfaatkan AI untuk Melindungi Jaringan Listrik dan Infrastruktur Vital",
-      "original_title": "Iowa State University professor gives lecture on AI’s potential to protect power grids, infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONnZYVVd3bDFBR0s0aElUQmU5RDNKbjYyUklJb2NPMHlDYjNRTjBtYlMxaC1fZ0ludVIwOE4wMDZUQ0hIazItb0ZHUDZuRUQ2YzlqZ29EZHJZdTVZS2MzOWJDYUJGYlJvM0x5VEdBdGRUMnJhbjVvRVVld25YSU10bk5LN0xJeHBVZHVCMi1XQm5XZ1Q4NmtNaGFlSi1abVJkd2xQazNNeXJuYkQtZTBsUTg3ODNvcHZLTXZqVTQxMEszSFNCXzV3cjVuWEtGQnBNNjdHZVFEcjhQU2o2a3gtZjZSQXQ4c2JmTWYtVWI2VjZHaFI3eDhjVFp1eXRSZVdWZHpPdTJjRzc3OWNWcWVZTlVpVHJaZlVVTGpZdm5ua3BCV2Z6N2dMZU1NdEprdDNfYXc?oc=5",
-      "source": "The Daily Collegian",
-      "published_date": "2026-11-01",
-      "summary": "Profesor dari Iowa State University memaparkan potensi kecerdasan buatan dalam mendeteksi dan memprediksi gangguan pada jaringan listrik serta infrastruktur publik vital. Algoritma AI dapat memantau beban daya secara real-time dan mencegah kegagalan sistem sebelum pemadaman luas terjadi. Penggunaan teknologi ini krusial untuk menjaga ketahanan nasional dari ancaman siber dan cuaca ekstrem.",
-      "takeaways": [
-        "Kecerdasan buatan dapat memprediksi potensi kegagalan sistem pada jaringan listrik secara proaktif.",
-        "Penggunaan AI memperkuat ketahanan infrastruktur fisik terhadap serangan siber dan cuaca buruk.",
-        "Otomatisasi pemantauan daya mendukung stabilitas pasokan energi bagi masyarakat luas."
       ],
       "category": "Artificial Intelligence"
     }
