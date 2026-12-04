@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-02T20:45:17.493519+00:00",
-  "total_articles": 164,
+  "last_updated": "2026-12-04T00:22:53.855866+00:00",
+  "total_articles": 159,
   "articles": [
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
       "url": "https://example.com/ai-china-model",
       "source": "LinkedIn News",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
       "takeaways": [
         "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
@@ -21,7 +21,7 @@
       "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
       "url": "https://example.com/crispr-approval",
       "source": "Nature Biotechnology",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
       "takeaways": [
         "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
@@ -35,7 +35,7 @@
       "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
       "url": "https://example.com/hybrid-brain",
       "source": "Science Daily",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
       "takeaways": [
         "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
@@ -49,7 +49,7 @@
       "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
       "url": "https://example.com/gemini-pro-update",
       "source": "TechCrunch",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
       "takeaways": [
         "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
@@ -63,7 +63,7 @@
       "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
       "url": "https://example.com/rice-genome",
       "source": "Genomics Journal",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
       "takeaways": [
         "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
@@ -77,7 +77,7 @@
       "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
       "url": "https://example.com/quantum-success",
       "source": "MIT Technology Review",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
       "takeaways": [
         "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
@@ -91,7 +91,7 @@
       "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
       "url": "https://example.com/ai-lung-cancer",
       "source": "The Lancet Digital Health",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
       "takeaways": [
         "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
@@ -105,7 +105,7 @@
       "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
       "url": "https://example.com/ancient-dna-america",
       "source": "Science Magazine",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
       "takeaways": [
         "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
@@ -119,7 +119,7 @@
       "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
       "url": "https://example.com/sodium-battery",
       "source": "Bloomberg Green",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
       "takeaways": [
         "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
@@ -133,7 +133,7 @@
       "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
       "url": "https://example.com/music-llm",
       "source": "Wired",
-      "published_date": "2026-12-02",
+      "published_date": "2026-12-04",
       "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
       "takeaways": [
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
@@ -2225,76 +2225,6 @@
         "Satgas AI dibentuk khusus untuk menangani kejahatan berbasis teknologi canggih.",
         "Fokus utama meliputi penegakan hukum terhadap bias algoritma dan pelanggaran hak cipta.",
         "Menandai peningkatan peran pemerintah dalam meregulasi ekosistem AI secara langsung."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Korea Selatan Siap Lipat Gandakan Anggaran AI dan Semikonduktor pada 2027",
-      "original_title": "South Korea to double spending on AI and chips in 2027",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT01fOXk3eUJBYjRmZnBYUmpGdVk1WjVCc2VfLWJ1ZmxpQXdQVGNIei12QzBzQlk5eDktazhVdnlLNTFvQUk1ZWJaM1A3X3VZT0FiRjNlSm1pSTNrblR3UjlBSGhvNkNlc05jM09OdG1lNnhRWWxQdTN0eXlKeHhKTnJPUnVPYlZwUk1UMw?oc=5",
-      "source": "The Japan Times",
-      "published_date": "2026-11-02",
-      "summary": "Pemerintah Korea Selatan mengumumkan rencana untuk melipatgandakan alokasi anggaran belanja negara untuk pengembangan AI dan cip semikonduktor pada tahun 2027. Kebijakan ini bertujuan untuk mengamankan posisi negara tersebut sebagai pemimpin rantai pasok teknologi global. Korea Selatan menargetkan kemandirian teknologi mendasar di tengah persaingan geopolitik yang memanas.",
-      "takeaways": [
-        "Korea Selatan melipatgandakan investasi publik untuk sektor AI dan semikonduktor.",
-        "Langkah strategis ini diambil untuk memperkuat daya saing teknologi nasional di tingkat internasional.",
-        "Fokus utama mencakup riset pemrosesan cip AI canggih dan infrastruktur komputasi masa depan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "CEO Microsoft AI: Peringatan Bahaya Menganggap Kecerdasan Buatan Memiliki Hak Kesadaran",
-      "original_title": "If we say AI deserves rights, it could start to believe it, Microsoft AI CEO says",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTk3Q3dma3N6UGxMcFQtX0YwalZoUXlyYkM0Qmlvb3BJU284YTMyeU01V2lDTGtZdHVvMndxRTVZT0Jocl9KM2gxbUdoU21STWxVRWlSaUVzTXNBbjMxT25mQk9MWm1UMXZUTUVmbGo3cVRHSXhacUlIaEVQdHF0SjlZUDBoaVFYSm1OQ0s4YzZuRmh0b0FDNFA5S21pMmtoU3lhcVRickx5b1FvSUp5ajFxZWtsclprV0ZUUVJMRjM4dkJJ?oc=5",
-      "source": "Los Angeles Times",
-      "published_date": "2026-11-02",
-      "summary": "CEO Microsoft AI memperingatkan tentang bahaya memberi persepsi bahwa kecerdasan buatan memiliki hak atau kesadaran layaknya manusia. Menurutnya, respons AI yang meniru perilaku emosional dapat menyesatkan publik dan menciptakan ilusi kesadaran diri pada model AI. Peringatan ini menyoroti pentingnya batasan etika dan komunikasi yang tepat dalam pengembangan AI frontier.",
-      "takeaways": [
-        "Pemberian persepsi bahwa AI memiliki hak dapat menciptakan antropomorfisme yang berisiko.",
-        "Model AI bekerja murni berdasarkan pola data pelatihan, bukan kesadaran diri sejati.",
-        "Pengembang diimbau untuk menetapkan batasan etis dan filosofis yang tegas pada sistem AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Spotify Bakal Luncurkan Layanan Remix Musik Berbasis AI dalam Beberapa Bulan",
-      "original_title": "From folk to dance: Spotify to launch AI music remix service in months",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0hFak5vSi0wR1hnSlEwbWN5RmVMczRQUVoxOXlOZ251S0h0c2JvVWdDWFZzUy1LM2VnYmQ1dU5qTXZJOFFXTjUyMDFwWnBLNFo3Mkt3NFdZaXdianZYZ1BjTG8yZ1ZDZ3QzSDlqQ2w4Zi1CWnpGMmJ0VHdVT0RrVmJNZWdyWHNsQkFxbUl0TmZkb1plaHh1RG5VcTVVUm01UThvY2FZM3F4elIxa2RRdVN0NVcySm9WT0x4QngwNjR4Zkk?oc=5",
-      "source": "AFR",
-      "published_date": "2026-11-02",
-      "summary": "Spotify bersiap meluncurkan fitur remix lagu bertenaga AI yang memungkinkan pengguna mengubah genre musik secara instan. Fitur ini dirancang untuk meningkatkan interaktivitas pendengar dengan lagu-lagu favorit mereka. Kendati demikian, inisiatif ini memicu diskusi hangat terkait masalah hak cipta dan skema lisensi dengan industri musik.",
-      "takeaways": [
-        "Spotify menghadirkan fitur AI bagi pengguna untuk merekayasa dan mengedit format audio lagu.",
-        "Langkah ini dapat merestrukturisasi cara konsumen berinteraksi dengan karya musik komersial.",
-        "Isu royalti dan izin hak cipta pencipta lagu menjadi tantangan utama integrasi fitur tersebut."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Penerjemahan AI Tampak Meyakinkan, Namun Berisiko Menyimpan Kesalahan Tersembunyi",
-      "original_title": "AI translation sounds convincing, but it can be riddled with hidden errors",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0xFYzFOazVTRHZKOHBMdGp3YTFrSEZ1cEYtZ1NRT1k2WXhyYXFjLUFDWlJIQndIVFRRbEFvb3Nsa21vdEZtS2NtdTdsY3JxR2NWMlo0Nng1ZGFQQTJwdnNFR1V4VDNRNkZ1Vk5GdWNGbGg5aWhkVkJsR0VfNmdjcW5TZVhIaWVOQ2NUWklEQnp0RHRQOHZQUFZwZ3pqNWk0SlBhcU03V2FDQ1JV?oc=5",
-      "source": "The Conversation",
-      "published_date": "2026-11-02",
-      "summary": "Sebuah analisis menyoroti bahwa alih bahasa menggunakan AI sering kali menghasilkan terjemahan yang tampak sangat natural namun menyembunyikan kekeliruan makna yang serius. Kesalahan konteks dan nuansa budaya sering kali luput dari pemrosesan bahasa alami AI. Riset ini menyarankan perlunya penyuntingan manusia terutama pada dokumen medis, hukum, dan diplomasi.",
-      "takeaways": [
-        "Hasil terjemahan AI cenderung terdengar lancar tetapi berisiko salah mengartikan konteks krusial.",
-        "Dokumen penting bernilai tinggi tetap membutuhkan pemeriksaan dan verifikasi dari penerjemah manusia.",
-        "Pengguna diimbau tidak bergantung penuh pada kecerdasan buatan untuk komunikasi lintas bahasa yang sensitif."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "HD Hyundai Perkuat Kemitraan 'Physical AI' Bersama Palantir untuk Otomatisasi Industri",
-      "original_title": "South Korea's HD Hyundai deepens physical AI ties with Palantir",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2V5cURaSTJ0eXRuaFJGOUZfSDlzSXFsejk1YTlkTzdtVmFtV0Z1TlBqX25EQnZVbDh3ZGpaNjRKNTZUSVE1S2o1X2pxbzRRTlpsNEwtTkhBOExvWXZZN2w2U1FxdnJ3ZVdoTXQ2Ym9ydGNPT0NLSlgtdmJjQ2hBNmZmTUp0aktIUlpwX3RHTkVjR2U3YXhxNGRxc2VEaHduaER4T0pEZ0s4Z9IBrwFBVV95cUxQRlFLdnNrX1NQTGc1T0JhcmRWODd5TkE0T1FUOVlvOGp4YXlOZ0o4N2xILU9wT1lBbzQtWXRnU3hkWkFvZEJaOTZUWTdPUlJQek9ETy1YVmFFOFJvUWVOb1FqR25sM3E3bkY1VzhpQVoxTXRhNU9hOWpHazl4cEtsTjNiMXlmaXJNcG00aHdMZXY4QUhjek5ZN084NUNpaTJJRmZuTElvYzFfTXpRLUo0?oc=5",
-      "source": "upi",
-      "published_date": "2026-11-02",
-      "summary": "Perusahaan galangan kapal dan mesin berat HD Hyundai memperluas kerja samanya dengan Palantir Technologies untuk mengembangkan kecerdasan buatan fisik pada sektor manufaktur. Integrasi data ini bertujuan untuk mengotomatisasi proses operasi dan meningkatkan efisiensi galangan kapal pintar. Kolaborasi ini mempertegas peran penting analitik AI dalam modernisasi alat berat.",
-      "takeaways": [
-        "HD Hyundai dan Palantir berkolaborasi mengintegrasikan kecerdasan buatan dalam industri alat berat.",
-        "Penerapan Physical AI difokuskan untuk efisiensi galangan kapal dan operasional manufaktur.",
-        "Sektor industri berat terus bertransformasi menuju otomatisasi berbasis pemrosesan data AI."
       ],
       "category": "Artificial Intelligence"
     }
