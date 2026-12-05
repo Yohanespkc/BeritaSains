@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-04T00:22:53.855866+00:00",
-  "total_articles": 159,
+  "last_updated": "2026-12-05T06:46:42.312034+00:00",
+  "total_articles": 169,
   "articles": [
+    {
+      "title": "Perusahaan Teknologi Peringatkan Kemajuan AI yang Berpotensi Merusak Sistem Kriptografi",
+      "original_title": "Tech companies warn AI advances could put encryption at risk",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREFrX3d1LVNUYUpXRXUyYU9zQzdqNW9BM2thUVFJM0tVMEtRRkZlaDVZVzlDWEk3NGdGYUs1ZDlKSXo5WGYyRnUzTkJNbG8zLTJfd2VkVjRwTk5zdmZLOFN3bkRTQkd3MVZybm9iRmFGd3paTDNvNXltajBaMlQxOEltTXdDUndOLWNEa1JHSE1nN2hXYVJoaUpzNExFODIwUHYzMm02bm45a0llQlpueTBLZGQzSWlxYjdPalNheGdwdkljVTZfSkJTV0daYW1r?oc=5",
+      "source": "cbs8.com",
+      "published_date": "2026-12-05",
+      "summary": "Sejumlah perusahaan teknologi terkemuka memberikan peringatan bahwa lompatan kemampuan AI dapat mengancam standar enkripsi data saat ini. Kemampuan pemrosesan dan analisis komputasi AI yang kian canggih dikhawatirkan dapat membobol sistem keamanan siber yang selama ini diandalkan.",
+      "takeaways": [
+        "Peningkatan kemampuan komputasi AI berisiko meretas metode enkripsi standar lebih cepat.",
+        "Sektor keamanan siber didesak memperbarui protokol perlindungan data berbasis enkripsi tahan AI.",
+        "Ancaman ini menuntut kolaborasi global antara pengembang AI dan pakar keamanan siber."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Investor Anthropic Desak Regulasi AI Global demi Mencegah Risiko Kepunahan Manusia",
+      "original_title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbRozcHyoZWs?oc=5",
+      "source": "BBC",
+      "published_date": "2026-12-05",
+      "summary": "Seorang investor terkemuka di Anthropic menyuarakan urgensi pembentukan regulasi AI berskala global sebelum teknologi ini menjadi tidak terkendali. Menurutnya, kegagalan dalam mengendalikan perkembangan kecerdasan buatan super berisiko menimbulkan ancaman eksistensial bagi umat manusia.",
+      "takeaways": [
+        "Pengawasan dan tata kelola AI tingkat global dinilai sangat mendesak untuk mencegah bahaya eksistensial.",
+        "Tokoh industri AI mulai secara terbuka mengkritik ketiadaan regulasi yang mengikat.",
+        "Perlu ada keseimbangan antara inovasi komersial dan keselamatan jangka panjang peradaban."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Surat Terbuka Bill Gates kepada Kongres AS: Menavigasi Masa Depan dan Regulasi AI",
+      "original_title": "My open letter to Congress about AI | Bill Gates",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+      "source": "Gates Notes",
+      "published_date": "2026-12-05",
+      "summary": "Bill Gates menerbitkan surat terbuka untuk Kongres AS yang berisi pandangan strategisnya mengenai peluang dan risiko perkembangan kecerdasan buatan. Pendiri Microsoft ini menekankan pentingnya peran pemerintah dalam mengarahkan AI untuk kebaikan publik tanpa mematikan inovasi.",
+      "takeaways": [
+        "Bill Gates mendorong pembuat kebijakan untuk memahami dan mengantisipasi dampak transformasi AI pada masyarakat.",
+        "Regulasi harus difokuskan pada mitigasi risiko tanpa menghambat potensi AI di bidang kesehatan dan pendidikan.",
+        "Pemerintah perlu bekerja sama dengan sektor privat untuk menetapkan standar keselamatan AI."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Departemen Kehakiman AS Terapkan Kerangka Kepatuhan Korporasi pada 'Super Intelijen'",
+      "original_title": "DOJ Applies Its Corporate Compliance Framework to “Super Intelligence”: What Companies and Government Contractors Should Know",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWkgtRlNCVjdVNDBwTmtSNUp1ckZpQU1ESFF2NkpCOXAzY1R5WEUxTkdNSEsyRXc2ekYxc19qSG1WWkF5cmpmU0Y3RlMyUG9LNWVqQ01VZWIxSlFqMTRBOTRyZ20zYzlsSVJ1N09odHJhVWNSM081YWdDVEM3ejlwenlzRHdXenZoRm9GR2docGx2WlNfSEpvVkVvWjY3NWxDMnFCNkxNRTN6LW5NSGJpZVY4eWRyZHQ2WEV1ekNVTHJ3VHZvVTJMOGpONXlsNnhoYmQ3bVFjNlgwYnJDTnFnRjNCdWxfMmQ1T3BOSkRtbUg3c3dqZ2RzSlh3?oc=5",
+      "source": "Seyfarth Shaw LLP",
+      "published_date": "2026-12-05",
+      "summary": "Departemen Kehakiman AS (DOJ) mulai menerapkan kerangka kerja kepatuhan perusahaan terhadap penggunaan teknologi 'Super Intelligence'. Kebijakan baru ini menetapkan tanggung jawab hukum bagi perusahaan dan kontraktor pemerintah dalam memitigasi penyalahgunaan kecerdasan buatan tingkat tinggi.",
+      "takeaways": [
+        "DOJ menegaskan bahwa korporasi akan dimintai pertanggungjawaban atas risiko hukum penggunaan AI canggih.",
+        "Kontraktor pemerintah dan perusahaan swasta wajib memperbarui sistem manajemen risiko AI mereka.",
+        "Pengawasan hukum bergerak cepat mengantisipasi munculnya teknologi kecerdasan buatan super."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
@@ -139,6 +195,90 @@
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
         "Mampu menghasilkan file MIDI multi-instrumen yang dapat diedit secara profesional.",
         "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Terobosan Bioteknologi: Kecerdasan Buatan Mulai Digunakan untuk Merancang Genom Utuh",
+      "original_title": "AI-designed whole genomes",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DY3p0WDJBUHZIbFdVWEdBbjJaekVQeS1JR3Z4WjJKRlRmX0NyZnVGOXNxUTVTRDBKUk5sV0dyR0NnR1dFcTN6VzU0Z3hVWW5xNjYtUGlaclp3T29vanlB?oc=5",
+      "source": "Nature",
+      "published_date": "2026-12-04",
+      "summary": "Jurnal ilmiah Nature menyoroti kemajuan terbaru di mana teknologi AI kini mampu merancang genom utuh secara artifisial dari nol. Inovasi ini membuka era baru dalam biologi sintetis, yang berpotensi mempercepat rekayasa organisme untuk kebutuhan medis maupun lingkungan.",
+      "takeaways": [
+        "AI melangkah lebih jauh dari sekadar prediksi struktur protein hingga merancang seluruh genom secara mandiri.",
+        "Membuka peluang baru dalam pembuatan organisme sintetis untuk pengobatan dan bioteknologi lanjutan.",
+        "Memerlukan pengawasan etis yang ketat seiring makin mudahnya rekayasa kehidupan secara digital."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Peretas Berbasis AI Dituduh Membobol Berbagai Lembaga Pemerintah AS",
+      "original_title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVhFc3pYa2VIbFBTbEZDcm14dzBjZC1haDBGMGZpLWZnWkN3dFBDc21Vb1p4aEJnUlZ2T19LUnVXd2JCVm92N1FIdFFGMS10S1RkVmxzdHZycHNSY1VqdDVwT1l4T2V3SXpLa1RuZWJaOU9ZRm5aaUxmNjRVaG1aZzdHTWU?oc=5",
+      "source": "The New York Times",
+      "published_date": "2026-12-04",
+      "summary": "Laporan terbaru mengungkap bahwa peretas yang dibantu oleh teknologi AI diduga telah meretas beberapa lembaga pemerintah Amerika Serikat. Kasus ini menandai fase baru dalam perang siber geopolitik di mana instrumen AI digunakan untuk mengotomatiskan penembusan benteng pertahanan digital.",
+      "takeaways": [
+        "Penggunaan AI dalam serangan siber meningkatkan skala dan kompleksitas peretasan infrastruktur negara.",
+        "Lembaga pemerintah menjadi sasaran utama eksploitasi celah keamanan berbasis otomatisasi AI.",
+        "Pentingnya penguatan infrastruktur intelijen siber berbasis pertahanan AI balasan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Angkatan Udara AS Ubah Nama Kantor AI Menjadi Kantor Super Intelijen",
+      "original_title": "Department of the Air Force redesignates Chief Data and AI Office as Chief Data and Super Intelligence Office",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFJOQmZLQnRQV3hiQ1VUYjNJV3BtSG00X3FHbU1pZ2VYREtyc2NOelZzRXlMVVZpNGlidlFiekNNTTBUeFVubmZSNDd3cDdHN2d3QmEya1oyM0UtTDJqcXZ5d3VNcFhSTl9CbU9iU01xbTZOYlVqN0RUcHM0R2pENWhHTWhRTnVvRkF1ZFhRVVVoVWhMd2hmRmVNU2MtNzU2ZDhsUDRBUTNHZWI0RjBTNkF6X3lWdVJsOG12dVRuRk1kX00?oc=5",
+      "source": "Air Force Reserve Command (.mil)",
+      "published_date": "2026-12-04",
+      "summary": "Departemen Angkatan Udara AS secara resmi mengubah nama kantor data dan AI mereka menjadi Kantor Data dan Super Intelijen. Perubahan nama ini mencerminkan pergeseran fokus militer ke arah pengembangan dan antisipasi teknologi AI tingkat lanjut (Super Intelligence).",
+      "takeaways": [
+        "Militer AS secara formal mengadopsi konsep 'Super Intelligence' dalam struktur organisasinya.",
+        "Pergeseran ini menandai meningkatnya peran AI canggih dalam strategi pertahanan nasional.",
+        "Pengembangan teknologi militer kini berfokus pada integrasi pemrosesan data masif dan AI tingkat tinggi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "DPR AS Ajukan Proposal Bipartisan terkait Persyaratan Keselamatan AI Tingkat Lanjut",
+      "original_title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFiNEpGTnZUdUtmWERMckdHdkV5aFlFMjBRdGRPblhLZXc1UW9rcTdIdTVxWkpsMEdtSnFfVDFWZ2ZvdndEaUE0cG5XTmhKcjJjSlZXU244d05NUjNlTkRsYmo0T2ZJa0ctcEtqY0VXam0wQUpvSkpUTmsyTGh2a1BybDFja1VUUlhMN1ZWMG1oNXVETnlIc3hhYkxydi1zVXNjSXdmQlp6YkhKR0tyMWxTSlg0cWxBLXo3VkJWN05yR0FRUDA0TERMYld5OWc?oc=5",
+      "source": "Nextgov/FCW",
+      "published_date": "2026-12-04",
+      "summary": "Anggota DPR AS dari kedua partai mengajukan rancangan undang-undang untuk menetapkan standar keselamatan bagi pengembang model AI barisan depan (frontier AI). Langkah bipartisan ini bertujuan memastikan pengujian ketat sebelum model AI berkemampuan tinggi dirilis ke publik.",
+      "takeaways": [
+        "Dukungan lintas partai menunjukkan kesepakatan politik atas pentingnya keselamatan AI.",
+        "Model AI kategori 'frontier' akan diwajibkan menjalani evaluasi risiko dan pengujian ketat.",
+        "Upaya hukum ini menjadi basis pembentukan standar akuntabilitas pengembang AI kelas berat."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Penerapan AI dalam Pelayanan Kesehatan: Pelajaran Berharga dari Alat DoctorSV di El Salvador",
+      "original_title": "AI in healthcare: Lessons from El Salvador's DoctorSV tool",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzZrVS1PQmN3d3kzdUdkaF8zVkNZZ242VlNhY3hkQUJfV0dQQWtxRmpKOGU5VXU4SDEyMUxfd21TUy15V2doSldIS1JGN0ZNYTh0NllSbi01VnRLQUpMeVpTTDc0QndUZ2JtSzJTcVRfQUQ2WU9TSS1Zc3VsNmhyTVJSQ1VCOXkyUVBNcUVWSnRCZUJLcmhrWkl5Q0dHU1dITmxiT1c4aGVyQ0dGRDBJ?oc=5",
+      "source": "World Economic Forum",
+      "published_date": "2026-12-04",
+      "summary": "World Economic Forum mengulas keberhasilan El Salvador dalam memanfaatkan aplikasi AI bernama DoctorSV untuk meningkatkan jangkauan dan efisiensi layanan kesehatan nasional. Inovasi ini memberikan pelajaran bagi negara berkembang dalam menerapkan kecerdasan buatan medis secara inklusif.",
+      "takeaways": [
+        "AI dapat memperkecil jurang aksesibilitas layanan medis di negara berkembang.",
+        "Inovasi DoctorSV membuktikan efektivitas bantuan diagnosis AI dalam sistem kesehatan publik.",
+        "Kunci sukses integrasi AI kesehatan terletak pada kemudahan akses dan pelatihan tenaga medis."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "CEO Nvidia Hadir di Hadapan Komite Intelijen DPR AS Terkait Geopolitik Chip AI",
+      "original_title": "Nvidia CEO appearing before House Intelligence Committee, US Rep. Rick Crawford announces",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORkF6ZEdmXzZiQWN4SVl2UF9xQnItUS1WZnNZMHN2ZUFkbjBoYS1RaGVlMDQtZWxfRzhuYkZNWUcyZzFodmUwYV9vS0lmVGU0NC1ua3daRTV6WFJTYkRlYUJWODlheTVfOUJnNHR1Q3pfWG5QQjgwSmZXQWZjVXhzSEVEVHBpSElMVU1sMlVidHRmRXprQUZMQjVidG1JTkhRTTVzYzl4bnI2X2lFcUpDX3dIWU5YLW1yUlhKQk82N1VPS1N2ak5r?oc=5",
+      "source": "Arkansas Advocate",
+      "published_date": "2026-12-04",
+      "summary": "CEO Nvidia dipanggil untuk bersaksi di hadapan Komite Intelijen DPR AS guna membahas peran krusial mikroprosesor AI dalam keamanan nasional dan persaingan teknologi global. Dengar pendapat ini menyoroti bagaimana perangkat keras AI menjadi episentrum diplomasi geopolitik.",
+      "takeaways": [
+        "Perangkat keras dan chip AI kini dipandang sebagai aset keamanan nasional berisiko tinggi.",
+        "Pemerintah AS makin ketat mengawasi rantai pasok dan ekspor teknologi semikonduktor canggih.",
+        "Kesaksian ini menekankan keterkaitan erat antara raksasa teknologi dan kebijakan luar negeri."
       ],
       "category": "Artificial Intelligence"
     },
