@@ -1,18 +1,116 @@
 {
-  "last_updated": "2026-12-06T06:34:38.314155+00:00",
-  "total_articles": 170,
+  "last_updated": "2026-12-07T07:04:50.774408+00:00",
+  "total_articles": 177,
   "articles": [
     {
-      "title": "Surat Terbuka Bill Gates kepada Kongres AS: Peluang dan Regulasi Penting Kecerdasan Buatan",
+      "title": "Surat Terbuka Bill Gates kepada Kongres AS: Menavigasi Masa Depan dan Regulasi AI",
       "original_title": "My open letter to Congress about AI | Bill Gates",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
       "source": "Gates Notes",
-      "published_date": "2026-12-06",
-      "summary": "Bill Gates menerbitkan surat terbuka yang ditujukan kepada Kongres AS mengenai langkah strategis yang harus diambil dalam menghadapi gelombang AI. Gates menekankan bahwa AI memiliki potensi luar biasa untuk mentransformasi pendidikan dan kesehatan, namun membutuhkan pengawasan ketat dari pemerintah. Regulasi yang tepat akan memastikan inovasi tetap berjalan tanpa mengabaikan aspek keselamatan publik.",
+      "published_date": "2026-12-07",
+      "summary": "Bill Gates menyampaikan surat terbuka kepada Kongres Amerika Serikat untuk membahas regulasi, potensi, dan risiko kecerdasan buatan. Pendiri Microsoft ini menekankan pentingnya kebijakan yang seimbang agar inovasi AI dapat memberikan manfaat maksimal bagi masyarakat sambil meminimalkan ancaman keselamatan.",
       "takeaways": [
-        "Bill Gates mendorong pemerintah untuk membuat kebijakan yang mendukung inovasi AI sembari meminimalkan risikonya.",
-        "Sektor kesehatan dan pendidikan diprediksi menjadi bidang yang paling diuntungkan oleh adopsi AI.",
-        "Pengawasan regulasi diperlukan untuk mencegah ketimpangan akses dan ancaman keamanan akibat kecerdasan buatan."
+        "Bill Gates mendesak pemerintah AS untuk merumuskan kebijakan AI yang proaktif dan terukur.",
+        "Pentingnya keseimbangan antara mendorong inovasi kecerdasan buatan dan melindungi masyarakat.",
+        "Regulasi AI menjadi topik krusial yang memerlukan kolaborasi antara pemimpin teknologi dan pembuat kebijakan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pandangan Liu Cixin tentang AI: Mengapa Kecerdasan Buatan Semakin Menyerupai 'Peradaban Asing'?",
+      "original_title": "Liu Cixin on AI: Why Does Human-Created Artificial Intelligence Increasingly Resemble \"Alien Civilization\"?",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Gd3ZUY3d1TWFJc3RUNE9KYUlnNk9VNkhxa0lWMjhuS09UTV9sNHBoTkZtX1FSVklkODVzVVZ1U3FjbXVUamFEUDExS2g5Qm40cW5z?oc=5",
+      "source": "36Kr",
+      "published_date": "2026-12-07",
+      "summary": "Penulis novel fiksi ilmiah terkenal, Liu Cixin, membagikan pandangannya tentang pola perkembangan kecerdasan buatan yang kian misterius dan tak terduga. Ia menilai bahwa cara berpikir AI modern semakin sulit dipahami manusia, menyerupai pola interaksi dengan entitas atau peradaban asing.",
+      "takeaways": [
+        "Sifat 'black box' pada sistem AI maju membuat kinerjanya semakin sulit dipahami secara intuitif oleh manusia.",
+        "Liu Cixin menyoroti pergeseran filosofis di mana AI mulai bertindak di luar logika konvensional manusia.",
+        "Kekhawatiran akan ketidakmampuan manusia mengontrol kecerdasan yang melampaui pemahaman dasar kita."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "CEO Microsoft Satya Nadella: Tidak Semua Pekerjaan Membutuhkan AI Canggih",
+      "original_title": "Microsoft CEO Nadella Says Not All Tasks Need Cutting-Edge AI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQei1RT1dDa1V1cGFVemNBVFhkbk95VkZCMmFodjNwT0lTbG43bWp6N3lzNFdnWjJGTkxTdGRxT2JOc1pzU2U4UU00amtqNDJkLXM0NXRIYXJYN1hvMjh6X2d4Q1NYMkx3eHZ3M1Nld3k3T2RiNnBVM2RxOTBuQ1BlbDFHcm5RU183?oc=5",
+      "source": "조선일보",
+      "published_date": "2026-12-07",
+      "summary": "Satya Nadella menyatakan bahwa bisnis tidak selalu memerlukan model kecerdasan buatan paling mutakhir untuk menyelesaikan pekerjaan sehari-hari. Menurutnya, penggunaan model yang lebih efisien dan terfokus sering kali lebih ekonomis serta memadai untuk tugas-tugas spesifik.",
+      "takeaways": [
+        "Penggunaan model AI skala besar tidak selalu efisien dari segi biaya dan energi untuk setiap jenis pekerjaan.",
+        "Perusahaan diimbau untuk memprioritaskan efisiensi dan relevansi model AI sesuai kebutuhan operasional.",
+        "Diversifikasi model AI kecil dan spesifik menjadi tren penting dalam efisiensi komputasi perusahaan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "NSA Minta Laboratorium AI Hentikan Riset Enkripsi Berbasis AI Khas Kekhawatiran Keamanan Nasional",
+      "original_title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQclhoWk9VcjNscW5RdUJxRUI1UnRUTzVaNzJ1aldxYW9TcVBUMlQ4NEJyLXM3bTJTcUJlOFdwUkdRTy1XbWtBMFB0RXZObnU3Qkx0S25oX0M4OGNUTl9WTDk2eHN3VFp6LXRGRmg2Uzl4VTZRTElWazlhbUlWaEZPNmhhdHZvbmpDUXFPU2g5QVlhTmpjQzdLSThUZGFhYnVhUFd4d09mcllhQ0FyNllrUzU5cTJrS1FoT3hfWDRZbWd6VjA?oc=5",
+      "source": "SiliconANGLE",
+      "published_date": "2026-12-07",
+      "summary": "Badan Keamanan Nasional Amerika Serikat (NSA) meminta sejumlah laboratorium AI untuk menghentikan sementara riset kriptografi berbasis kecerdasan buatan. Langkah ini diambil seiring pertimbangan pemerintah untuk memperketat batasan riset AI yang berpotensi membahayakan keamanan siber negara.",
+      "takeaways": [
+        "NSA mengkhawatirkan kemampuan AI dalam membobol atau meretas sistem enkripsi standar.",
+        "Pemerintah AS mempertimbangkan regulasi lebih ketat terhadap riset AI yang bersinggungan dengan keamanan nasional.",
+        "Potensi gesekan antara kebebasan riset AI dengan kepentingan pertahanan negara."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Universalitas Komputasi Geometris pada Otak Manusia dan Mesin",
+      "original_title": "The universality of geometric computation in brains and machines",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0p3UlZNVGU1TkU4WFBCQUQzdDBBOGtPcUM4QkhuNDdzRmtuRi04T0JYVHJnaktscENjdG13d0Vtd3RyS1VwN2NCWHZNUk84amFFeGN2dloxZ2hhTFl6azV1Sm5rMXpjTFBMd0lmM3U1VnVOQVVTbnFLcHJBVHM5Slc0aEUwM2RtZldIU0Q4NlFNUGJNS011bnZBb1k5Z2xMUEd3S01jWDFCUDNRQkU1cjRhYzJVYW9rb3Azeg?oc=5",
+      "source": "The Transmitter: Neuroscience News and Perspectives",
+      "published_date": "2026-12-07",
+      "summary": "Riset neuroscience terbaru mengungkapkan adanya kesamaan prinsip komputasi geometris antara otak biologis manusia dan jaringan saraf tiruan pada mesin. Temuan ini membuka wawasan baru mengenai bagaimana pemrosesan informasi terjadi secara universal baik di alam maupun di dalam sistem kecerdasan buatan.",
+      "takeaways": [
+        "Otak biologis dan AI memiliki kemiripan prinsip geometris dalam memproses informasi kompleks.",
+        "Studi ini memperkuat kolaborasi antara ilmu saraf (neuroscience) dan pengembangan kecerdasan buatan.",
+        "Dapat membantu merancang arsitektur AI baru yang lebih efisien dan menyerupai kerja otak manusia."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Jaringan Layanan Kesehatan Montreal Buktikan Manfaat Nyata Penggunaan AI",
+      "original_title": "Montreal healthcare network demonstrates measurable benefits of artificial intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlowUndiZ2xZSTBvaXI2MmFyeDZKUk15ZjJpV3FMemJvSTBIczdtYlFCNnBjVVFTUWtheGdES3VTWldTNHhNSFNuUGZaNnV5WENzOHZPX3VaVjBXbEFoRW1iVGpoM3JuSnNEZFBIdUhLUmg1dVlmS1ZDeFJ3akUyUXhvOWtHbXJ2eHluMWc2TkQ2ZHBUalVpblVWOF9KQS1zSld6RVZMM2pvVzYyelRQZUZCdW55b1kx?oc=5",
+      "source": "www.hospitalnews.com",
+      "published_date": "2026-12-07",
+      "summary": "Jaringan rumah sakit di Montreal berhasil membuktikan dampak positif integrasi kecerdasan buatan dalam meningkatkan efisiensi operasional dan kualitas pelayanan pasien. Hasil analisis menunjukkan penurunan waktu tunggu serta peningkatan akurasi diagnosis medis di fasilitas tersebut.",
+      "takeaways": [
+        "Implementasi AI di rumah sakit memberikan bukti terukur dalam meningkatkan kualitas perawatan pasien.",
+        "Penggunaan sistem cerdas terbukti mempercepat alur kerja dan diagnosis di lingkungan klinis.",
+        "Menjadi percontohan bagi integrasi teknologi AI pada sistem kesehatan global."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "AIMPLAS dan IBV Kembangkan Teknologi Cerdas untuk Memantau Kesehatan Mental",
+      "original_title": "AIMPLAS and IBV Develop Intelligent Technologies for Mental Health Monitoring",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LQUhWOG5nZkQ1aFVlclJEWFFYN3RrVW8yOEFNcFNuamNQN3VYU0xCNElVVDZoX2NqN19fQk8xeDNRVUJ6RlBlTjZFSGVFQTVrcGxiRmln?oc=5",
+      "source": "AZoM",
+      "published_date": "2026-12-07",
+      "summary": "Lembaga riset AIMPLAS dan IBV bekerja sama mengembangkan solusi teknologi cerdas berbasis sensor untuk memantau indikator kesehatan mental secara real-time. Inovasi ini bertujuan memberikan intervensi dini serta pemantauan non-invasif bagi pasien yang mengalami gangguan kecemasan dan stres.",
+      "takeaways": [
+        "Pengembangan sensor cerdas memungkinkan pemantauan kondisi psikologis pasien secara berkesinambungan.",
+        "Pendekatan medis non-invasif membantu dalam deteksi dini masalah kesehatan mental.",
+        "Kolaborasi bioteknologi dan sains material menghasilkan alat pemantauan kesehatan generasi baru."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Peran Kecerdasan Buatan dalam Mentransformasi Praktik Kedokteran Modern",
+      "original_title": "Artificial Intelligence and the practice of medicine",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOW9MWURNUU93azJLZFp6S1lvTDJMLVNiRlZtU3JqcHI2UFRVd0NLdUFLaDdOUHhmaTljd2NjRW5vMGg3dDhzbWhHNnV2UlZmUTFFTG9Hdlk4dXhCMG5TS1VjOElMS2dDUVVlV0dRLURkQU5ybWhmWGF5SzUwcUh1Zk5IdDNjVG40?oc=5",
+      "source": "Knox TN Today",
+      "published_date": "2026-12-07",
+      "summary": "Artikel ini mengulas bagaimana kecerdasan buatan mengubah landskap praktik kedokteran, mulai dari efisiensi administrasi hingga analisis klinis yang kompleks. Kendati menawarkan efisiensi tinggi, integrasi ini menuntut kesiapan para tenaga medis untuk beradaptasi dengan alat bantu digital.",
+      "takeaways": [
+        "AI mentransformasi hubungan dokter-pasien dengan merampingkan beban tugas administratif.",
+        "Pentingnya pelatihan berkelanjutan bagi tenaga medis dalam mengoperasikan alat diagnosis berbasis AI.",
+        "Tantangan etis dan privasi data pasien tetap menjadi perhatian utama dalam adopsi medis."
       ],
       "category": "Artificial Intelligence"
     },
@@ -111,6 +209,34 @@
         "Agen AI otonom kini mampu mengelola jadwal kompleks dan mengambil keputusan berdasarkan prioritas kesehatan pengguna.",
         "Interaksi manusia-AI berkembang dari sekadar perintah suara menjadi hubungan kolaboratif yang adaptif.",
         "Pemanfaatan agen otonom membawa tantangan baru terkait privasi data dan batasan otonomi keputusan pribadi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Jamie Dimon Peringatkan Risiko Serangan Siber Berbasis AI Terhadap Sektor Perbankan",
+      "original_title": "Jamie Dimon fumes about AI attack risk to banks",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFYtVWlZVEE4RzdDNjR4S0RJVVdTQkMyTnowZkVsTmxCVEYwS3Jtb3p3Vm9QRFo4Rl9hTDZGejZhYnA1a1RURHhJaWxzcThySnJFS3ZpME9BSzVKWE5EUDJoVXpOb2VtVjZmWUJnblRMZ0NSNEFXUi0xdWxkR3BOT3RuMmJ4YllRcGJnZHcwS1VNWHAtbkEwQ0p2dnd0U1lvZWRqTkVXTEtKWXc?oc=5",
+      "source": "AFR",
+      "published_date": "2026-12-06",
+      "summary": "CEO JPMorgan Chase, Jamie Dimon, menyuarakan kekhawatiran mendalam terkait meningkatnya ancaman serangan siber yang memanfaatkan teknologi AI terhadap lembaga keuangan. Ia menekankan bahwa industri perbankan harus memperkuat pertahanan digital untuk menghadapi serangan kecerdasan buatan yang kian canggih.",
+      "takeaways": [
+        "Ancaman peretasan berbasis AI menjadi tantangan keamanan siber terbesar bagi perbankan modern.",
+        "Pemimpin finansial dunia mendesak peningkatan investasi pada infrastruktur pertahanan siber canggih.",
+        "Kebutuhan mendesak akan regulasi dan standar keamanan perbankan global berbasis kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Komisi Vatikan Mulai Tinjau Panduan Etika Penggunaan Kecerdasan Buatan",
+      "original_title": "Vatican Commission on Artificial Intelligence in Early Stages of AI Guidelines",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJqUktpbDBBM3hSSkVkcFV5ZExOR09HYUM5TEV6N1ZwMUl1UkdzNWVaa1VDb0VrOXhDMGE1dWl3RndoYVFpNWpnM3FWb2IyQ1laenZnamhXNFY0eEswdEdHN05MV3liNDIzLVNhckVISHVPZkYxOGdfMy1tT1pUSWtKY0s0QlM3ZEkycE9RWC1QVjNMSy0xSF9OVW5yTGV5RGxpNzF0YlduaC16Y1RiaHNoVkdGNnZWcm9nQkZn?oc=5",
+      "source": "Rome Reports",
+      "published_date": "2026-12-06",
+      "summary": "Komisi Khusus Vatikan mulai merumuskan panduan moral dan etika terkait pengembangan serta penggunaan kecerdasan buatan dalam kehidupan manusia. Inisiatif ini berfokus pada pelindungan martabat manusia dan memastikan perkembangan AI tetap berorientasi pada kebaikan bersama.",
+      "takeaways": [
+        "Vatikan mengambil peran aktif dalam mengawal dimensi moral dan etis dari pesatnya perkembangan AI.",
+        "Panduan difokuskan pada pelindungan martabat manusia, kesetaraan, dan keadilan sosial.",
+        "Menunjukkan pentingnya perspektif etika moral di tengah percepatan inovasi teknologi global."
       ],
       "category": "Artificial Intelligence"
     },
@@ -2351,34 +2477,6 @@
         "Australia mendirikan regulator keamanan AI akibat pelanggaran akses portal pemerintah.",
         "Pengawasan difokuskan pada perlindungan data publik dan kedaulatan digital negara.",
         "Insiden ini memicu tindakan regulasi yang lebih tegas terhadap pengembang sistem AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Sindikat Kejahatan Manfaatkan AI Penyamaran Eksekutif Perusahaan untuk Penipuan Rp2 Triliun",
-      "original_title": "Trio used AI to impersonate corporate execs, defrauding companies of nearly $130 million: DOJ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbk9teEswQnFheDJOb2dhZFdVOUFjM1UwaUFtNERMN0FLekk2QjllUmdmajhJaW9Ga0ZreklrNmRiNmZObnVQYkZZam1VcDBORC1PWGZ3eUkyaXA3NkxkVWJ5dDgwVk9GS01BRzItVFVQb2hDeEEyVmlrY2Vsd3huSGIzby14eTlCa0F2VzRnMFd6bUxkQjlPZWdOcXI1TDZJejJMZNIBqgFBVV95cUxQdUU2TkVGZmktVTFmVmRXX3lIQnNJamJFbGlMR2ZHa1lEcm5Bb0NaZ0FnZnBvWjA1TzNBbHBEb1A4cGJXVlQweFJfaWdjR2h2N2YtMXhiczJvQXBpTERNaUY5UXpOMno1YmdSOFN1OEp3NUV4TVB5bHhSS0tpeFFOcHdTT1Z6dk1iZk5LTk9jeHFvTnNuUXJWdGMtQjZlQ19NMWJwR29FS19fdw?oc=5",
-      "source": "Breaking News, Latest News and Videos",
-      "published_date": "2026-11-06",
-      "summary": "Departemen Kehakiman AS membongkar kasus penipuan besar di mana tiga pelaku menggunakan teknologi suara dan kloning berbasis AI untuk meniru identitas eksekutif tingkat atas. Melalui teknik rekayasa sosial ini, mereka berhasil mengelabuhi berbagai korporasi dan menguras dana hingga hampir 130 juta dolar AS. Penangkapan ini mempertegas ancaman nyata dari penyalahgunaan AI generatif di bidang siber.",
-      "takeaways": [
-        "Penggunaan AI generatif seperti suara tiruan (deepfake audio) mempercanggih kejahatan siber.",
-        "Sektor bisnis membutuhkan protokol verifikasi identitas internal yang lebih ketat.",
-        "Penegak hukum kian aktif mengusut kejahatan finansial berskala besar yang memanfaatkan AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Perkembangan AI Hadapi Regulasi Ketat dan Potensi Hambatan Usai Pemilu",
-      "original_title": "AI faces tighter guardrails and potential growth roadblocks after election",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTJyNTNudDNwRXFGUnhIbEhZNVFxZWNlR2lKalc0dmh5bjIyYmp5cGJpd0d4N3BGaHZHRk0wNV9wbWk1U3NZMkg1aTM0YlBZMHNTYkJKTEROVVZjTU5FQ2dRZHBoM2RhRjFodWVDdEZqWk8zc1VlcEJuZEZBaXhPVEQ1ak1odmU0Zi1jV2EzOG1xZTIyX0d3aE9uc0NYZ28xZzRnT1FR0gG6AUFVX3lxTFBoU1JIaFp5SEc2d05McmNhby16cGR5NUlNVmN6WGZnTTNrX1A1aWFyZEhIT3BfNm1ENU9DX2dEeVVVdTAzT1JBUnRtVWtNVTRGczZuWmc3V0hXU0ViOTNZRmVmVXRhRjZUSXZkWHQ5UUlfNDFTUDJLLVp3UXNYLUh0YkxqdmhvU0RGamp2T2V2N2dHODVRRkhCU3RmN3FmQ1VOeXN0S1o1bjdybDFhYm5IYXJ6cFZBTGUwUQ?oc=5",
-      "source": "WKYT",
-      "published_date": "2026-11-06",
-      "summary": "Dinamika politik pasca-pemilu diperkirakan akan memperketat pengawasan dan aturan hukum terhadap industri kecerdasan buatan. Pemerintah dan regulator berencana memberlakukan batasan ketat untuk melindungi privasi data serta mencegah manipulasi informasi. Kebijakan baru ini diprediksi akan memperlambat laju laju pertumbuhan beberapa perusahaan AI yang belum siap beradaptasi.",
-      "takeaways": [
-        "Perubahan lanskap politik memicu pengawasan regulasi yang jauh lebih ketat bagi pengembang AI.",
-        "Perusahaan teknologi harus menyesuaikan strategi bisnis dengan aturan privasi dan etika baru.",
-        "Pertumbuhan eksponensial sektor AI berpotensi mengalami fase penyesuaian (slowdown)."
       ],
       "category": "Artificial Intelligence"
     }
