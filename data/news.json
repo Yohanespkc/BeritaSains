@@ -1,7 +1,119 @@
 {
-  "last_updated": "2026-12-08T10:20:15.460712+00:00",
-  "total_articles": 177,
+  "last_updated": "2026-12-09T10:26:26.760785+00:00",
+  "total_articles": 187,
   "articles": [
+    {
+      "title": "CIA Dilaporkan Berbagi Intelijen Ekonomi Rahasia dengan Perusahaan AI Terkemuka",
+      "original_title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
+      "source": "The Washington Post",
+      "published_date": "2026-12-09",
+      "summary": "Badan Intelijen Pusat AS (CIA) mulai membagikan informasi ekonomi dan teknologi rahasia kepada perusahaan kecerdasan buatan terkemuka di Amerika Serikat. Langkah ini bertujuan untuk memperkuat daya saing nasional serta mengantisipasi persaingan teknologi global. Kebijakan tersebut menandai kolaborasi erat yang belum pernah terjadi sebelumnya antara pengembang AI swasta dan lembaga intelijen pemerintah.",
+      "takeaways": [
+        "CIA secara aktif membagikan intelijen ekonomi rahasia kepada pengembang AI terkemuka.",
+        "Strategi ini dirancang untuk menjaga keunggulan teknologi AS atas ancaman geopolitik global.",
+        "Langkah ini mempertegas integrasi antara sektor kecerdasan buatan swasta dan keamanan nasional."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Oura Bergabung dalam Proyek AI ARPA-H untuk Penanganan Gagal Jantung",
+      "original_title": "Oura joins ARPA-H’s heart failure AI moonshot",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVgxQWZNbGh2aWFXeHE3TVhmWnNFT1JnY0EyYllOaThHZVVnOVVlX0NQYUJmY1pnWTc0REkzYjQ3MG1YZFdtT3BvS0wwMlh4MjVkMHdtRzdHWURvb3BJdWU5dDNyVGF2bW1tYldtaDJtTmxiX3VZaG9VbWMycWctMnNiMkY1VUt6VmdXZ2JB?oc=5",
+      "source": "STAT",
+      "published_date": "2026-12-09",
+      "summary": "Perusahaan perangkat wearable Oura mengumumkan kemitraannya dalam inisiatif besar ARPA-H yang memanfaatkan kecerdasan buatan untuk mendeteksi serta mengelola gagal jantung. Dengan memanfaatkan data biometrik real-time dari pengguna, AI diharapkan mampu mengenali sinyal awal perburukan kondisi kesehatan secara presisi. Inovasi ini menjadi langkah signifikan dalam menghubungkan bioteknologi pemantauan tubuh dan solusi medis berbasis kecerdasan buatan.",
+      "takeaways": [
+        "Oura bekerja sama dengan ARPA-H untuk memanfaatkan AI dalam memprediksi gagal jantung.",
+        "Penggunaan data biometrik wearable memungkinkan deteksi dini penyakit secara non-invasif.",
+        "Kolaborasi ini memadukan pemantauan bioteknologi pribadi dengan algoritma medis canggih."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Kecerdasan Buatan dalam Ilmu Hayati: Tantangan Persetujuan Medis di Era AI",
+      "original_title": "Artificial Intelligence In Life Sciences: Informed Consent In The Age Of AI",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZGJBNC1FWnI0TEo0d29DSGRhejg1ckhVLTUwUUE5aHRtTEpncVlBaWxaNnBPZlB0ZHZDVDNxMzMxUERxdGc4Vl9JQWhldFJtb0tZMHJReF9JM1JNVWRSWmpJT0lMTVcxRXdla1kxeHE5N3JNcDMwYTZPSmlDdmt5QkNZQTRDc1pQM2ZpbTFpTndtSERIR3J5ejRlRlVFR3hkSTliVVAtaGI5V21XTnhPTjVIZFlUWDBmSGJpZ3g2VUxaclAtVFpRU1R6bDNJTW10S2h3ZWRxVXdLd0dKZGFLTFEtRFVaV05FTXU4WEdJM3dVdGlN?oc=5",
+      "source": "Legal 500",
+      "published_date": "2026-12-09",
+      "summary": "Penggunaan algoritma AI dalam ilmu hayati dan riset biomedis memicu perdebatan baru mengenai mekanisme persetujuan tindakan medis (informed consent). Kompleksitas model AI sering kali menyulitkan pasien dan peneliti untuk memahami secara penuh bagaimana data genom dan biologis mereka diolah. Artikel ini menyoroti pentingnya pembaruan regulasi etika dan hukum guna melindungi privasi serta hak-hak pasien.",
+      "takeaways": [
+        "AI dalam riset ilmu hayati mengubah standar etika dan hukum informed consent.",
+        "Ketidaktransparanan algoritma AI menyulitkan pemahaman penuh atas pengolahan data biologis pasien.",
+        "Regulasi baru diperlukan untuk menyeimbangkan inovasi biomedis dan perlindungan data pribadi."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Departemen Kehakiman AS Rilis Panduan Kepatuhan Perusahaan untuk Penggunaan AI",
+      "original_title": "Justice Department issues guidance on evaluating corporate compliance programs for artificial intelligence",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXy04d0hobzFaNkx1emFkSkxHSG1HOEQtOGU5YkVRYi1NZF92Y2RQbmczVjZLc0s4UndQcW5NY3E2ZnJnNFlMZmI2N3ZJdGt3RFhVUG5FLTJiWXJ1LWxkZkFWR2tYbWNBX0kwWGRXVW1wdk5od1hTdXh0RmZrNHg1TXlycGFGT0ZrUEdOTE82VnAyYy1paFkyQmliNU4ta1Z6X1FXNzV0WkZaVEFaMnhoQzhIaXEzV2lpNFYySVdFN09HQnFKdjQxcE9lRW5Rc0ZVOVVrUXlKUTZQZjgwREo0d2l6WWowTkE?oc=5",
+      "source": "Herbert Smith Freehills Kramer",
+      "published_date": "2026-12-09",
+      "summary": "Departemen Kehakiman Amerika Serikat menerbitkan pedoman baru bagi perusahaan untuk menilai serta mengelola risiko yang ditimbulkan oleh kecerdasan buatan. Panduan ini mewajibkan dunia usaha memastikan bahwa sistem AI yang mereka gunakan tidak melanggar hukum, memicu diskriminasi, atau disalahgunakan. Keputusan ini menjadi acuan penting dalam penegakan hukum dan tata kelola AI korporasi.",
+      "takeaways": [
+        "Departemen Kehakiman AS merilis acuan resmi tata kelola risiko penggunaan AI korporasi.",
+        "Perusahaan diwajibkan memantau kecerdasan buatan agar tidak melanggar regulasi hukum.",
+        "Fokus utama panduan mencakup mitigasi penyalahgunaan teknologi dan perlindungan data."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Australia Jadi Korban Terbaru Gelombang Peretasan Berbasis Kecerdasan Buatan",
+      "original_title": "Australia latest victim in global surge of AI-fuelled hacks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
+      "source": "Reuters",
+      "published_date": "2026-12-09",
+      "summary": "Australia menghadapi lonjakan serangan siber canggih yang memanfaatkan teknologi kecerdasan buatan untuk menembus sistem pertahanan keamanan nasional dan swasta. Fenomena ini menunjukkan bagaimana lanskap ancaman siber kini bergeser ke penggunaan peretasan otomatis berkecepatan tinggi. Otoritas keamanan global menyerukan peningkatan infrastruktur pertahanan siber berbasis AI untuk membalas ancaman tersebut.",
+      "takeaways": [
+        "Australia diserang oleh gelombang peretasan siber yang didukung oleh AI canggih.",
+        "Kecerdasan buatan memungkinkan peretas melakukan serangan dengan otomatisasi dan skala lebih besar.",
+        "Infrastruktur pertahanan siber perlu ditingkatkan secara global untuk menangkal peretasan berbasis AI."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Peneliti University of Utah Raih Enam Penghargaan AI Moonshot",
+      "original_title": "U researchers win six Utah AI Moonshot awards",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXIzSi1yLVVzOGpiUG5sRDlwd0FuQXJ0YU1fV0ZBbXdobFNrN1ptWWYtWGJZUnVBRGl5a2pla3pBanpCVENoMVBtbXk2M250WXlkbjlzaHBiWUJ2YzJSTTdBQmpFNDNraEFseU9saGhfU1VjcjBFdy1UT0xZaG5YVW54ZXFzWElYVklOTQ?oc=5",
+      "source": "The University of Utah",
+      "published_date": "2026-12-09",
+      "summary": "Para peneliti dari Universitas Utah berhasil meraih enam penghargaan dalam program Utah AI Moonshot untuk pengembangan proyek kecerdasan buatan mutakhir. Riset yang didukung mencakup berbagai bidang strategis mulai dari komputasi cerdas hingga aplikasi AI dalam sains terapan. Pencapaian ini memperkuat posisi institusi akademik tersebut sebagai pusat inovasi dan riset AI unggulan.",
+      "takeaways": [
+        "Enam proyek riset Universitas Utah memenangkan hibah prestisius Utah AI Moonshot.",
+        "Penelitian mencakup pengembangan solusi AI mendasar dan terapan untuk masalah kompleks.",
+        "Dukungan dana ini mengakselerasi peran akademisi dalam inovasi kecerdasan buatan."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Ilmuwan Mulai Atasi Tiga Tantangan Utama dalam Pengembangan AI",
+      "original_title": "Researchers tackle three challenges facing artificial intelligence",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWjhicjVVNHlLZzd4eE4tMTQ2SUxDRHl0em1CSHFoTmpnT2pJc0dNSTFRZTdaQXd6YTB3TlhCWm5TTEdQV3pYUXAtS05RMU9kckgwU0pyTENfT0ZSUlFoTDd0YmtScENWdGI2N3M4eGZaY09nS2RKSWtYOA?oc=5",
+      "source": "Tech Xplore",
+      "published_date": "2026-12-09",
+      "summary": "Para peneliti komputer berfokus memecahkan tiga hambatan besar dalam pengembangan kecerdasan buatan, yaitu konsumsi energi, keandalan model, dan privasi data. Melalui pendekatan arsitektur komputasi baru, mereka berusaha menciptakan AI yang lebih ramah lingkungan serta aman digunakan masyarakat luas. Langkah ini sangat krusial agar pertumbuhan eksponensial teknologi AI tetap efisien dan berkelanjutan.",
+      "takeaways": [
+        "Peneliti merancang solusi atas masalah efisiensi energi, keandalan, dan privasi pada AI.",
+        "Inovasi arsitektur komputasi baru menjadi kunci untuk menekan konsumsi daya sistem AI.",
+        "Solusi ini penting untuk memastikan keberlanjutan dan kepercayaan publik terhadap teknologi AI."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "The New York Times Gugat Divisi AI SpaceX Terkait Pelanggaran Hak Cipta",
+      "original_title": "New York Times sues SpaceX’s AI division over copyright claims",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONnpYQktTazdPMkIzRUJIdDRIamdhb3I5QmlhSl9xOU1DWGc1cnFtVWZ5aXlsa2NmMmxxY3M2dlF4T3dONUxGc2NPdEw0X1NXc2ppZ1ExV1EyNjhpMEpvV2hXNlF2enF4Q0ZSSHkxRHo3WlZxdnVKbU8zVDJjUUJzd2hWNHdTRkZCQ0Qxc0M3QmtaQQ?oc=5",
+      "source": "Northwest Arkansas Democrat-Gazette",
+      "published_date": "2026-12-09",
+      "summary": "Surat kabar The New York Times melayangkan gugatan hukum terhadap divisi AI milik SpaceX atas dugaan penggunaan artikel berita secara tidak sah untuk pelatihan model AI. Kasus ini menambah panjang daftar perselisihan hukum antara media massa dan raksasa teknologi mengenai hak kekayaan intelektual. Hasil dari persidangan ini diperkirakan akan membentuk standar baru mengenai kompensasi penggunaan data jurnalistik dalam industri kecerdasan buatan.",
+      "takeaways": [
+        "The New York Times menuntut divisi kecerdasan buatan SpaceX atas dugaan pelanggaran hak cipta.",
+        "Gugatan memicu perdebatan legal tentang hak penggunaan data media untuk pelatihan model AI.",
+        "Hasil persidangan dapat menetapkan preseden hukum baru terkait lisensi konten bagi pengembang AI."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
@@ -141,6 +253,34 @@
         "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
       ],
       "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Departemen Keuangan AS Cari Solusi AI Industri untuk Jaringan Intelijen Luar Negeri",
+      "original_title": "Treasury Seeks Industry Input on AI Prototype for Foreign Intelligence Network",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcEZHMUN6TEFmbVBQRE5ITi1PZGZJZW96WVdpNXI4Z2pOVHlIMU05WmdhQ0pRNno5S2d5b18wclEyaFFrZndmWWU3TWwtY1FiaVA2aEtMWVJGUk9FSHZjTmJQNU9OOUdzZWdUeXdBcFRFbFR1RUdEeVVuZ2hvT2NQSHNSWmNTb0VUS3ZlNWZDNE03ckp1UGlV?oc=5",
+      "source": "ExecutiveGov",
+      "published_date": "2026-12-08",
+      "summary": "Departemen Keuangan Amerika Serikat mengundang para pelaku industri teknologi untuk mengembangkan prototipe AI guna memperkuat analisis intelijen keuangan luar negeri. Sistem berbasis AI ini dirancang untuk mendeteksi ancaman kejahatan keuangan internasional dan sanksi ekonomi dengan lebih cepat dan akurat. Kemitraan ini menunjukkan peningkatan adopsi teknologi cerdas dalam analisis strategi keuangan global.",
+      "takeaways": [
+        "Departemen Keuangan AS mencari prototipe AI industri untuk jaringan intelijen keuangan.",
+        "Teknologi ini bertujuan mempercepat analisis dan deteksi risiko sanksi serta kejahatan keuangan internasional.",
+        "Penggunaan AI memperkuat pemantauan aliran dana global demi keamanan nasional."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "UC San Diego Hadirkan Kuliah AI Lintas Disiplin untuk Seluruh Program Studi",
+      "original_title": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTdKV01qQ2ZTS2t0NURMRXpJTHBadVdqZmdQM09zaDdpUklfS0JtT3JiOGhWUlhzdTlTaUl5Q19KZ1k2RmtVQWZNTHZRT0FxVlRIbEtXTlV1VU9XaWdaRFVnQkUtX2VMdWEyaWVCLUNDaFJ5bEc1VVlnSXhZMTFsalZoNVNCcGlrN2Y4dkRQUEVqR0t2SGpTeTZ5R1MzT1FWeVVfQm1JMzd4cHdkQ1VMd2xSNGtPUTZaNUxhX3VyczBlQQ?oc=5",
+      "source": "UC San Diego Today",
+      "published_date": "2026-12-08",
+      "summary": "University of California San Diego meluncurkan program mata kuliah baru yang membawa literasi AI ke seluruh jurusan akademik. Langkah ini bertujuan membekali mahasiswa dari seni, humaniora, hingga sains dengan pemahaman praktis dan etis penggunaan kecerdasan buatan. Inisiatif ini mencerminkan kebutuhan global akan tenaga kerja masa depan yang mahir beradaptasi dengan AI.",
+      "takeaways": [
+        "UC San Diego membuka mata kuliah AI interdisipliner untuk mahasiswa dari seluruh jurusan.",
+        "Program ini memadukan pemahaman teknis AI dengan wawasan etika serta aplikasinya di pelbagai bidang.",
+        "Inisiatif ini mempersiapkan lulusan perguruan tinggi menghadapi transformasi digital di dunia kerja."
+      ],
+      "category": "Sains & Teknologi"
     },
     {
       "title": "Surat Terbuka Bill Gates kepada Kongres AS: Menavigasi Masa Depan dan Regulasi AI",
