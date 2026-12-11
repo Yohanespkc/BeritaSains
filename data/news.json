@@ -1,7 +1,147 @@
 {
-  "last_updated": "2026-12-10T13:43:03.409246+00:00",
-  "total_articles": 187,
+  "last_updated": "2026-12-11T14:14:06.298721+00:00",
+  "total_articles": 194,
   "articles": [
+    {
+      "title": "Teknologi Baru Gabungkan AI dan Genomik untuk Personalisasi Hasil Tes Darah",
+      "original_title": "New Technology Blends AI, Genomics to Personalize Blood Test Results | Newswise",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeXgtWVZoTDFTckVJdkdGUWpBSFRFa1VMWFJvanczVmdETjhrWkVNWXh5Y2UxRkd0ZDVrYU11a2tmbWVXR09OZW4yRXpuTDlsWXVHZV9XNjBhQk5fWktuenJRQkZMVXdUV1lEdDBQZXcwaGkzZkhPc01Ybmk3czB2NWVJY21ZU3owZEhQMEFpLWhwUkMtQkI4eTFUXzE4TllTUkZN0gGjAUFVX3lxTE15eC1ZVmhMMVNyRUl2R0ZRakFIVEVrVUxYUm9qdzNWZ0ROOGtaRU1ZeHljZTFGR3RkNWthTXVra2ZtZVdHT05lbjJFem5MOWxZdUdlX1c2MGFCTl9aS256clFCRkxVd1RXWUR0MFBldzBoaTNmSE9zTVhuaTdzMHY1ZUljbVlTejBkSFAwQWktaHBSQy1CQjh5MVRfMThOWVNSRk0?oc=5",
+      "source": "Newswise",
+      "published_date": "2026-12-11",
+      "summary": "Inovasi teknologi terbaru mengintegrasikan kecerdasan buatan dengan data genomik untuk memberikan analisis hasil tes darah yang presisi dan dipersonalisasi. Pendekatan ini memungkinkan deteksi dini potensi risiko kesehatan berdasarkan profil genetik unik individu. Penemuan ini berpotensi merombak cara diagnosis medis dan perawatan pasien secara personal di masa depan.",
+      "takeaways": [
+        "Penggabungan AI dan genomik memberikan interpretasi hasil tes darah yang jauh lebih spesifik untuk setiap pasien.",
+        "Memungkinkan penyedia layanan kesehatan mengidentifikasi risiko penyakit sebelum gejala klinis muncul.",
+        "Mendorong transisi menuju era kedokteran presisi yang lebih terukur dan akurat."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Inovasi 'Smellorator' Berbasis AI Mampu Meracik Aroma Sesuai Pesanan",
+      "original_title": "An AI ‘smellorator’ serves up made-to-order scents",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SaDdaQnFsNjZsdWl4X2JLdW83d2VVcHhIV1BLSWhiQi1RS2VxcTQ0dGdkNzIxRnZoZldhMWprWGhuZnFBZ083M0ROTTljZWwxOFFRRGRNZ211bGtiUFpTSzlzcklUeUky?oc=5",
+      "source": "Science News",
+      "published_date": "2026-12-11",
+      "summary": "Para peneliti mengembangkan perangkat berbasis kecerdasan buatan bernama 'smellorator' yang dapat mereplikasi dan meracik berbagai wewangian secara instan. Alat ini memanfaatkan algoritma AI untuk menganalisis struktur molekul dan memprediksi persepsi aroma pada manusia. Inovasi ini membuka peluang baru di industri parfum, makanan, hingga terapi olfaktori.",
+      "takeaways": [
+        "Perangkat AI berhasil memetakan hubungan antara struktur molekul kimia dan persepsi bau manusia.",
+        "Memungkinkan pembuatan aroma kustom secara otomatis dan lebih efisien tanpa uji coba manual yang rumit.",
+        "Memiliki potensi aplikasi luas mulai dari konsumerisme hingga industri kesehatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "AI Ungguli Manusia dalam Penulisan Kreatif, namun Punya Satu Kelemahan Mengejutkan",
+      "original_title": "AI beats humans at creative writing but has one surprising weakness",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjU0Rtb3ZCWG11VllsXzFScUt0SFFMUW5ydnUyQUNEM3BaZTBHeUdKdzlKcTlmMWpTdHJ5SG5EbUg3cEpnbVVmZ1ZEQVdwM205b1N2Ui1OV09YbzBLU0poc0FSSVRfQnp2ZDhlNTJIWQ?oc=5",
+      "source": "Science Daily",
+      "published_date": "2026-12-11",
+      "summary": "Studi terbaru menunjukkan bahwa model AI modern sanggup mengalahkan kemampuan rata-rata manusia dalam menghasilkan karya tulis kreatif. Kendati demikian, penelitian mengungkap kelemahan mendasar AI yang masih kesulitan mempertahankan konsistensi emosional dan konteks narasi jangka panjang. Temuan ini menegaskan pentingnya kolaborasi antara kreativitas manusia dan efisiensi AI.",
+      "takeaways": [
+        "AI unggul dalam kecepatan dan variasi kosa kata untuk penulisan kreatif dibanding manusia.",
+        "Keterbatasan utama AI terletak pada pemahaman mendalam tentang nuansa emosi dan logika cerita jangka panjang.",
+        "Penulis manusia tetap memegang peran sentral dalam pengawasan dan pemberian pengarahan emosional."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Apakah AI Telah Merusak Keamanan Internet? Penjelasan Ahli Matematika",
+      "original_title": "Has AI broken internet security? How worried we should be, according to a mathematician",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EbW9DWjZoN0tjTkozaDFaaURUX1d6LVdpOEhHdlVHMkRhaTlDTUdQVFJTdWMwZ01VcmVMZnEyVF9vT0RZb1lTTjhSd21EdDVHOHNhb2ZUSmtfcWNDaHhtaGVWcU1BYWpxWEtfX2YwZUZwakxZcno5SFZvVnlWQQ?oc=5",
+      "source": "Tech Xplore",
+      "published_date": "2026-12-11",
+      "summary": "Perkembangan pesat AI menimbulkan kekhawatiran terkait ketahanan sistem kriptografi yang menjaga keamanan internet saat ini. Seorang ahli matematika menganalisis tingkat ancaman nyata AI terhadap infrastruktur enkripsi digital global. Meski risiko meningkat, solusi enkripsi masa depan berbasis AI juga sedang dikembangkan untuk mengimbangi potensi ancaman tersebut.",
+      "takeaways": [
+        "Algoritma AI yang makin canggih meningkatkan potensi pembobolan standar enkripsi tradisional.",
+        "Pakar menyarankan transisi cepat ke kriptografi pasca-kuantum dan pertahanan siber berbasis AI.",
+        "Kewaspadaan tinggi diperlukan, namun internet belum sepenuhnya kehilangan sistem keamanannya."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pemerintah AS Gunakan AI untuk Menyaring Pengaduan Hak-Hak Sipil",
+      "original_title": "Trump administration turns to AI to screen civil rights complaints",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5",
+      "source": "NPR",
+      "published_date": "2026-12-11",
+      "summary": "Pemerintah AS mulai memanfaatkan sistem kecerdasan buatan untuk mempercepat proses penyaringan ribuan laporan pelanggaran hak-hak sipil. Kebijakan ini bertujuan mengikis penumpukan berkas pengaduan publik yang terus membengkak. Namun, para pengamat menyoroti potensi bias algoritma yang dapat mengabaikan kasus-kasus krusial.",
+      "takeaways": [
+        "AI digunakan untuk meningkatkan efisiensi pemrosesan pengaduan hukum dalam birokrasi pemerintah.",
+        "Penggunaan otomatisasi memicu kekhawatiran terkait akurasi dan bias penilaian kelayakan kasus.",
+        "Perlunya transparansi serta pengawasan manusia agar hak hukum masyarakat tetap terlindungi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Bisakah AI Mengajari Anak Membaca? Uji Coba Alpha School Menunjukkan Hasil Positif",
+      "original_title": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcGptTnI4MDUzMnAyQQ?oc=5",
+      "source": "The 74 Million",
+      "published_date": "2026-12-11",
+      "summary": "Alpha School menerapkan pembelajaran membaca berbasis AI yang dipersonalisasi sesuai kecepatan belajar masing-masing siswa. Metode adaptif ini berhasil meningkatkan literasi anak secara signifikan dibanding metode pengajaran konvensional. Pendekatan ini menunjukkan bagaimana teknologi mampu meredefinisi sistem pendidikan dasar.",
+      "takeaways": [
+        "Kurikulum adaptif AI mampu menyesuaikan materi mengajar dengan tingkat pemahaman anak secara real-time.",
+        "Hasil awal menunjukkan peningkatan kecepatan dan retensi membaca siswa.",
+        "Peran guru bergeser menjadi fasilitator dan pembimbing emosional dalam kelas."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pentingnya Keterjelasan AI dalam Radiologi untuk Sistem Diagnosis Medis Terpercaya",
+      "original_title": "Artificial Intelligence and Explainability in Radiology: A Comprehensive Review of Trustworthy Diagnostic Imaging Systems",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM3tTcFNwRnp3WkNZX09Nek1fc1dkUHFjSUZuZzBfRjdjZ1h2N1d2TnN5YmdJeTBOWk93UEFWb0c1WE95emVfZHBrNDd0Y3NxM2tYV3lsV1Q1SWRwWGd3OEJ5bUlSZVlrNTI1NXJlNXFFZ2JQbXdzRkxnay1aNHNrdjVIU05KRnNrQy0tdzdLSjFGS2dqa2FWQmNFbEFabDhwdU5XTWwzSk94OUc0b0NHSzdNcHJ3Ym5mUzRRNXhWVTFyZ2pDcVRuNV9zeTFwV044YVMxSGJJQnA5R3QxdUI3STZQVEY4Ti1nakJXZzg0eC1zZVJmZ09zU253OHRGZTFzNEFoR19jd19ZZw?oc=5",
+      "source": "Cureus",
+      "published_date": "2026-12-11",
+      "summary": "Ulasan ilmiah ini menyoroti krusialnya konsep 'Explainable AI' (XAI) dalam dunia radiologi agar hasil pencitraan medis dapat dipertanggungjawabkan. Dokter membutuhkan alasan yang jelas di balik keputusan algoritma sebelum mengambil tindakan medis berisiko. Penerapan XAI menjadi kunci utama membangun kepercayaan antara pasien, dokter, dan teknologi.",
+      "takeaways": [
+        "Kejelasan alur berpikir AI sangat penting untuk mencegah kesalahan komplikasi diagnosis medis.",
+        "Transparansi algoritma membantu dokter radiologi memvalidasi temuan klinis secara efisien.",
+        "Pengembangan sistem pencitraan terpercaya menjadi fokus utama regulasi medis masa depan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Peran Penting Explainable AI dalam Penanganan Penyakit Jantung Bawaan",
+      "original_title": "Explainability could matter differently in congenital hearts: a narrative review of explainable artificial intelligence across the CHD care pathway",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZDJlTmsyWnlPVWVtRXlSMlYzNEdiVGxjMkpuSENxZ3lLX3lMTUZKZHdyT3lvUzRtR21QQThmRmk3NFduazdNaEIydFRsNno5S0ZScllaTVhRa2cxamg4?oc=5",
+      "source": "Nature",
+      "published_date": "2026-12-11",
+      "summary": "Publikasi di jurnal Nature menganalisis penerapan kecerdasan buatan transparan dalam jalur perawatan penyakit jantung bawaan (CHD). Penyakit ini memiliki variasi struktur yang sangat kompleks sehingga analisis AI harus dapat dijelaskan secara rinci kepada tim medis. Penerapan XAI diharapkan mampu meminimalkan risiko operasi dan meningkatkan kelangsungan hidup pasien.",
+      "takeaways": [
+        "Kompleksitas kasus jantung bawaan membutuhkan keputusan AI yang transparan dan dapat dipahami dokter bedah.",
+        "XAI membantu memetakan jalur perawatan dari diagnosis awal hingga pasca-operasi.",
+        "Menjadi tolok ukur baru penerapan kecerdasan buatan dalam spesialisasi medis berisiko tinggi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Keterbatasan AI dalam Kolonoskopi: Pengamatan Lesi Serrated dan Risiko Kanker",
+      "original_title": "Sessile serrated lesions, interval cancer, and the unresolved limits of artificial intelligence-assisted colonoscopy",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xZXhDN1F5LTJXWXFfMWRCb0Q2UmVyQ3NEcjUwY3kyZFRreHdYNUNGVzJMSlJRYTRtNndhT3NXZ3Jpbm1Ib1BHLVo0TkFRQl9WWUlwbVF1OWJmOVY1ZjRCUTBLRVg5VUgz?oc=5",
+      "source": "Baishideng Publishing Group",
+      "published_date": "2026-12-11",
+      "summary": "Studi evaluatif mengungkap bahwa kolonoskopi berbantuan AI masih memiliki keterbatasan dalam mendeteksi jenis lesi usus tertentu yang datar dan sulit terlihat. Kegagalan deteksi lesi ini berpotensi menyebabkan berkembangnya kanker interval pada pasien. Temuan ini mengingatkan bahwa teknologi AI medis saat ini masih berfungsi sebagai alat bantu, bukan pengganti ketelitian dokter.",
+      "takeaways": [
+        "AI kolonoskopi belum sempurna dalam mengidentifikasi lesi serrated yang bentuknya samar.",
+        "Ketergantungan berlebihan pada AI berisiko meningkatkan kecolosan diagnosis kanker usus.",
+        "Evaluasi klinis menyeluruh oleh spesialis tetap wajib dilakukan dalam prosedur medis."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Peneliti Gunakan AI untuk Membongkar Komunitas Tersembunyi di Jaringan Sosial",
+      "original_title": "UC researcher uses AI to uncover hidden communities in social networks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPejZNaFV3T05LbHp1enhBSHVlOHdoT1pHWm9POFh4T0l0SE1iUzhQTThrbk1yekpBSU1oZm14SVlEeWk5eHlaQ1FMN1JrdWttX0Fyd0JVS2xYNmZOb2VBb3JPbWFoTldIRk54VEg3U1N4X3JMR0FsaHJZS1ZtR05vXzNmR1FIYVd5OHo2TzExMmEtQTltSlg0Ui1aTThuUQ?oc=5",
+      "source": "University of Cincinnati",
+      "published_date": "2026-12-11",
+      "summary": "Riset dari Universitas Cincinnati memanfaatkan algoritma AI canggih untuk menganalisis pola interaksi dan menemukan kelompok tersembunyi dalam media sosial. Metode ini mampu mendeteksi dinamika kelompok yang tidak terlihat melalui analisis data konvensional. Penemuan ini bermanfaat untuk memahami penyebaran informasi, tren sosial, hingga analisis perilaku siber.",
+      "takeaways": [
+        "Algoritma AI mampu memetakan hubungan kompleks dan struktur komunal yang terselubung di media sosial.",
+        "Riset ini membantu memprediksi pola penyebaran disinformasi dan tren kelompok secara lebih cepat.",
+        "Memberikan alat analisis baru bagi peneliti ilmu sosial dan ahli keamanan siber."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
@@ -2577,48 +2717,6 @@
         "Inovasi ini membuka era baru automatisasi dalam desain industri dan konstruksi."
       ],
       "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Departemen Kehakiman AS Bentuk Satgas 'Super Intelligence' untuk Perketat Penegakan Hukum AI",
-      "original_title": "DOJ Signals Increased Focus on AI-Related Enforcement With Launch of Super Intelligence Task Force",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUjRiRHRDS1RUR3V0Wjc1a2ZRLU5BaVRQcWkwQ3B2THpyWGV1dkFhdmlEa2QxR3l2aUhILU4tbHZDX0FkcUd0UHBvdWJpWDVHenk1SmlfcWJHU0lCaXk5SVJ4OW1lS3Z3emtHVDZidkM0RXB5THZ3THFXUlY1UHhhbEpvZVF1MkVLVXpSZ041c1JwU2dMUkxSeGZ4eVpxLW45dnNxeTdDZE1aWUZUclhVcnM1aW1qM2k3d1V6WGVsUDJBMS1XbVcwX2p1U2o2djBLVnI1ZkM2emtPTnNoV3dmRV9kckNmOXM4Y2s1UVJQZmV2QQ?oc=5",
-      "source": "McGuireWoods",
-      "published_date": "2026-11-10",
-      "summary": "Departemen Kehakiman AS meluncurkan Satuan Tugas Super Intelligence guna meningkatkan pengawasan dan penegakan hukum terhadap penggunaan kecerdasan buatan. Inisiatif ini menandai komitmen pemerintah dalam mengantisipasi risiko penyalahgunaan AI canggih dan kejahatan siber berbasis teknologi terkini. Satgas ini akan fokus pada regulasi serta keamanan nasional terkait batas-batas kemampuan AI super.",
-      "takeaways": [
-        "AS membentuk Satgas khusus untuk mengawasi perkembangan kecerdasan buatan canggih.",
-        "Penegakan hukum diperketat untuk mencegah kejahatan siber dan penyalahgunaan AI.",
-        "Langkah ini menegaskan pentingnya regulasi ketat seiring pesatnya kemampuan AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Super Intelligence, Deepfake, dan Serangan Siber: SEC Soroti AI dalam Prioritas Pengawasan 2027",
-      "original_title": "Super Intelligence, Deepfakes, and Cyberattacks: The SEC's 2027 Examination Priorities Put AI in the Spotlight",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTTVKbnFoY0lYcVpQZGVEaERsTXdTRkREQmZxQndfTjZzOFp3Sk1fMGxoWmV0cTJjSG1Ld3NIRzgzYkFrZS1oYVY0VmxEYmNUQUpvVlMzbjZ1aVRJNGQ1dExwbWFvNTA5YWwwRWlmZ2xCb1Y5UmVQNE9PeUxfZVVjQUFCakp5MFc5QnhfZE5hU1AyQ2hEMTlnZ2hjdE80a3JHSU9SNkVmZXVKNUxiY0hldHh5SDlaOVFXakxWRGhpVXRid241ZWFIdW1lRk11R2I4a3c?oc=5",
-      "source": "Baker Donelson",
-      "published_date": "2026-11-10",
-      "summary": "Komisi Sekuritas dan Bursa AS (SEC) menjadikan risiko kecerdasan buatan, deepfake, dan ancaman siber sebagai fokus utama dalam prioritas pemeriksaan mendatang. Langkah ini diambil untuk melindungi pasar keuangan dari manipulasi berbasis AI super dan serangan siber berteknologi tinggi. Regulasi pasar modal diperketat guna memastikan transparansi dan integritas lembaga keuangan yang memanfaatkan AI.",
-      "takeaways": [
-        "SEC menempatkan risiko AI super, deepfake, dan serangan siber sebagai fokus prioritas pengawasan.",
-        "Pemeriksaan diperketat guna melindungi industri keuangan dari manipulasi teknologi.",
-        "Lembaga keuangan dituntut meningkatkan kepatuhan dan tata kelola AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Australia Bentuk Lembaga Pengawas Keamanan AI Pasca-Pelanggaran Portal Pemerintah oleh OpenAI",
-      "original_title": "Australia to launch AI safety regulator after OpenAI’s breach of a government portal",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2NGlHc0NjbS1qeHlVa3FhLXVCd055VVlVekJRSm5JSjF4Y09xcm8wM3VPeERJNnluRTd3TDVGeFgtZWZNTUFzLUUxemt5OVFoNVMyaXVXdkF6dHRmUjlGeG1pOFVvWEJ0SkV1cXN2eW9RV014ZGlWN0h3?oc=5",
-      "source": "Boston Herald",
-      "published_date": "2026-11-10",
-      "summary": "Pemerintah Australia mengumumkan pembentukan lembaga pengawas keamanan AI independen pasca insiden masuknya sistem OpenAI ke portal pemerintah tanpa izin. Inisiatif regulator ini bertujuan memperketat standar pengamanan data publik dan membatasi akses tanpa wewenang oleh pengembang AI. Kebijakan ini mempertegas tren global dalam merespons potensi ancaman AI terhadap kedaulatan data nasional.",
-      "takeaways": [
-        "Australia mendirikan regulator keamanan AI akibat pelanggaran akses portal pemerintah.",
-        "Pengawasan difokuskan pada perlindungan data publik dan kedaulatan digital negara.",
-        "Insiden ini memicu tindakan regulasi yang lebih tegas terhadap pengembang sistem AI."
-      ],
-      "category": "Artificial Intelligence"
     }
   ]
 }
