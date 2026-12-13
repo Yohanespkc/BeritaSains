@@ -1,7 +1,119 @@
 {
-  "last_updated": "2026-12-12T14:07:39.194827+00:00",
-  "total_articles": 197,
+  "last_updated": "2026-12-13T12:25:05.823453+00:00",
+  "total_articles": 203,
   "articles": [
+    {
+      "title": "Laporan GitHub Ungkap Baidu Diduga Latih Model AI Gunakan Ribuan Chip Nvidia yang Dilarang",
+      "original_title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM3tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+      "source": "Tom's Hardware",
+      "published_date": "2026-12-13",
+      "summary": "Unggahan bug report yang kini telah dihapus di GitHub mengindikasikan bahwa raksasa teknologi Tiongkok, Baidu, melatih model AI menggunakan ribuan GPU Nvidia B300 yang terkena sanksi ekspor. Kluster komputasi bersandi 'B30Z' tersebut diduga menampung chip tiga kali lebih banyak dibandingkan yang digunakan DeepSeek untuk melatih model V3. Temuan ini menyoroti bagaimana perusahaan teknologi terus berusaha menyiasati pembatasan pasokan semikonduktor canggih.",
+      "takeaways": [
+        "Baidu diduga menggunakan 6.144 GPU Nvidia B300 yang disamarkan dalam kluster 'B30Z'.",
+        "Kluster ini memiliki kapasitas komputasi tiga kali lipat lebih besar dari yang dipakai DeepSeek V3.",
+        "Kejadian ini menunjukkan tantangan besar dalam menegakkan sanksi ekspor teknologi semikonduktor tingkat tinggi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Kecerdasan Buatan Berhasil Temukan Kuasar Kuno Tersembunyi di Data Pengamatan Antariksa",
+      "original_title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVEtbWVqeGdLdTBYYVQwTERUdGNid0NwVDRsOGxwU1pPWUktdHJNU25kQ083UDZBRTBKUU94alIwdWhXekFLbVlDZFRZTlZPUi1nZVZGR3NwY2RlTHdSNHZFaE9yQjE0YVV4aUUySUNBYWpzN0lkYmdhQ1A5S3ZIcUczMzJEcUhpdGl3SF9sS2U5UENp?oc=5",
+      "source": "Universe Today",
+      "published_date": "2026-12-13",
+      "summary": "Para astronom memanfaatkan algoritma AI untuk memindai survei langit dalam dan mengidentifikasi kuasar kuno yang sebelumnya tidak terdeteksi oleh metode konvensional. Penemuan ini membantu para peneliti memahami evolusi awal alam semesta serta pembentukan lubang hitam supermasif pada masa-masa awal kosmos. Penggunaan kecerdasan buatan terbukti secara signifikan mempercepat analisis data astronomi berukuran sangat besar.",
+      "takeaways": [
+        "AI mampu mengidentifikasi kuasar kuno yang luput dari pengamatan manual astronom.",
+        "Penemuan ini memberikan wawasan baru tentang kondisi alam semesta di era awal pembentukannya.",
+        "Pengolahan data antariksa berbasis AI mempercepat penemuan penting dalam astrofisika."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Bill Gates Peringatkan Serangan Siber Akan Terjadi Mingguan Seiring Meningkatnya Ancaman AI",
+      "original_title": "Bill Gates warns cyberattacks will be weekly as AI threats grow",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZIbEFoY0VJeFA5aWs4QzkwMEhVTGM0bFV3V2cyMnlpV1B4aTA4V0hwcDZEVEIzUnJldGZ5bHdBWnpIMGV1OUVTTjBNdk5xeWwxRVM2X05FeVMtTERiSWlUZ2RMY3hjRE0tTDl3T3RZWXFMMGN0d19Vc0lZOFQ2TmVHVUtEcEpVeHBnZ2xRSXhoUnJ5bGpkMUtlRHlObXMwQzgxT0Y3dEhmMXVycUpkdkUzYw?oc=5",
+      "source": "China Labour Bulletin",
+      "published_date": "2026-12-13",
+      "summary": "Bill Gates memberikan peringatan keras bahwa frekuensi serangan siber secara global dapat melonjak hingga terjadi setiap minggu akibat penyalahgunaan teknologi AI oleh peretas. Kemampuan AI untuk mengotomatisasi eksploitasi celah keamanan membuat infrastruktur digital menjadi jauh lebih rentan. Ia menekankan perlunya investasi masif pada sistem pertahanan berbasis AI untuk mengimbangi potensi ancaman tersebut.",
+      "takeaways": [
+        "Pemanfaatan AI oleh peretas berpotensi meningkatkan frekuensi serangan siber secara drastis.",
+        "Sistem keamanan tradisional dinilai tidak lagi cukup untuk menghadapi ancaman peretasan berbasis AI.",
+        "Penguatan pertahanan keamanan siber global berbasis kecerdasan buatan menjadi kebutuhan mendesak."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Wacana Status Hukum AI: Apakah Kecerdasan Buatan Akan Diakui Sebagai Subjek Hukum?",
+      "original_title": "Legal Personhood For AIs: Coming Soon to a State Near You",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XTkNWbjFPZmduLS1OTXNjRWlsQUxqb19TekVKcmpmbUUxeVpMZ0QybDVla0NMMFg3OGVoeXZBRm1ZMUtFc2cyRTAwSS1lelMtdGNyRWtuMk9tWERqbjBlT2VOZC1PTDl0U2ZTY2VTNlJjb2ZmY2tV?oc=5",
+      "source": "The New Atlantis",
+      "published_date": "2026-12-13",
+      "summary": "Perkembangan otonomi agen AI memicu perdebatan hukum mengenai kemungkinan pemberian status subjek hukum (legal personhood) bagi sistem kecerdasan buatan. Langkah ini memunculkan pertanyaan kompleks seputar tanggung jawab atas tindakan AI, kepemilikan aset, hingga implikasi etis bagi masyarakat. Sejumlah pakar dan legislator kini mulai merumuskan kerangka regulasi untuk mengantisipasi era baru ini.",
+      "takeaways": [
+        "Perkembangan otonomi sistem AI memicu perdebatan mengenai hak dan tanggung jawab hukumnya.",
+        "Pemberian status hukum pada AI dapat mengubah lanskap hukum bisnis, kepemilikan, dan liabilitas.",
+        "Para pakar menekankan pentingnya regulasi etis yang matang sebelum kebijakan ini diterapkan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Penyalahgunaan Deepfake AI Makin Marak Targetkan Perempuan di Wilayah Arab",
+      "original_title": "How AI deepfakes are being used against Arab women",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWcwQU42LUVnVWFzdTZ0bjJyUmhCZllINnpMMXBKUnVDZFlER3I4OGtXV1VQc205SDFrY1EzYmlyNW0yOXFBcDdyc3ExaVJqU1RzU3RKTS1GaExyc3Y4X3UzbUhkdlRFTzlLX1hpREl4SmNoOW4yTDg3d1BaVWxYcmJHaVpTTk9mMXlXa0pSYlhvX1BBVVFZ0gGcAUFVX3lxTE55VkY1bHAtSGJKUnJnSHdkUzJiTHlLLUtuSTlJY05hYXhiSldxd3FtVVAweEhUQ0tZb0xGbWkzR2RrcndJTWt2OFIxd0dsNHMxT3VUZ1NUWktET2ctVTlzc2pzTkE3NG9CV0hfRlpHQUVBMHd4T3pnakNHQzQ0V0RKVkZaLTN0WFNiWm1jNkhvSmpUQ3dKMFQ4UUduLQ?oc=5",
+      "source": "Al Jazeera",
+      "published_date": "2026-12-13",
+      "summary": "Teknologi deepfake berbasis AI kian sering disalahgunakan untuk melakukan pelecehan digital dan manipulasi gambar yang menargetkan perempuan Arab. Fenomena ini memicu dampak psikologis dan sosial yang berat akibat kuatnya stigma budaya di wilayah tersebut. Para aktivis mendesak platform teknologi dan pemerintah untuk segera memberlakukan tindakan hukum serta perlindungan teknis yang ketat.",
+      "takeaways": [
+        "Sintesis gambar dan deepfake AI menjadi ancaman nyata bagi privasi dan reputasi perempuan.",
+        "Kombinasi teknologi manipulasi gambar dan stigma budaya memperparah kerentanan korban.",
+        "Dibutuhkan tindakan hukum yang tegas dan mekanisme moderasi konten berbasis AI yang lebih efektif."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "OpenAI Targetkan Penawaran Saham Perdana (IPO) pada Awal 2027 Ikuti Langkah Anthropic",
+      "original_title": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
+      "source": "China Labour Bulletin",
+      "published_date": "2026-12-13",
+      "summary": "OpenAI dilaporkan merencanakan penawaran saham perdana (IPO) pada awal tahun 2027 menyusul langkah pesaing utamanya, Anthropic, yang lebih dahulu masuk ke pasar saham. Langkah ini diambil untuk mengamankan pendanaan masif yang dibutuhkan guna terus membiayai infrastruktur dan riset AI skala besar. Debut pasar saham ini diprediksi menjadi salah satu peristiwa keuangan terbesar di industri teknologi.",
+      "takeaways": [
+        "OpenAI bersiap melantai di bursa saham pada awal 2027 untuk memperkuat permodalannya.",
+        "Persaingan ketat dengan Anthropic mendorong akselerasi komersialisasi dan monetisasi riset AI.",
+        "Kebutuhan modal untuk infrastruktur AI superkomputer menjadi pendorong utama strategi IPO ini."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Jet Tempur Mirage 2000D Diintegrasikan dengan Sistem AI Penerbangan Thales",
+      "original_title": "Artificial intelligence in Mirage 2000D: Thales flight AI",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWFyM2ltX2k0dS16ZkRkRHV0QU5nN2txcDhpOG1oSlZRbGpZZGpiQnZpSzV6V29vQzFvMDk2Ql9JVkdQdmVxeVlDZE1HekdVb2ZsZmxMY0dZRk5pSUFUaC1tOWU1VDV0WGR3bGhJRzN0UmZ4Zm9hUm5VOEVoRDBETFBuRzZ2TGRqaXBQNHRycTBHOWdWbzJVcXVMT0I3WFpUU243a0JGajlzMmRjQkV0eExxX2xwWEdoaEIyMEdR?oc=5",
+      "source": "KarloBag.eu",
+      "published_date": "2026-12-13",
+      "summary": "Perusahaan pertahanan Thales mulai mengintegrasikan kecerdasan buatan ke dalam sistem avionik jet tempur Mirage 2000D untuk membantu pilot dalam pengambilan keputusan taktis real-time. Sistem AI ini bertugas menganalisis data sensor, memetakan ancaman, serta mengoptimalkan navigasi selama misi penerbangan. Inovasi ini menandai kemajuan signifikan dalam modernisasi militer berbasis kecerdasan buatan.",
+      "takeaways": [
+        "Thales menerapkan AI pada Mirage 2000D untuk meningkatkan asisten taktis bagi pilot.",
+        "AI membantu memproses data sensor dan menganalisis ancaman secara instan di medan tempur.",
+        "Integrasi ini mempercepat transformasi teknologi kecerdasan buatan dalam sektor pertahanan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Petugas Penyelamat Gunakan Pelatihan AI untuk Melatih Penyampaian Berita Duka secara Empatis",
+      "original_title": "New AI training helps Winnipeg first responders learn to deliver tough news to grieving families",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81aEZCdVpqOUNlUkw3U0JMVXliR1ZOQnlxdl80RHM4QXJXOUNiX25PVkpSY21zOEhSSHd6dURYbFF4ZWVVUGMxSUJNckd0MFA3cEFmZ3dZOWI1LWphdHNkYXd6Q1lrcjVrdENBSUZfdjYxYlJNSTlZLW8tYVNZdw?oc=5",
+      "source": "Yahoo News Canada",
+      "published_date": "2026-12-13",
+      "summary": "Program pelatihan berbasis kecerdasan buatan di Winnipeg membantu petugas garis depan memperhalus keterampilan komunikasi saat menyampaikan kabar duka kepada keluarga korban. Melalui simulasi percakapan AI yang realistis, para petugas dapat berlatih mengelola empati dan respons emosional dalam situasi krisis. Inisiatif ini menunjukkan potensi AI dalam mendukung pengembangan keterampilan interpersonal yang krusial.",
+      "takeaways": [
+        "Simulasi AI membantu petugas berlatih komunikasi sensitif dan empatis dalam situasi darurat.",
+        "Pendekatan ini meningkatkan kesiapan emosional petugas sebelum menghadapi situasi nyata di lapangan.",
+        "Pemanfaatan AI meluas ke area pelatihan keterampilan lunak dan kesehatan mental."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Peretas Bidik Layanan Pemerintah Daerah, Manfaatkan Celah Keamanan yang Diungkap AI",
       "original_title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
@@ -97,6 +209,34 @@
         "Perkembangan pesat AI memicu diskursus etik mendalam terkait dampak kemanusiaan.",
         "Penting untuk memastikan inovasi AI tetap menghormati nilai privasi dan martabat manusia.",
         "Pendekatan etis dan moral menjadi syarat penting dalam mengarahkan masa depan kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Tantangan Baru Kripto: Menghadapi Era Kecerdasan Buatan dan Komputasi Kuantum",
+      "original_title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0FobkMMVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5",
+      "source": "Fortune",
+      "published_date": "2026-12-12",
+      "summary": "Sektor mata uang kripto menghadapi ketidakpastian baru seiring dengan pesatnya integrasi AI, potensi ancaman enkripsi dari komputasi kuantum, serta regulasi pemerintah yang makin ketat. Penggabungan AI dan aset kripto membuka peluang efisiensi baru, namun di sisi lain komputasi kuantum berisiko merusak sistem keamanan enkripsi yang ada. Para pelaku industri kini terdesak untuk memperbarui infrastruktur kriptografi mereka.",
+      "takeaways": [
+        "Perkembangan cepat AI dan komputasi kuantum membawa peluang sekaligus ancaman sistemik bagi industri kripto.",
+        "Keamanan kriptografi tradisional terancam oleh potensi kemampuan komputasi kuantum di masa depan.",
+        "Kebijakan dan regulasi pemerintah akan sangat menentukan arah integrasi teknologi ini."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "AS Terbitkan Memorandum untuk Memperkuat Keamanan Siber Menggunakan Kecerdasan Buatan",
+      "original_title": "Trump signs memorandum to bolster cybersecurity with artificial intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
+      "source": "SC Media",
+      "published_date": "2026-12-12",
+      "summary": "Pemerintah Amerika Serikat menandatangani memorandum resmi yang menginstruksikan integrasi teknologi AI ke dalam infrastruktur pertahanan siber nasional. Langkah ini bertujuan mempercepat deteksi ancaman, merespons serangan siber secara otomatis, dan melindungi aset data penting negara. Kebijakan ini menegaskan pentingnya kecerdasan buatan dalam strategi pertahanan nasional masa depan.",
+      "takeaways": [
+        "Memorandum pemerintah menginstruksikan pemanfaatan AI untuk memperkuat pertahanan siber nasional.",
+        "AI akan digunakan untuk mendeteksi dan merespons ancaman siber secara otonom dan cepat.",
+        "Kebijakan ini menandai pergeseran fokus strategi keamanan negara menuju otomasi kecerdasan buatan."
       ],
       "category": "Artificial Intelligence"
     },
@@ -2701,62 +2841,6 @@
         "Wawancara berbasis AI membantu meminimalkan bias subjektif dalam proses rekrutmen karyawan.",
         "Meningkatkan kecocokan kualifikasi kandidat dengan kebutuhan nyata posisi pekerjaan.",
         "Proses otomatisasi wawancara menghemat waktu serta biaya rekrutmen bagi perusahaan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Natera Manfaatkan AI Agen berbasis Amazon Bedrock untuk Optimalisasi Operasional Laboratorium Genomik",
-      "original_title": "How Natera designed an agentic AI system for lab ops with Amazon Bedrock AgentCore",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU2NPd1Y0dUdsTUM2a2FrMkMtZm9UemlacVFZczBjXzFtdGM0bnlyUUgzbVJnS19yQU94Y1M3WmYtbUt3SlVPV1c2b1c4ejFxVDViX1gwREo3Wk1TdFlFZW9JcVVGbWpqY1h3T25Famd2YkFiUDRxblBTMWlXdkx2OG9XQnMweFdfS2ttU3J0TTVDTHR4T01QMjAySkNqdjhyamtxWUY2T29pWk1WdHlheHpwN3JxMm56MWtJa2QzZms0SnlnSWV0Ng?oc=5",
-      "source": "Amazon Web Services (AWS)",
-      "published_date": "2026-11-12",
-      "summary": "Perusahaan bioteknologi dan tes genomik Natera mengintegrasikan sistem agen AI berbasis Amazon Bedrock untuk mengotomatisasi alur kerja laboratorium. Langkah ini secara signifikan meningkatkan efisiensi pemrosesan sampel genetik dan akurasi analisis laboratorium. Inovasi ini menunjukkan sinergi kuat antara teknologi cloud AI modern dengan kemajuan bioteknologi kesehatan.",
-      "takeaways": [
-        "Sistem agen AI membantu mengotomatisasi pemrosesan analisis genomik yang kompleks.",
-        "Penggunaan Amazon Bedrock mempercepat alur kerja dan operasional laboratorium tes genetik.",
-        "Kolaborasi bioteknologi dan AI mendongkrak efisiensi pengujian medis berskala besar."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Koalisi Lembaga Nirlaba Gugat Raksasa Teknologi Guna Hentikan Perlombaan Senjata AI",
-      "original_title": "Nonprofits sue Anthropic, Google, and other tech giants to freeze the AI arms race",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTFGbzdtVzREUTBscG9FbC1HSHU2N3pRcDg2TFR3RzRORW9oRWQwTHZrSnBENGRmcno3Nkt4M2lYOElvT2pnNDV5UFRCU3QyMGpkVnRLVXhVRGFWV2cydEI2WlRLaWs5Nmg4eUZ3T2RHbXBFT3ViX3ZmaW9MZ3B6OFZ0QmlJS3g5cFF3Q3cxVERlRExkbDBxRVowdmR1V0pZ?oc=5",
-      "source": "Politico",
-      "published_date": "2026-11-12",
-      "summary": "Sejumlah organisasi non-pemerintah mengajukan gugatan hukum terhadap pengembang AI terkemuka seperti Anthropic dan Google untuk membekukan pengembangan AI garis depan. Penggugat menilai laju pengembangan AI tanpa kendali berisiko menimbulkan bahaya eksistensial dan hilangnya kontrol atas teknologi maju. Gugatan ini memperjelas ketegangan antara inovasi teknologi dan regulasi keselamatan publik.",
-      "takeaways": [
-        "Lembaga nirlaba menuntut penghentian sementara pengembangan model AI tingkat lanjut.",
-        "Kekhawatiran berfokus pada ketidakmampuan kontrol dan potensi bahaya AI bagi masyarakat.",
-        "Tekanan hukum terhadap perusahaan teknologi besar untuk transparansi etika makin meningkat."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Krisis Kepemimpinan Nvidia: CEO Jensen Huang Mengundurkan Diri dan Memicu Ketidakpastian Industri AI",
-      "original_title": "Jensen Huang, a global salesman for artificial intelligence, resigns from Nvidia after affair",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYW1femlfRjNlV3dYVzZjYklVMmkzZ3U5S1h4c25tV2k2LWQ0a3ROODFLR2M3MW9idHBGMThpVEkxSEs0YVRxX2VRSURaTXFxYVpjQ0E4VjQzLU9KZzNycDVuelVGbjhNRklmVXZQOXBsRlpQbWVKN2FsVFZDZFpORW9vWUZ6eWlUWlB3ZlIyYWN4andWamtsUlY4N0pJVXM1TTBfSUZoOHdwb0RtYVRxUVRwUTNCT3VrN3FmcnBaTQ?oc=5",
-      "source": "Courthouse News",
-      "published_date": "2026-11-12",
-      "summary": "Jensen Huang resmi mengundurkan diri dari jabatannya sebagai CEO Nvidia pascamunculnya krisis personal yang memicu sorotan publik. Mundurnya sosok kunci di balik revolusi komputasi AI ini menempatkan dominasi perangkat keras AI Nvidia dalam situasi penuh ketidakpastian. Industri global kini mencermati dampak dinamika internal ini terhadap pasokan cip AI dunia.",
-      "takeaways": [
-        "Pengunduran diri Jensen Huang mengguncang struktur kepemimpinan utama produsen cip AI terbesar dunia.",
-        "Ketergantungan industri AI global pada ekosistem Nvidia kini berada dalam pengamatan ketat.",
-        "Perubahan jajaran eksekutif berpotensi memengaruhi laju inovasi perangkat keras AI."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "United Airlines Blokir Akses Agen AI untuk Pemesanan Tiket Penerbangan",
-      "original_title": "United Airlines blocks AI agents from booking flights",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkVsZUJhUHZoMTlPa05zbzFaSHBObFhuSTJ3QUx5QU15NEVCanBwanpmeHUybDNJWVpQRDVWUEt1T2JvejU2bXhMOWFkNTdLR1FLMTBPS3VqUU1TTUg1VjltMFQ1TF9ZTkFxclB0RTJEZEFvSGlKMEFqRXdCLTFYNG4zLWkzdjZTdXRJUGlMZTRWU042U212YzRUNGQtR2s?oc=5",
-      "source": "The Washington Post",
-      "published_date": "2026-11-12",
-      "summary": "United Airlines mengambil tindakan tegas dengan melarang dan memblokir bot atau agen kecerdasan buatan melakukan reservasi tiket secara otomatis di sistem mereka. Maskapai beralasan langkah ini diperlukan demi melindungi beban server serta mencegah praktik manipulasi harga dan transaksi sporadis. Kebijakan ini menegaskan batas baru antara otomatisasi AI dan aturan komersial perusahaan.",
-      "takeaways": [
-        "United Airlines membatasi transaksi otomatis yang dilakukan oleh agen AI mandiri.",
-        "Langkah ini bertujuan menjaga keandalan sistem pemesanan serta keamanan transaksi pelanggan.",
-        "Interaksi antara agen AI otonom dan penyedia layanan komersial memicu regulasi baru dari korporasi."
       ],
       "category": "Artificial Intelligence"
     }
