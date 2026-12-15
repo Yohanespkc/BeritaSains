@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-14T13:08:42.300206+00:00",
-  "total_articles": 191,
+  "last_updated": "2026-12-15T18:57:40.837934+00:00",
+  "total_articles": 180,
   "articles": [
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
       "url": "https://example.com/ai-china-model",
       "source": "LinkedIn News",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
       "takeaways": [
         "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
@@ -21,7 +21,7 @@
       "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
       "url": "https://example.com/crispr-approval",
       "source": "Nature Biotechnology",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
       "takeaways": [
         "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
@@ -35,7 +35,7 @@
       "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
       "url": "https://example.com/hybrid-brain",
       "source": "Science Daily",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
       "takeaways": [
         "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
@@ -49,7 +49,7 @@
       "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
       "url": "https://example.com/gemini-pro-update",
       "source": "TechCrunch",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
       "takeaways": [
         "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
@@ -63,7 +63,7 @@
       "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
       "url": "https://example.com/rice-genome",
       "source": "Genomics Journal",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
       "takeaways": [
         "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
@@ -77,7 +77,7 @@
       "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
       "url": "https://example.com/quantum-success",
       "source": "MIT Technology Review",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
       "takeaways": [
         "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
@@ -91,7 +91,7 @@
       "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
       "url": "https://example.com/ai-lung-cancer",
       "source": "The Lancet Digital Health",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
       "takeaways": [
         "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
@@ -105,7 +105,7 @@
       "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
       "url": "https://example.com/ancient-dna-america",
       "source": "Science Magazine",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
       "takeaways": [
         "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
@@ -119,7 +119,7 @@
       "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
       "url": "https://example.com/sodium-battery",
       "source": "Bloomberg Green",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
       "takeaways": [
         "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
@@ -133,7 +133,7 @@
       "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
       "url": "https://example.com/music-llm",
       "source": "Wired",
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
       "takeaways": [
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
@@ -2519,160 +2519,6 @@
         "Akurasi AI dalam menganalisis pencitraan pemindaian tumor menunjukkan hasil sangat presisi.",
         "Membantu radiolog mengidentifikasi tanda-tanda awal kanker secara lebih efisien.",
         "Meningkatkan peluang keberhasilan penanganan kanker melalui deteksi dini."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Bagaimana Kecerdasan Buatan Meningkatkan Praktik Patologi Tradisional dalam Diagnosa Medis",
-      "original_title": "Inside the algorithms: How artificial intelligence is enhancing traditional pathology practice",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVnpLYVpDRmlCWUpiTEJsN1Bya3lQTUVDNjRDZTgzRGJ3UEFndGxtSGswcjVRVHViSWhyaVpuM244aHFkMWgtUWJWclBwd3BpYXBLTWZkZ2h0SjdCWFY0Rjl6amVJOExfOVBhaml4SkxFMHhGQzBPT1praEFPZjZaMUxvbUJ0eE1STEZ1cWN5ZERpMjR3X2I2SDRqUXdMaFlLaEFZMHo4YnI1Xy1tOWp3eWZaYl8yMTRfRnhrdJo3o3H8OVUlTXpMNzNIcU5R?oc=5",
-      "source": "Northwestern University",
-      "published_date": "2026-11-14",
-      "summary": "Penerapan algoritma kecerdasan buatan mulai mengubah lanskap patologi medis dengan membantu dokter menganalisis sampel jaringan secara lebih akurat. Penggunaan AI ini mengurangi risiko kesalahan diagnosis dan mempercepat analisis laboratorium klinis. Inovasi ini menjadi bukti nyata bagaimana AI dapat meningkatkan efisiensi dan kualitas layanan kesehatan.",
-      "takeaways": [
-        "AI membantu ahli patologi menganalisis citra medis dan sampel jaringan dengan ketelitian tinggi.",
-        "Proses diagnosis penyakit krusial seperti kanker dapat dilakukan lebih cepat.",
-        "Kolaborasi antara tenaga medis dan kecerdasan buatan meningkatkan akurasi perawatan pasien."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Penerbangan AS Sempat Lumpuh Pasca Penerapan Sistem Lalu Lintas Udara Berbasis AI",
-      "original_title": "U.S. grounds flights days after Trump administration expands new AI air traffic system",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2dVa3NvVWwtdEJkMVJscWRQWlItWnQtTnVNVDVobHE2aU5fdzNwOWJpM3RrNUd6SFZMZm1wQ2doQVNINDVtXy1iQTRGYlZJVWR6MkMyR1BxeXFZOTdvYXdFX2dWUHVqdXVDNmhNLTQ0bzI1Q3ZwUmRjU1BsSnpRRFJLbUdUVEJTQml5eExobGhCd2djeE1OVmVLb3kxYkM3VkVLZkptQWlEZkpjVVBGektyVlFLT3paOXc?oc=5",
-      "source": "Scientific American",
-      "published_date": "2026-11-14",
-      "summary": "Gangguan penerbangan skala besar terjadi di Amerika Serikat hanya beberapa hari setelah sistem kontrol lalu lintas udara berbasis AI mulai diperluas. Insiden ini memicu investigasi intensif mengenai keamanan serta keandalan otomatisasi AI dalam infrastruktur kritis. Peristiwa tersebut menegaskan tantangan besar dalam mengintegrasikan AI ke dalam sistem transportasi publik yang kompleks.",
-      "takeaways": [
-        "Penghentian penerbangan terjadi di tengah introduksi teknologi AI baru oleh otoritas penerbangan.",
-        "Pentingnya pengujian ketat sebelum mengimplementasikan AI pada sistem keselamatan publik yang vital.",
-        "Memicu perdebatan mengenai keandalan teknologi otomatis dibandingkan sistem navigasi konvensional."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Skandal Kerip AI Nvidia Memperpanas Rivalitas Teknologi Antara AS dan Tiongkok",
-      "original_title": "The Nvidia scandal is heightening America’s AI rivalry with China ahead of Trump’s visit",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVljNTFyVTBob3FTSTFEWjNjeldvelllSkphSjI0clRGSEl4WjhuYXhVdElzU01GdS05My1YeFhkNW9fd1c4MzBWVERWaUN5OVpHbmpOeVhjaXFEOWhGZTY2TThOYVU2dEg5NjhjQVllMWpFYlNjVHJxcDh2STlIU2hGYVpSUHNpcjllUkdUYWhJaGRGYjVoR2xxUER5NlR1QklqY2ljNnlnYVBIX3hacllzU3dhRnB4TmZMSm5n?oc=5",
-      "source": "WTOP News",
-      "published_date": "2026-11-14",
-      "summary": "Dugaan pelanggaran pembatasan ekspor kerip AI Nvidia ke Tiongkok memicu ketegangan geopolitik baru antara kedua negara adidaya. Kontroversi ini terjadi di saat pengawasan terhadap pasokan perangkat keras kecerdasan buatan semakin diperketat oleh pemerintah AS. Kasus ini menyoroti pentingnya posisi GPU canggih sebagai aset strategis dalam dominasi teknologi dunia.",
-      "takeaways": [
-        "Pasokan perangkat keras AI seperti kerip Nvidia menjadi pusat perebutan pengaruh AS-Tiongkok.",
-        "AS makin memperketat regulasi ekspor perangkat AI guna menjaga keunggulan komputasi strategis.",
-        "Isu keamanan pasokan rantai teknologi AI berpotensi memengaruhi hubungan diplomatik global."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Integrasi AI dan Sains Saraf Mulai Mentransformasi Pendidikan Anak Modern",
-      "original_title": "Editorial Outlines How Artificial Intelligence and Neuroscience Transform Modern Child Education",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMHphMFRYZEl0Y19oU1gyMU01UEVQZGdWejdpT0JOd3ZqNzBiVFFMU3EteFRPVGVqMnZKTE5xWE9ZS0JvVTBDZEctekF3dTg0RTE5dm9XLVZYMFJPX3VnTWpUSkJrOU9MQU1KUl9jZkNmejVYZGN6OHZKRGIyblkyYW4wcG9LemVvVHVFZFNVYm4yNUZiS3VSX2lETzlYSUxIS0ZlbGNLRnRnaWdXUW1EY0RHYnB5YkJIb3p6OU53?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-14",
-      "summary": "Sebuah artikel editorial mengulas bagaimana penggabungan antara penelitian kecerdasan buatan dan sains saraf dapat merevolusi metode pembelajaran anak-anak. Pendekatan adaptif berbasis data memungkinkan materi pelajaran disesuaikan dengan perkembangan otak dan gaya belajar unik setiap anak. Kombinasi interdisipliner ini berpotensi menciptakan pengalaman belajar yang jauh lebih efektif.",
-      "takeaways": [
-        "Pemanfaatan data sains saraf dan AI memungkinkan pembelajaran kustom yang disesuaikan untuk siswa.",
-        "Membuat proses pendidikan anak lebih interaktif dan sesuai dengan tahap perkembangan kognitif.",
-        "Menyoroti pentingnya kolaborasi riset otak dan kecerdasan buatan dalam dunia pendidikan modern."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Kelompok Advokasi Layangkan Gugatan untuk Hentikan Pengembangan AI demi Mencegah Bahaya Eksistensial",
-      "original_title": "Advocacy groups sue to stop development of artificial intelligence, citing dangers",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaURoay1wenlTQTdzS1JKWjgtak5DZnZUR1R1eGt3X1FaMWRVNk9GXzd6MENMdnlqZlhjWE52aW1UN0RpclplYWJSd0tzaEZNMS00RTA3LVdTUFJIMnM1dklfdVZIYzFIVm5BMFVlVk10dzJaOUNpVVRfU0lXeUNCUFZxLTZ4bElkc3c0dGo3T001QnZSdkRzajRPbDlzeHdvdUJJS3hfTXU4UXZsZGlnRjRDY3o3d2xCOWFUNjB3MUprYV9U?oc=5",
-      "source": "Jurist.org",
-      "published_date": "2026-11-14",
-      "summary": "Sejumlah kelompok advokasi mengajukan gugatan hukum guna menghentikan sementara pengembangan kecerdasan buatan karena mengkhawatirkan ancaman keselamatan dan risiko bagi masyarakat. Gugatan ini menyoroti minimnya regulasi ketat dalam mengawasi pesatnya laju inovasi AI saat ini. Langkah hukum ini menjadi sorotan utama dalam perdebatan global mengenai tata kelola dan keamanan teknologi masa depan.",
-      "takeaways": [
-        "Organisasi advokasi menuntut penghentian pengembangan AI akibat potensi bahaya yang tak terkendali.",
-        "Kurangnya kerangka hukum dan pengawasan regulasi menjadi pendorong utama diajukannya gugatan ini.",
-        "Kasus ini mempertegas ketegangan antara percepatan inovasi teknologi dan kebutuhan perlindungan publik."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Strategi Intelijen Tiongkok Mengubah Peta Persaingan Perang AI Global",
-      "original_title": "China’s Intelligence Coup in the AI War",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTG0welA5eGpFX1hPbWUzS2ZNUEc3U21NLXhrM0NoMlNRZG5EdGpmdmZXQUxPVDhyci01TmF2QU5wdl9HWTBPd3lvSEhfQk9NZ0E5cHlvTEtMWTRSbFp1NlA3cTBpblVJRDlYOTJrMEo3OTh3c3VFc1IyTlV5OGhOZzdGZ0R1LWpiT203YWYzSE94WE1YQ3Y3R0pLUFRYRktTd0hLSA?oc=5",
-      "source": "The Atlantic",
-      "published_date": "2026-11-14",
-      "summary": "Laporan terbaru mengungkap keberhasilan strategi intelijen Tiongkok dalam mengamankan keunggulan di tengah persaingan dominasi AI global. Tiongkok memanfaatkan akuisisi data dan pengembangan modal secara agresif untuk mengejar ketertinggalan dari negara-negara Barat. Hal ini berpotensi merombak peta kekuatan geopolitik dan keamanan siber dunia.",
-      "takeaways": [
-        "Tiongkok berhasil mengamankan aset strategis untuk mempercepat kapabilitas teknologi AI mereka.",
-        "Perang dingin teknologi antara negara besar semakin terfokus pada penguasaan infrastruktur dan model AI.",
-        "Persaingan ini memicu kekhawatiran baru terkait keamanan siber global dan dominasi data."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Integrasi AI dalam Neurosains Percepat Riset Otak dan Pelatihan Model Medis",
-      "original_title": "Integrating Artificial Intelligence into Neuroscience Accelerates Brain Research and Model Training",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjVTUHdLYnhaTnR3el9rQmN5aVQ1aGJudlB1b0JrSUx4YUw1eXBodXpBV25fdlVjVnJ6NGUwR0doUjR4UDlycHZDX2RSYlBYRzRJRjFwME8xYktBLWQxLVJTYk9yeWxCc28xZHN5Zm1VYXFVaFhxRi03Ny1USk52RThhRExfalZpaGs1cFhvOVh6YmlId0g1anRYUjBDd1JpTU5VWGlkdGxOSXlnRHN2d25iOThfMEg3bWlibXRqOHh1UQ?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-14",
-      "summary": "Penerapan kecerdasan buatan dalam disiplin neurosains berhasil mempercepat pemahaman ilmuwan terhadap kompleksitas fungsi otak manusia. Kombinasi ini memungkinkan ekstraksi data saraf secara lebih efisien serta pembuatan simulasi jaringan otak yang presisi. Terobosan ini membuka jalan bagi pengobatan gangguan neurologis yang lebih efektif di masa depan.",
-      "takeaways": [
-        "Integrasi AI mempercepat pemrosesan data kompleks dalam penelitian neurosains.",
-        "Pemodelan komputasi otak membantu ilmuwan memahami mekanisme saraf dengan lebih mendalam.",
-        "Inovasi ini berpotensi mempercepat penemuan terapi baru untuk berbagai penyakit saraf."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Teknologi AI Mampu Rekonstruksi Kapal Rusak untuk Evaluasi Kelayakan Laut Saat Darurat",
-      "original_title": "Artificial Intelligence Reconstructs Damaged Ships to Rapidly Evaluate Seaworthiness in Emergencies",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSFZmcU1jNVlTOFBITnA2M0FWckllY3ByUzRxU2JQSGEwLTZaTWdOTWh5dHF1UzkycVBQVk5SRUlic3JNaVRqVXR0dkxkZDVzakFfYlRHcVNxODRNM25qZFVub2ZIUkxHQ3luT25ldEhBZjYtT2xLdWRMTjJRMHlKS29tU2Y3T0RRS1BWZVItUjc1NkJQS1cyNnFWMDRHN1RzM1F3aTkzc3hyUWI2eG9mZGotYVBFUEVncWtCVW02QmFZdw?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-14",
-      "summary": "Para peneliti mengembangkan sistem kecerdasan buatan yang mampu merekonstruksi struktur kapal yang mengalami kerusakan guna mengevaluasi kelayakan layarnya secara cepat. Teknologi ini memanfaatkan algoritma pemodelan 3D untuk menilai tingkat keselamatan kapal dalam situasi darurat di laut. Inovasi ini sangat krusial dalam mempercepat tanggap darurat dan penyelamatan di sektor maritim.",
-      "takeaways": [
-        "AI dapat merekonstruksi kerusakan fisik kapal untuk analisis kelayakan layar secara instan.",
-        "Sistem ini membantu tim penyelamat mengambil keputusan cepat dan tepat dalam kondisi darurat laut.",
-        "Aplikasi ini menunjukkan potensi luas teknologi AI dalam mendukung keselamatan transportasi maritim."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Model AI Paru-Paru Bayi Prematur Ditemukan Memiliki Bias Metodologis yang Tinggi",
-      "original_title": "Artificial Intelligence Lung Models in Preterm Infants Show High Methodological Bias",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXpCbkJGdWRFb1ZnZnJibmFjQVFBMTMyMDRibTdwUW9YX0J0eGVRaS1RODJzNGRxNDZnaDhMV09rWWRVZkQ0QjhVb2J2bndLbmlGb2d2YnM2MXZKS3dFcjc0dGlqeVRwdmxybmpRZEtMcGRDbmJNQUU1SFAtenRIZ3BtRklFbFlhb1ctU3BYSXZfcHBrSzhZeUEzMERESXA4Mmthb0p1TzdMcnZvVWc?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-14",
-      "summary": "Studi evaluasi mendapati bahwa model AI yang digunakan untuk menganalisis kondisi paru-paru pada bayi prematur memiliki tingkat bias metodologis yang signifikan. Bias ini dikhawatirkan dapat memicu ketidakakuratan diagnosis serta kesalahan penanganan medis pada bayi berisiko tinggi. Peneliti menekankan pentingnya validasi data yang lebih inklusif dan transparan sebelum AI diterapkan secara klinis.",
-      "takeaways": [
-        "Model AI untuk kesehatan paru bayi prematur menunjukkan adanya indikasi bias metodologis.",
-        "Ketidakakuratan model AI berpotensi memengaruhi keputusan klinis yang berdampak pada keselamatan pasien.",
-        "Studi mendesak adanya pengujian mendalam dan standarisasi ketat sebelum AI digunakan di rumah sakit."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Malaysia Rancang Undang-Undang Pengawasan Konsumsi Listrik Data Center demi Melacak Penyelundupan GPU AI",
-      "original_title": "Malaysia plans new law using data center power consumption to catch AI GPU smugglers — but real-world TDP variance and lack of physical audits could undermine it, new law also forces operators to pay for unused electricity capacity",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQM3E5R2dtYU9DSjNZTWYxb3FmVlNIM1E3V0FYS0h0M2tpdGszVG1UTkRIdXRfaFM3eUhmeGdhYTQyeGZ1UnNlUVJaeWFfNVBFcFUxM2Q3Y0N6UHZlLUN5eDd6RXhEYmU3VmU1U3JKcEdnc0RUU0NMbW5oNm5XTWNvcDJpejJzNk1OcVF5R3VjdmJsZlVQc3V3LVRFYTFJVU5Bem5RME1jYkd3aEsxeTAyYzFBeE9XYmVXOTZCZFpFc2hONXMzaUM2QWpSQ01sWUJxYkFRa3lSWjVzckwyTWk0MWI0d19mQXc4VjdZMU1FSGQ5WVV4ZjEtMnpqSUNxSHRtdnpXc2FyWHF2NTRleGxwQXpud1U3WWNrSnNvUDdGSkhsLWcwdzVabHJWMkxmcHBUdFhRWEZCRXlrX2hwSHZGSzN4LVg1b0RiTjZXVmVpQURnWGl5MV9TN3RSSXBkLThEMFB2aGx5WDVmbXVXXzhKeEtFeWVhY1VIZlkwRVhxV3diYVJ2dGVpV2RCbUpaeG5ERk9maGJmbk8wekl3Nm9HOXN6WG85Zw?oc=5",
-      "source": "Tom's Hardware",
-      "published_date": "2026-11-14",
-      "summary": "Pemerintah Malaysia merencanakan regulasi baru yang memantau konsumsi energi pusat data untuk mengidentifikasi keberadaan GPU AI yang diselundupkan. Namun, perbedaan konsumsi daya riil dan minimnya audit fisik dikhawatirkan dapat mengurangi efektivitas aturan ini. Selain itu, regulasi tersebut mewajibkan pengelola membayar kapasitas listrik yang tidak terpakai, memicu perdebatan di industri.",
-      "takeaways": [
-        "Malaysia mengusulkan pemantauan daya listrik pusat data sebagai cara mendeteksi GPU AI ilegal.",
-        "Tantangan teknis seperti variasi konsumsi daya dan audit fisik dapat memicu celah penegakan hukum.",
-        "Kebijakan beban biaya listrik berlebih berisiko memberatkan para pengelola pusat data setempat."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Chatbot AI Masih Sering Merekomendasikan Situs Penipuan kepada Pengguna yang Berbelanja",
-      "original_title": "AI Chatbots Won’t Stop Recommending Scam Websites to People Trying to Shop",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aSHlZX2RZQmFWSnF1S25wUHlTb1ZvdURmZ3VMcjV4b3kzRE1oVW4wRHdLVmR5QzN4Umx1a1pwbXRxc3dpTE9fUkxlUFk1WTRHRVdiUE82N2RsYkJFaGM3ZEZzN1dBUmNOc3pWZ2hzTUt4YWJpdnVmemg5TQ?oc=5",
-      "source": "Futurism",
-      "published_date": "2026-11-14",
-      "summary": "Riset terbaru mengungkapkan bahwa berbagai chatbot AI populer kerap memberikan rekomendasi tautan ke situs penipuan saat pengguna meminta saran belanja. Kerentanan ini dimanfaatkan oleh pihak tidak bertanggung jawab untuk melakukan manipulasi mesin pencari dan merugikan konsumen secara finansial. Permasalahan ini menyoroti perlunya mekanisme verifikasi informasi yang lebih ketat pada model bahasa AI.",
-      "takeaways": [
-        "Chatbot AI terbukti masih sering merekomendasikan situs belanja bodong atau berbahaya.",
-        "Pelaku penipuan memanfaatkan celah pada algoritma AI untuk mengarahkan pengguna ke platform palsu.",
-        "Pengguna diimbau tetap waspada dan tidak sepenuhnya mengandalkan saran belanja dari AI."
       ],
       "category": "Artificial Intelligence"
     }
