@@ -1,7 +1,133 @@
 {
-  "last_updated": "2026-12-15T18:57:40.837934+00:00",
-  "total_articles": 180,
+  "last_updated": "2026-12-16T11:24:57.910974+00:00",
+  "total_articles": 184,
   "articles": [
+    {
+      "title": "Pentagon Ajukan Anggaran $50 Miliar demi Memperkuat Daya Komputasi AI",
+      "original_title": "To boost AI capacity, Pentagon requests $50 billion for computing power",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
+      "source": "The Washington Post",
+      "published_date": "2026-12-16",
+      "summary": "Departemen Pertahanan AS mengajukan dana sebesar $50 miliar untuk meningkatkan infrastruktur dan pemrosesan komputasi AI militer. Langkah ini diambil untuk memastikan keunggulan teknologi pertahanan di tengah persaingan AI global yang semakin ketat.",
+      "takeaways": [
+        "Pentagon mengusulkan dana $50 miliar khusus untuk pemrosesan data dan daya komputasi AI.",
+        "Infrastruktur keras menjadi fokus strategis utama dalam keamanan nasional berbasis teknologi.",
+        "Investasi besar ini mencerminkan eskalasi perlombaan teknologi tinggi di sektor pertahanan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Mengapa Chip Nvidia Menjadi Kunci Utama Performa dalam Perlombaan AI Global",
+      "original_title": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2hYTzJ6WU9hMXQwNnN6Q0txUElVdWZZ?oc=5",
+      "source": "The New York Times",
+      "published_date": "2026-12-16",
+      "summary": "Artikel ini mengulas alasan mendasar mengapa unit pemroses grafis (GPU) Nvidia memegang peranan krusial dalam melatih model AI modern. Keunggulan arsitektur keras dan ekosistem perangkat lunak Nvidia menyebabkannya menjadi tulang punggung utama industri kecerdasan buatan.",
+      "takeaways": [
+        "GPU Nvidia menjadi standar utama industri untuk pelatihan dan inferensi model AI skala besar.",
+        "Ekosistem CUDA memberikan keunggulan kompetitif yang sulit ditandingi oleh kompetitor.",
+        "Ketergantungan industri pada chip Nvidia memengaruhi rantai pasok dan geopolitik teknologi."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Penyelarasan AI: Memastikan Sistem Kecerdasan Buatan Berjalan Sesuai Nilai Manusia",
+      "original_title": "AI alignment: ensuring AI does what it should",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGJPaWdTdVpXZ0xzcHJoRTlHQk5uZkhfclFrcGplWU81dWxzS2hUS3ExYXFqS3NqOG55Smh0WGRlSHo3MGl3dV9aYm9sRXRyQ3ZrYmE1QWd4VVh2MHVVM3czLWsyaWRjNXlXYWFnMktHajlTSkJKdVNlZVMxdVk4OWZQdDlTZw?oc=5",
+      "source": "Max-Planck-Gesellschaft",
+      "published_date": "2026-12-16",
+      "summary": "Riset terbaru menyoroti pentingnya penyelarasan AI (AI alignment) agar sistem kecerdasan buatan otonom tetap bertindak sesuai niat dan prinsip keselamatan manusia. Pendekatan ini merupakan pilar utama dalam mencegah risiko bahaya AI di masa depan.",
+      "takeaways": [
+        "AI alignment berfokus pada penyelarasan tujuan model kompleks dengan keamanan manusia.",
+        "Meningkatnya otonomi AI menuntut metode verifikasi keamanan yang lebih ilmiah dan terukur.",
+        "Pengembangan kerangka ilmiah yang tepat menjadi syarat utama integrasi AI ke sistem kritis."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Perbedaan Pandangan Pemimpin Dunia Mengenai Regulasi dan Aturan Global AI",
+      "original_title": "Trump, Xi and Europeans differ over global AI rules",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "source": "Reuters",
+      "published_date": "2026-12-16",
+      "summary": "Pemimpin AS, Tiongkok, dan Uni Eropa menunjukkan pendekatan regulasi yang bertolak belakang terkait tata kelola AI internasional. Perbedaan antara kebijakan berbasis ketatnya pengawasan dan akselerasi inovasi nasional memperumit tercapainya kesepakatan tata kelola global.",
+      "takeaways": [
+        "Uni Eropa menekankan aturan ketat berbasis perlindungan hak privasi dan pengawasan risiko.",
+        "AS dan Tiongkok berfokus pada kecepatan inovasi serta dominasi strategi AI nasional.",
+        "Fragmentasi kebijakan geopolitik memicu perbedaan standar keselamatan kecerdasan buatan global."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Potensi Kecerdasan Buatan dalam Transformasi Manajemen Endoskopi Kanker Kolorektal",
+      "original_title": "From pixels to prevention: Can artificial intelligence transform the endoscopic management of colorectal neoplasia?",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ELTViWXZKZkxSeDcxV1FoUTl2a3FBekJycUZkd3VrUkdPSUVic1FqTUdRYVR4TkpndmNmRzlLQVYyWlJxNG9PdU5PVldNNHVPWEE2cE0yQWdrd1Q0anZfV3FqQzFkdUVFal9F?oc=5",
+      "source": "Baishideng Publishing Group",
+      "published_date": "2026-12-16",
+      "summary": "Pemanfaatan AI dalam pemrosesan citra endoskopi menunjukkan potensi besar untuk mendeteksi dan mendiagnosis lesi neoplasia kolorektal secara presisi. Teknologi medis ini mendukung pencegahan penyakit kanker secara dini melalui pengolahan visual cerdas.",
+      "takeaways": [
+        "AI membantu mendeteksi kelainan pra-kanker pada saluran pencernaan secara real-time.",
+        "Peningkatan akurasi diagnosis visual menurunkan risiko berkembangnya kanker usus.",
+        "Integrasi AI pada perangkat medis mempercepat transisi kedokteran menuju pendekatan preventif."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Bahasa Isyarat Inggris Hadirkan 100 Istilah AI Baru Termasuk 'Deepfake'",
+      "original_title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pa1VMOU1GX1FpbFRwU21FTTgtcDlBUDBwMFkzZzIybW5TTVdpV0J2bjcxMjVqSjFQNVo5d2lnRVpOV2tQYjRDcEhWTExGNFJGWDBhT0NJQ1R0M00?oc=5",
+      "source": "BBC",
+      "published_date": "2026-12-16",
+      "summary": "Sebanyak 100 istilah kecerdasan buatan baru, seperti 'deepfake', resmi dikembangkan untuk Bahasa Isyarat Inggris (BSL). Inisiatif ini penting untuk mendorong inklusivitas dan pemahaman sains-teknologi bagi komunitas Tuli.",
+      "takeaways": [
+        "Pengembangan kosakata baru memastikan komunitas Tuli dapat berpartisipasi aktif dalam isu AI.",
+        "Konsep teknologi kompleks kini memiliki ragam gerak isyarat yang terstandarisasi.",
+        "Langkah ini meningkatkan aksesibilitas informasi digital di era kecerdasan buatan."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Senator Mark Warner Rencanakan Program 'AI Sprint' 60 Hari Komite Intelijen AS",
+      "original_title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNjE0WjRmY3FTNlc0SV92ZDRDWndzZVgza2F5Z3Myemx2QlJYLWJjV0lXWkliZmVybG1waGRiTW1kcWJqZUNuVWIwTjk1MzJuNjdrZWpjWlFrTG9DcWhSOUZmSzZLU0IyTXBtSFVuRVdMOF9CWnpMRWxvazlpZFJBWnhKUQ?oc=5",
+      "source": "Axios",
+      "published_date": "2026-12-16",
+      "summary": "Ketua Komite Intelijen Senat AS mengumumkan inisiatif kilat 60 hari untuk meninjau implikasi keamanan nasional dari perkembangan AI. Program ini berfokus menyusun rekomendasi kebijakan cepat terkait ancaman dan peluang teknologi otonom.",
+      "takeaways": [
+        "Inisiatif 60 hari bertujuan mengevaluasi risiko ancaman siber dan intelijen berbasis AI.",
+        "Pemerintah AS mempercepat perumusan undang-undang untuk membatasi penyalahgunaan teknologi.",
+        "Fokus utama mencakup perlindungan data sensitif serta infrastruktur krusial."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Keamanan Siber di Era AI: Transformasi Perlindungan Sistem Otonom",
+      "original_title": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGxkMXJXajRiSVNpNF9fXzlTSlpjZWh4V28tU3Y5bGdGQVZ2TjlBaFh5VS1qWk9WUXdQanY5NnkxdWpFUmJQaDhaSlcyWDItYW5OWnp0SU51Wmg2dEFVRFAzWFdNOXlweVptcFRtaWR3WDQ2TDh1SEN5MGtUTU90Rk5lUkNoUGd0QnNQY19aU2xBN0FFMzVRMHBGOUE3akcxWERxeTFWUUVubHotMzNTaUxvbkZicDJ0VWoxLXFQNG5fUDRjRGFieWU0NE1Td2xOVkl1Vg?oc=5",
+      "source": "Telefónica",
+      "published_date": "2026-12-16",
+      "summary": "Laporan ini menyoroti pergeseran fokus keamanan siber dari pengamanan data tradisional menuju perlindungan sistem otonom yang digerakkan AI. Paradigma baru dibutuhkan untuk menangkis peretasan canggih yang memanipulasi kecerdasan buatan.",
+      "takeaways": [
+        "Fokus pertahanan siber meluas mencakup keandalan serta integritas sistem otonom.",
+        "Ancaman keamanan baru menuntut respons keamanan dinamis yang juga didukung kecerdasan buatan.",
+        "Perlindungan model AI dari serangan manipulasi data menjadi prioritas penting."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Kecerdasan Buatan dan Perubahan Iklim: Peluang Pelestarian dan Tantangan Energi",
+      "original_title": "AI and climate change: Opportunities and challenges",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWNuZTZRR045azFSWjltNE5Eak53ekZ6aDlxek15aVVyOUI3WHI0clA4WEVUbzlzY2d4VjU3Sk5RQ2p3Vy1adTZIdmFBQ3FmTXN2QWtyZzVFZFhsRm80Rkl2ZTRDREdQTWJmLUttTWhDVW1wTWJDUjFjZzg1Zm4zZHdweFY1LVQz?oc=5",
+      "source": "CEPR",
+      "published_date": "2026-12-16",
+      "summary": "Analisis mendalam mengenai peran ganda AI dalam krisis iklim; AI dapat mempercepat efisiensi energi terbarukan, tetapi pusat data AI membutuhkan pasokan listrik yang sangat besar. Penyeimbangan strategi mutlak diperlukan agar kemajuan AI mendukung target keberlanjutan bumi.",
+      "takeaways": [
+        "AI mendukung optimasi sistem jaringan energi terbarukan dan pemodelan iklim presisi.",
+        "Konsumsi listrik berlebih pada pusat data AI berpotensi menambah emisi jika tanpa energi hijau.",
+        "Kebijakan ramah lingkungan diperlukan untuk memastikan pengembangan AI selaras dengan komitmen iklim."
+      ],
+      "category": "Sains & Teknologi"
+    },
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
@@ -139,6 +265,20 @@
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
         "Mampu menghasilkan file MIDI multi-instrumen yang dapat diedit secara profesional.",
         "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Penerapan Kecerdasan Buatan dalam Tinjauan Sejawat Berita Ilmiah",
+      "original_title": "Artificial intelligence for peer review",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IRmM2VS1BWXdFOVlUQldYNFExejczMEhzX2JBUWpNdHZHQUozaUl4WV9GaDBuWE5LckdjSGVZRWdOLUdXbDI1eEh0NXhHWF8zZUNrYWZLSTNNbUM2M0NR?oc=5",
+      "source": "Nature",
+      "published_date": "2026-12-15",
+      "summary": "Penggunaan kecerdasan buatan dalam proses tinjauan sejawat (peer review) artikel ilmiah terus meningkat untuk mempercepat evaluasi riset. Perkembangan ini menjanjikan efisiensi tinggi, namun juga memicu diskusi mendalam mengenai integritas akademis dan verifikasi hasil.",
+      "takeaways": [
+        "AI mulai diintegrasikan untuk membantu verifikasi dan peninjauan publikasi ilmiah.",
+        "Efisiensi proses evaluasi akademis meningkat signifikan dibanding metode tradisional.",
+        "Tantangan integritas, bias, dan pentingnya pengawasan manusia tetap menjadi perhatian utama."
       ],
       "category": "Artificial Intelligence"
     },
@@ -2435,90 +2575,6 @@
         "Pedoman resmi untuk menjaga kesehatan mental pekerja di tengah adopsi pesat AI.",
         "Menyoroti tantangan psikologis seperti kecemasan otomatisasi dan beban kerja digital.",
         "Mendorong penerapan AI di tempat kerja yang mengutamakan kesejahteraan manusia."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Peraih Nilai Tertinggi Ujian Perpajakan Korea Selatan Mengaku Menyotek Menggunakan AI",
-      "original_title": "Top scorer on South Korean tax exam confesses to cheating with AI",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjJtaVF1ZGdVTmRVNlB2Mk5GeEVtaTk2UHIxbW16RHU2M0hNQ1hTZW1XTkVPTzlYQnNYV2FDMlZGQjZpMXdySHZhMDFUMDkxOWJybnE4ekV6LVRuV3p5bHZiU3dTVWsyNkpOTkdaV3gxR3plNTF1TTdyVDlIUklCekFkNG5yaFdQZ3lQVjhyQXNxX09UQnVuYlhLMjNoMVVDZFk4R2xhQVd4T2xjaWNfdVZFZW4?oc=5",
-      "source": "Reuters",
-      "published_date": "2026-11-15",
-      "summary": "Peserta ujian perpajakan resmi di Korea Selatan yang meraih nilai tertinggi akhirnya mengaku menggunakan alat bantu AI untuk menyotek selama proses tes. Kasus ini memicu perdebatan luas mengenai integritas ujian profesional dan efektivitas sistem pengawasan yang ada saat ini. Pemerintah setempat kini mengevaluasi protokol keamanan guna mencegah penggunaan teknologi serupa di masa depan.",
-      "takeaways": [
-        "Peraih nilai terbaik ujian pajak Korea Selatan terbukti melakukan kecurangan berkat bantuan AI.",
-        "Insiden ini menyingkap celah keamanan dalam pengawasan ujian sertifikasi profesional berbasis komputasi.",
-        "Otoritas berwenang memperketat pengawasan untuk menjaga integritas dan keadilan ujian."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Tanpa Aktor dan Kru: Mengapa Film Layar Lebar AI Pertama di Tiongkok Gagal Total di Pasaran",
-      "original_title": "No actors, no crew, no ticket sales: why China’s first AI feature film bombed",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX3hPd1dvOWRWX3J2NklEeUhNdVBvclJRdEh3VTAzYkJrN1RuZHpHT3IteVViNDZfSDdWTWh0V01kcEl1QjhjRHZIdk5VNG50STdTZUVIY0xBU3ZZYkJLTFNqTVdrdmwzVE5ydkdyOU5ISXEydHFmY0VVbmhva3djV2dsbEhFandoY25neVZuaHQ3Q09mSmkxVmtfTG9sRjJhaEVHQnBfVXpFOG9KbVdXZUVfekwwRDlyY0F2N3d5Xy1IcXBuZW5WNExxUDRMbVlsR1RB?oc=5",
-      "source": "South China Morning Post",
-      "published_date": "2026-11-15",
-      "summary": "Film panjang pertama di Tiongkok yang sepenuhnya dibuat menggunakan kecerdasan buatan tanpa melibatkan aktor maupun kru manusia mengalami kegagalan komersial yang signifikan. Penonton menilai alur cerita dan kualitas visual buatan AI masih terasa kaku serta kurang memiliki sentuhan emosional. Kegagalan ini menjadi pelajaran penting mengenai keterbatasan AI dalam industri kreatif.",
-      "takeaways": [
-        "Film buatan AI pertama di Tiongkok gagal menarik penonton akibat kurangnya kedalaman emosional dan narasi.",
-        "Ketiadaan keterlibatan manusia menunjukkan bahwa elemen artistik belum bisa sepenuhnya digantikan oleh AI.",
-        "Hasil ini menjadi evaluasi bagi eksperimen penggunaan AI secara penuh dalam produksi sinematik."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Dilema Perusahaan AI Tiongkok: Mengendalikan Risiko Siber Model Open-Weight Tanpa Mengorbankan Keunggulan",
-      "original_title": "Can Chinese AI companies curb open-weight cyber risks without losing their edge?",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdVdsanItZFBWdTdDcnJUQ3FWMVIyTkRxTjF2RWpMZ0RZR3FvZzVBWG4tUDVIamVPS1pGZ1hxa1N4SUt1UXpLZ2FoSjd5MHBCM2hiaFkxbEJMbHBMMUI5QXhwVU0yMEN6SUx3SGJ2VHRicldiczd1QmE4Nld6QWhtUWpPQUxQVDdyQnJNa1ZoYXRSVlROSmpRcFJmRmF0ODIwVHZhcmZ5QllvYlBJSEtXVWp1dXVWWFZzNTZJVElZbTZ0VkRVVjNxZjM0ZnltUWE5VjI1emozSdIB1wFBVV95cUxQLWJ6TmNrVE1qSlpzWlBBVDFOb2I3ZFQ4cW91NFZBQlYxRU1iOHVlaEluTmJtYlowU3d6eWJVa0NHT2JOaFpDMUU4Wk0wckZFVVhWWVU0SE14VjNfXzAtSkdtNkVKWU5WTnN3bHNGN3FkSHlZSmhNYzBvRmFmeURudkFvcVFIcXl2d2QteWNidUEzZXl3LWhERmNuSkZ1cEZGVGRIYVBlaVhUZVoyUDJ2ZkdlbW5sRVVNeHg2SzlyZWQtZVVVRWQxaU4teGFLUmNLM0NDWjMxMA?oc=5",
-      "source": "South China Morning Post",
-      "published_date": "2026-11-15",
-      "summary": "Perusahaan pengembang AI di Tiongkok menghadapi tantangan berat dalam menekan risiko keamanan siber dari penyebaran model berarsitektur open-weight. Di satu sisi, transparansi model membantu pertumbuhan ekosistem, tetapi di sisi lain membuka celah eksploitasi oleh peretas. Pengembang harus menyeimbangkan antara regulasi keamanan yang ketat dan daya saing inovasi di tingkat global.",
-      "takeaways": [
-        "Model AI open-weight menawarkan fleksibilitas tetapi berisiko dimanfaatkan untuk ancaman siber.",
-        "Perusahaan Tiongkok mencari keseimbangan antara pemenuhan standar keamanan dan kecepatan inovasi.",
-        "Kebijakan mengenai aksesibilitas bobot model AI akan menentukan arah persaingan teknologi global."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Pipa Multi-Omik dan AI Tingkatkan Pengembangan Kapas Tahan Iklim",
-      "original_title": "Integrated Multi-Omics and Artificial Intelligence Pipeline Accelerates Climate-Resilient Cotton Breeding",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2FjZkk3QWx3RVlDTG9ydDdxMEsySU8tS0NwQk9Ya0tmdnZONXA3SG04cHNjVVd0MnZucEV3dkR6WGd5RmtyTG9YWVlUcHVZS2xKUHVNQlJpWGxqWG1iNExHTFZwcHUwOG12VHVwd1hkU2l3eVNWX09WWFZrSU5CSXJmNV9tbmc0WUI4d3RMMlVGLVgyMnpTYjFDakR5MHM3YkRVRkwtWVU0NFliLWpyYnZJTFJobWNDM1NuUEU0a1hQdVAwV29RRkFB?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-15",
-      "summary": "Integrasi analisis data multi-omik dan kecerdasan buatan berhasil mempercepat proses pemuliaan tanaman kapas yang tahan terhadap perubahan iklim. Pendekatan ini memungkinkan peneliti mengidentifikasi sifat-sifat genetik unggul dengan lebih cepat dan akurat. Langkah ini krusial untuk menjaga ketahanan pangan dan industri agrikultur di tengah krisis iklim global.",
-      "takeaways": [
-        "Menggabungkan kecerdasan buatan dan pemetaan genetik multi-omik.",
-        "Mempercepat seleksi tanaman kapas yang lebih tahan terhadap ancaman perubahan iklim.",
-        "Menjadi terobosan penting dalam bioteknologi pertanian masa depan."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "AI Analisis Biopsi untuk Prediksi Risiko Kambuhnya Kanker Nasofaring",
-      "original_title": "Artificial Intelligence Analyzes Biopsy Slides to Forecast Nasopharyngeal Carcinoma Recurrence Risk",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTNhZnBHQ0ZkczBwRXBYSXp3YXY5MHc5VFZ5UEdXQjd4THN5dTZHSzVGdkJJNVg1cXZEd3B4bFMxQTNsel9YSnBSLUludFZiZjFhMUFYeFlBdU5iS0VFWlNoMndhdUVWNjdMSEJON3lOQU5SZmFVR2FTWU5YRWh5ZEJvVnhKNDhMOU9hWmlLOHU5bmpNQmVsbmNvNmRGb0J4RlJndVFRVlJxN0NpTXhVYXlodWFoaEg0WlpUSnlraXNWdw?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-15",
-      "summary": "Peneliti mengembangkan algoritma AI yang mampu menganalisis preparat biopsi guna memprediksi potensi kembalinya kanker nasofaring pada pasien. Metode digital ini menawarkan tingkat akurasi yang lebih tinggi dibandingkan penilaian mikroskopis konvensional. Inovasi ini dapat membantu dokter menentukan strategi pengobatan yang lebih personal dan presisi.",
-      "takeaways": [
-        "Algoritma AI dilatih mengevaluasi preparat biopsi kanker nasofaring.",
-        "Mampu memperkirakan risiko rekurensi kanker dengan presisi yang lebih baik.",
-        "Mendorong komputasi patologi ke arah perawatan kanker yang dipersonalisasi."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "AI Buktikan Akurasi Diagnosis Tinggi pada Pencitraan Medis Onkologi",
-      "original_title": "Artificial Intelligence Demonstrates High Diagnostic Accuracy for Oncology Imaging Applications",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWVBTODZjVFRBNllpQUVRSU4yeGNod1JlSVBmYTZWU2dMTEdKOFJ6dXZJWUFjTUt3QXozTzlhNkwwNGlpRm1KTE4xWURsdkJUTWhKQ0JTdVZkbl9yTzNBbnVSRjRkVjk1NHJ4bkVyR2ZjY0lURWlTOU9XZmFVbUNxbFh6NDZnM3ZTNGsyLTZQRmdBb2lvSjFuekdLTFpOMFlzaUdQaTU3ZVNQUXVCQVFVYlUxbUw3ZkdHQzJldA?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-15",
-      "summary": "Penelitian baru mengonfirmasi bahwa model artificial intelligence mampu mencapai tingkat akurasi diagnostik yang sangat tinggi dalam pemindaian pencitraan medis onkologi. AI dapat mendeteksi kelainan jaringan dan tumor kecil yang sering kali sulit diidentifikasi mata telanjang. Penemuan ini berpotensi meningkatkan taraf hidup pasien melalui intervensi pengobatan dini.",
-      "takeaways": [
-        "Akurasi AI dalam menganalisis pencitraan pemindaian tumor menunjukkan hasil sangat presisi.",
-        "Membantu radiolog mengidentifikasi tanda-tanda awal kanker secara lebih efisien.",
-        "Meningkatkan peluang keberhasilan penanganan kanker melalui deteksi dini."
       ],
       "category": "Artificial Intelligence"
     }
