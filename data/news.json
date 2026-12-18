@@ -1,7 +1,49 @@
 {
-  "last_updated": "2026-12-17T05:07:44.905634+00:00",
-  "total_articles": 177,
+  "last_updated": "2026-12-18T04:38:30.388468+00:00",
+  "total_articles": 183,
   "articles": [
+    {
+      "title": "Uji Kelayakan Awal AI untuk Deteksi Tumor Kandung Kemih Lewat Sistoskopi Cahaya Biru",
+      "original_title": "Early Feasibility Results of Artificial Intelligence Tumor Detection in Blue Light Cystoscopy - Roger Li",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV1VmbE1EbFF4ajRsMWFXV3EzZzRSY3hlT0NYMm5YUW5Va2VNUnlGcTRIa0pWcjk5R243a3BKVEN3b0o0Tmk2MF9mc0ZaLVZDTXJNeVc4VEJpTTRPQmoxMEhfTXhLYk9UNzdsV1BzaFV6YzByYVpmREFnbDhLX2ZzbUlrRHhWbmh4Wm8tNThwWnBYQW5KdUZmNmZacVU2bnd4Q2dwSWRfSlphdGE5MmRWTHdPa0V1dmp5SGFZRW0tZC1zZkJYM2IwdlR4QVl0azVKR1ZFdTBhbV9CWE5wNFFuVkgxdXhpcTFMWkxwRlg3XzM4RzZydHlYQXcyUQ?oc=5",
+      "source": "UroToday",
+      "published_date": "2026-12-18",
+      "summary": "Hasil penelitian awal menunjukkan bahwa kecerdasan buatan (AI) mampu membantu dokter mendeteksi tumor secara lebih akurat selama prosedur sistoskopi cahaya biru. Teknologi ini berpotensi meningkatkan efisiensi diagnosis kanker pada tahap awal dan mengurangi risiko kelalaian area tumor kecil. Kehadiran AI dalam prosedur ini menandai langkah maju penggunaan teknologi medis berpresisi tinggi.",
+      "takeaways": [
+        "AI membantu mendeteksi tumor kandung kemih secara real-time.",
+        "Meningkatkan akurasi diagnosis pada prosedur sistoskopi cahaya biru.",
+        "Mendorong integrasi kecerdasan buatan dalam penanganan kanker presisi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Tren Industri 2027: Manufaktur Lebih Memprioritaskan Kecerdasan Spasial dibanding AGI",
+      "original_title": "AI in Manufacturing in 2027 Will Favor Spatial Intelligence, Not AGI",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWhneDBUalJzdUt1eGphUk9pWHlTa1ZtNzhuaDFBOTBGSnNxSmw4UXF4WUllMl96YjMtdkozOEtQZ0lXb09lT0NSeGRwNGNDX28tZGVoZ3gzVzB4ZFBLV2g0U2NVT3d5ajlJbVFGb1BxQkZTTnNmQ2cwOE8zVnJnQmtnQ3dvT2VWSjFMM29JU1pWelVCV2Zwc3VzTnR1Z1p0ZFJ0YnhYY0o?oc=5",
+      "source": "Design News",
+      "published_date": "2026-12-18",
+      "summary": "Sektor manufaktur diperkirakan akan fokus pada pengembangan Spatial Intelligence (kecerdasan spasial) daripada berburu AGI (Artificial General Intelligence) hingga tahun 2027. Kecerdasan spasial memungkinkan robot dan AI memahami tata ruang 3D, navigasi pabrik, serta presisi perakitan barang secara akurat. Langkah pragmatis ini dinilai memberikan imbal hasil investasi (ROI) yang lebih nyata bagi operasional industri.",
+      "takeaways": [
+        "Kecerdasan spasial menjadi prioritas utama sektor industri dibanding pemenuhan AGI.",
+        "Memperbaiki presisi navigasi robot dan otomatisasi tata ruang pabrik 3D.",
+        "Memberikan efisiensi operasional dan dampak ekonomi yang lebih terukur."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Regulasi AI Pelopor di Illinois Mulai Berlaku Efektif 1 Januari",
+      "original_title": "Illinois’ nation-leading AI regulations take effect Jan. 1",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdG91OE9xLUNmOHNvb09DZ3I2RUJfY1pyS1JCNGM3a2dBc1dYb1hTTUNBQU1pelZNTXNWMEFsYVF4TDdjekpsX2ZnUVRHRUpUM0tJWlppcWNUcnY4SFRsUk8wM3dKWFJNanhaal9NX0NVY0J4RVpDNWFkMGJuNEdMSk83NGp5T010clJiUWREYUlwenVjc0HSAaoBQVVfeXFMUDNwd0FiNWIwbHVPbDRZUE5tTG5tYk1CUGVuRjhrZ3FWeE9IQWtDYTlRQngwbmdpZS1oOEpkSWxVU3JlX1lqcjhFdEpTQkk1bEVoZFZiSnF1OUQ5YTF2YnJGazBoQUVId3BqN3JkeklSN0h3NjFyYjNHY1J6Zk9peXI1QjVPWGdlUFlTOTFhTVZuM3hEeU5LOUJJQmw0RXg5TVl4bmU4NER2Wnc?oc=5",
+      "source": "WAND",
+      "published_date": "2026-12-18",
+      "summary": "Negara Bagian Illinois bersiap menerapkan undang-undang regulasi AI paling ketat yang mulai berlaku pada 1 Januari. Aturan ini mewajibkan transparansi penuh dari perusahaan teknologi dalam penggunaan algoritma untuk perekrutan kerja, penilaian kredit, dan perlindungan privasi konsumen. Langkah Illinois ini diprediksi menjadi acuan standar bagi regulasi AI di negara-negara bagian lainnya.",
+      "takeaways": [
+        "Illinois menjadi negara bagian terdepan yang mengesahkan regulasi komprehensif AI.",
+        "Mewajibkan transparansi penggunaan algoritma dalam keputusan krusial seperti perekrutan.",
+        "Menjadi tolok ukur bagi kebijakan keselamatan dan etika AI di tingkat regional."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
@@ -139,6 +181,104 @@
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
         "Mampu menghasilkan file MIDI multi-instrumen yang dapat diedit secara profesional.",
         "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Mengadaptasi Model AI untuk Perangkat Kecil dengan Ringkasan Catatan Pelatihan",
+      "original_title": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEFrVWR3MTh1azBWdTJmZ29HekFYU3l1cXZ0U2tlNlBULXlHbjVmdXRKTm9wN1RoM2JTNkRIS1BlSFg1bjcyY2lkX3RBNWM2eDMzT2lvVHd4anNNOHRDMHNwdVBnREdZUS1ZRWxxUGtPbmxmN3VGWUxZd0dlOEFXdkdYcFBpU0g2ZGNwbFZuZkM1d0RYaVFv?oc=5",
+      "source": "MIT News",
+      "published_date": "2026-12-17",
+      "summary": "Peneliti MIT menemukan metode baru untuk menyesuaikan model AI besar agar dapat berjalan lancar di perangkat keras kecil seperti ponsel atau sensor cerdas. Dengan memangkas dan mengefisiensikan catatan pelatihan (training notes), ukuran model dapat direduksi secara signifikan tanpa mengorbankan performa dasarnya. Inovasi ini membuka jalan bagi komputasi AI tepi (edge AI) yang lebih hemat energi dan responsif.",
+      "takeaways": [
+        "Metode baru MIT memungkinkan penyederhanaan model AI untuk perangkat berdaya rendah.",
+        "Mengurangi kebutuhan memori dan energi pada komputasi perangkat tepi (edge computing).",
+        "Mempercepat adopsi AI langsung di perangkat konsumen tanpa tergantung pada server awan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Belajar dari Industri Penerbangan: Cara Dokter Seharusnya Menggunakan AI Medis",
+      "original_title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5",
+      "source": "Harvard Medical School",
+      "published_date": "2026-12-17",
+      "summary": "Harvard Medical School mengkaji bagaimana pengalaman pilot dalam menggunakan sistem autopilot dapat diterapkan pada dunia kedokteran saat mengadopsi AI. Pembelajaran utama menekankan pentingnya menjaga kewaspadaan manusia untuk mencegah rasa percaya berlebihan pada sistem otomatis. Pendekatan ini krusial agar AI berfungsi sebagai penunjang keputusan medis tanpa mengikis keahlian kritis dokter.",
+      "takeaways": [
+        "Pelajaran penerbangan mencegah ketergantungan berlebih dokter pada sistem AI.",
+        "AI bertindak sebagai asisten penunjang, bukan pengganti penuh keputusan klinis.",
+        "Pentingnya pelatihan berkesinambungan agar dokter tetap memiliki kewaspadaan tinggi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Embodied AI Digadang Jadi Evolusi Besar Berikutnya dalam Dunia Kecerdasan Buatan",
+      "original_title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "source": "Robotics Tomorrow",
+      "published_date": "2026-12-17",
+      "summary": "Perkembangan kecerdasan buatan kini bergeser dari sekadar pengolahan teks dan gambar menuju Embodied AI, yaitu sistem AI yang memiliki wujud fisik seperti robot. Teknologi ini memungkinkan AI berinteraksi dan memahami dunia fisik secara langsung melalui sensor dan artikulator mekanis. Evolusi ini diperkirakan akan merevolusi industri manufaktur, logistik, hingga pelayanan kesehatan.",
+      "takeaways": [
+        "Embodied AI menggabungkan model cerdas dengan sistem fisik atau robotika.",
+        "Memungkinkan interaksi langsung dan pemahaman lingkungan fisik secara real-time.",
+        "Menjadi fondasi penting bagi kemajuan otomatisasi industri masa depan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Kebangkitan Model AI Open-Weight dan Dampaknya terhadap Lanskap Keamanan Siber",
+      "original_title": "The rise of open-weight artificial intelligence models",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQmJJb0UzLTFQaFpteGtRdW9fNUk2WHpoVlZHU3VqZkJoeGFhd05xOGdrU1VBVkI0T3hnSzBPSEZZRHFnS2ZIMFl1Sm1XYmUycnZrNUFtYVN6OEcxQzFMYmh2UVJxZHJiX1o1S1FYRjRTNUZvaFNWR1VUU01FVW5pZktaVDVsak9sZDEycg?oc=5",
+      "source": "SC Media",
+      "published_date": "2026-12-17",
+      "summary": "Tren penggunaan model AI berbobot terbuka (open-weight) semakin meningkat karena memberikan aksesibilitas dan fleksibilitas tinggi bagi pengembang. Kendati demikian, model terbuka ini memicu perdebatan mengenai potensi penyalahgunakan serta ancaman keselamatan siber jika jatuh ke tangan yang salah. Industri kini berpacu merumuskan standar keamanan tanpa mematikan inovasi sumber terbuka.",
+      "takeaways": [
+        "Model open-weight memberikan fleksibilitas tinggi bagi peneliti dan pengembang global.",
+        "Tantangan keamanan timbul terkait potensi penyalahgunaan kode untuk serangan siber.",
+        "Perlunya keseimbangan antara transparansi inovasi dan regulasi keamanan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Ketakutan akan Kiamat AI Menjadi Isu Arus Utama di Tahun 2026",
+      "original_title": "AI doomsday fears have existed for years. In 2026, they went mainstream",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON1VJSHJTanpwUW5qT3lIZ1F6eWc2VjMtbExaR05zYVBQczdIVDBFbFZwNU1vMzhQbmxuZ3FUOHhKUm11b2hXQ0Q3STVUOUNVbDZwOVdiR1pNcVlOQzFwLTFGTTJhUnZjeTJMcU52N2pLZS1TRGlockZSMkwwQW5qSmJkZlBsNV9SMk9fc0gwVUJSNnMyY0dqTWNGaHNmdXhKNDY4RGkxVQ?oc=5",
+      "source": "PBS",
+      "published_date": "2026-12-17",
+      "summary": "Kekhawatiran mengenai risiko eksistensial kecerdasan buatan kini tidak lagi terbatas pada diskusi akademik internal, melainkan telah menjadi perbincangan publik secara luas. Laporan dari PBS menyoroti bagaimana lonjakan kemampuan model generatif memicu desakan regulasi ketat dari masyarakat dan pembuat kebijakan. Hal ini mendorong perlunya kerangka keselamatan AI yang transparan dan dapat dipertanggungjawabkan.",
+      "takeaways": [
+        "Kekhawatiran risiko eksistensial AI menjadi perhatian publik luas di tahun 2026.",
+        "Mendorong desakan dari masyarakat bagi regulasi dan etika pengembangan AI yang lebih ketat.",
+        "Mengubah fokus industri dari sekadar kecepatan inovasi menuju keselamatan sistem."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Sepakati Denda $1 Miliar, Google Hapus Kewajiban Pencarian Berbasis AI di Sekolah",
+      "original_title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+      "source": "The New York Times",
+      "published_date": "2026-12-17",
+      "summary": "Google menyetujui penyelesaian senilai $1 miliar dengan FTC yang mencakup penghapusan fitur pencarian berbasis AI wajib untuk akun sekolah. Keputusan ini diambil setelah timbul kekhawatiran mengenai privasi data siswa serta efektivitas jawaban AI dalam lingkungan pendidikan. Langkah ini menandai ketegasan regulator dalam membatasi penetrasi kontrol AI terhadap institusi pendidikan.",
+      "takeaways": [
+        "Google membayar penyelesaian $1 miliar terkait integrasi AI di sekolah.",
+        "Siswa kini diberikan opsi untuk menggunakan mesin pencari tanpa fitur AI.",
+        "Menegaskan pengawasan ketat regulator terhadap perlindungan data anak di dunia edukasi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pemerintah AS Mulai Melacak Dampak Transformasi AI terhadap Perekonomian Nasional",
+      "original_title": "Trump administration begins tracking how AI is transforming the US economy",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMG45VDlJQ0RxSTNDUGtpeVlhcG95YUdVOXhibmJQMHp5Z2oydEdpZGhZUDE3SXZENUpYaFlkNUdCcldxNGtYbEhKd3dFdWRYbGk4WFBEWW1ISkIteWFhZkxpZHlFVU5TY01USFM3RWVKRmMtUkhpam4xbzVYOWktSG1DM24tR3VudFZMS0hzOUw2WG1icVMxVGU5Y081QXV4MTlUMFNR0gG6AUFVX3lxTE9RN0t5YUlFQnVTWnpBUnpOY2Vkbkg5TV9BajRnaEdnV2htZ2kyejhUbFlHdzBEaElWNHNsY1hIRkhCYmRGbnR6UmlTSWFrLU9EQUVrY1ZpY0ppTl9Bd1dreU50VjE3ZkktMWVET21kX3ZXZWF2Wm1oM05RV3U3c2JqRTBORkM5VVZ0VUhrbGpVRm9USkFNYzBCZ0c5bTZIU0N3WEhlUUhLek8zSVpOTXF6aVFKNWtPTklFUQ?oc=5",
+      "source": "KWQC",
+      "published_date": "2026-12-17",
+      "summary": "Pemerintah Amerika Serikat meluncurkan inisiatif khusus untuk memantau bagaimana otomatisasi dan AI mengubah struktur perekonomian nasional. Pemantauan ini mencakup pergeseran tenaga kerja, tingkat produktivitas industri, hingga munculnya sektor-sektor ekonomi baru. Data yang dikumpulkan akan menjadi dasar perumusan kebijakan ketenagakerjaan dan investasi di masa depan.",
+      "takeaways": [
+        "Pemerintah AS resmi melacak pergeseran ekonomi akibat penetrasi kecerdasan buatan.",
+        "Fokus pada pemetaan dampak otomatisasi terhadap pasar kerja dan produktivitas nasional.",
+        "Hasil pemantauan akan mengarahkan kebijakan publik dan strategi pelatihan ulang tenaga kerja."
       ],
       "category": "Artificial Intelligence"
     },
@@ -2423,62 +2563,6 @@
         "Tantangan energi dan kapasitas bandwidth menjadi isu krusial dalam ekspansi AI."
       ],
       "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Pasca Vaksin Flu, Pengembangan Terapi RNA Berbasis AI Siap Melaju Pesat",
-      "original_title": "Post flu vaccine, the AI-aided field of RNA therapeutics is set to be supercharged",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzdNc1p0dEdSTmN6QjlvTG1jblNIdGJKOS0yRHd1MHNDRXd2clo1aGFTUkJYUHl4SjVzZUVlQmpUODhEdGF3dHAzOVZSRUlzTFRzeFNzamtoY2lXTV_NZTBSaUgxVlZaS3d0SmVUU0JlSkl2QTdBaVI0VzBVNTE5RkVHNDNCWktRcjYzN1kwT0xWUQ?oc=5",
-      "source": "Stanford Medicine",
-      "published_date": "2026-11-17",
-      "summary": "Keberhasilan pengembangan vaksin RNA membuka jalan baru bagi pengobatan mutakhir berbasis molekul RNA. Integrasi kecerdasan buatan (AI) mempercepat penemuan serta desain terapi molekuler untuk berbagai penyakit kompleks. Perkembangan ini dinilai akan mengubah lanskap pengobatan presisi di masa depan.",
-      "takeaways": [
-        "Teknologi RNA therapeutics mendapatkan momentum besar setelah kesuksesan vaksin mRNA.",
-        "Kecerdasan buatan mempercepat desain molekul RNA dan prediksi efektivitas pengobatan.",
-        "Inovasi ini berpotensi menghadirkan terapi generatif untuk penyakit yang sebelumnya sulit disembuhkan."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Dokter Gunakan AI Notetaker: Menggabungkan Kecerdasan Manusia dan Efisiensi Teknologi Medis",
-      "original_title": "I’m a human doctor with human intelligence. But I sure do like my AI notetaker",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcDkwY2pkUnhfTFhVWldVcEVIbUh0bEV1T3VUdzhucjlCaXpIVXZRc2NfU01xUXlLbVJZZmhXMElRQWpuSFFLb1_MRkZBdmlGN3NNNmdyX3hXRXJYeFBaX1pVUTF5ZG1sRUMwMk9jQ0xhZUVyUVlpMzBSVFlWal_mcThESkhxaHM?oc=5",
-      "source": "NPR",
-      "published_date": "2026-11-17",
-      "summary": "Seorang dokter membagikan pengalamannya menggunakan asisten AI untuk pencatatan rekam medis otomatis selama konsultasi pasien. Penggunaan AI mengurangi beban administrasi klinis sehingga dokter dapat lebih fokus berinteraksi secara tatap muka dengan pasien. Praktik ini menunjukkan bagaimana AI dapat melengkapi, bukan menggantikan, keahlian manusia.",
-      "takeaways": [
-        "AI pencatat otomatis mengurangi beban administratif yang memicu burnout pada tenaga medis.",
-        "Dokter dapat mengalokasikan lebih banyak waktu untuk empati dan perawatan langsung pasien.",
-        "Integrasi AI yang tepat mampu meningkatkan efisiensi dan kualitas layanan kesehatan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "FDA Mulai Menggunakan Istilah 'Super Intelligence' untuk Menggambarkan Perkembangan AI Medis",
-      "original_title": "FDA to refer to AI as ‘super intelligence’ going forward",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeU1UYzh0Y1NIdGxsTUo0b0xSTGI3RE1Ick5VeUYybWNSZlpfaVQ0MnV4YmlTQ1REdHRSOFNLMUd3RUhrTzRLTWhiOEJrLS0yQlEwdHl4cmljOTdqenpmWGJXdEFaQmlTU213S0NPaGNUR3lfVXVwX1RJdlRZdXVEU0hrSExDYVUyUFJNd0dKQnh4bjA?oc=5",
-      "source": "RAPS",
-      "published_date": "2026-11-17",
-      "summary": "Badan Pengawas Obat dan Makanan AS (FDA) mengumumkan adopsi istilah 'super intelligence' untuk mengklasifikasikan sistem kecerdasan buatan tingkat lanjut dalam perangkat medis. Perubahan terminologi ini mencerminkan peningkatan kemampuan AI yang melampaui analisis konvensional. Langkah ini juga menandai penyesuaian kerangka pengawasan regulasi kesehatan masa depan.",
-      "takeaways": [
-        "FDA memperbarui istilah regulasi guna mencerminkan lonjakan kemampuan sistem AI canggih.",
-        "Penggunaan terminologi baru ini memengaruhi standar pengujian dan persetujuan perangkat medis.",
-        "Regulator berupaya mengimbangi pesatnya batas-batas evolusi teknologi kecerdasan buatan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Columbia Jadi Pusat Inisiatif 'Super Intelligence' NHLBI untuk Penelitian Kesehatan Jantung dan Paru",
-      "original_title": "Columbia Is Central Hub for NHLBI Super Intelligence Initiative",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSXR4YURHLVNjTUwxbEdBZHJMUThyOVFmSTFQTW55ZERWYnVzNEcxcS01X1hWTE92RDU2ZWZRNFluNmkzdm92aVF0aGptZnF3QlN6TmVrRGVTTFo3RnVhbUxlOGk4XzBxYTdUMDA5MmoxLWRmTHJRZW5fY2dLbTE1X0tPcWZURnk0RUM0Q01uVlRpSDNVU1Zz?oc=5",
-      "source": "Columbia University Irving Medical Center",
-      "published_date": "2026-11-17",
-      "summary": "Columbia University terpilih sebagai hub utama inisiatif kecerdasan super NHLBI untuk mempercepat penemuan biomedis. Proyek ini memadukan data genomik skala besar, analitik AI canggih, dan penelitian penyakit kardiovaskular serta paru. Kolaborasi ini diharapkan melahirkan terobosan terapi presisi berbasis analisis biologis mendalam.",
-      "takeaways": [
-        "Columbia memimpin konsorsium riset yang mengombinasikan AI super intelijen dan genomik.",
-        "Inisiatif ini berfokus pada percepatan penemuan obat penyakit kardiovaskular dan paru.",
-        "Integrasi data multi-omik dan AI memperkuat pengembangan kedokteran presisi."
-      ],
-      "category": "Genom & Biotek"
     }
   ]
 }
