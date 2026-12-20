@@ -1,7 +1,105 @@
 {
-  "last_updated": "2026-12-19T04:29:59.550797+00:00",
-  "total_articles": 186,
+  "last_updated": "2026-12-20T04:13:49.064085+00:00",
+  "total_articles": 192,
   "articles": [
+    {
+      "title": "Embodied AI Disebut Sebagai Era Evolusi Utama Berikutnya Kecerdasan Buatan",
+      "original_title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "source": "Robotics Tomorrow",
+      "published_date": "2026-12-20",
+      "summary": "Pengembangan kecerdasan buatan beralih ke era Embodied AI, di mana agen AI diintegrasikan langsung ke dalam tubuh fisik seperti robotik dan sistem otonom. Langkah ini memicu transformasi besar dari AI berbasis perangkat lunak murni menjadi sistem cerdas yang berinteraksi langsung dengan dunia nyata.",
+      "takeaways": [
+        "AI berinteraksi langsung dengan lingkungan fisik, tidak lagi sebatas komputasi data digital.",
+        "Penggabungan robotika dan AI mempercepat otomatisasi sektor manufaktur dan layanan industri.",
+        "Menandai pergeseran fokus riset dari LLM generatif ke kecerdasan spasial dan motorik fisik."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "FAA Dorong Penggunaan AI untuk Ambil Alih Sebagian Tugas Pengawas Lalu Lintas Udara",
+      "original_title": "FAA officials push for AI to take over some air traffic controller duties",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREtkQTVQaWQzckxmQUZQVHVJVUluYzNldlBXZHBibDdEaWY2TmZncXlWMVhCZVdwakVBdFdaZVNCblkzWW5HZThSbDdNZDBnRVZqdkZDcVZUaWFzWnJPX041a0h1T2ZydkdjbWV1ZTE5QWdrd2lDdXZuRHlHZlQxeWtGUWt1R3VtQXBIWmNzMnpJa0V0MnpNbkFrbmU2bmJR0gG0AUFVX3lxTFBBQU5sNmdKYUhtaTZoQm1GMlFPaFdYMkxocEtaT2VyYjU5WWJGZ3dfNFd2b3hmVG5HRjFIc2kxMHZza1c1OGFjWUhMaEoydW5PVU4yT182ZEgyOWJXOTY0WnRZeXhUT2dMVmVYYlVERFY0X3VhczFQVDhWYUpZdDFjV25SS0VfNURtRmk3ZVJPbndpQkdoZ1lFRFhyaUg4eHBWMVpYQW5zc0dsNUtsUXdGR180OA?oc=5",
+      "source": "KLTV.com",
+      "published_date": "2026-12-20",
+      "summary": "Pejabat Otoritas Penerbangan Federal AS (FAA) mulai mendorong integrasi teknologi kecerdasan buatan untuk membantu tugas pengawas lalu lintas udara. Kebijakan ini bertujuan untuk meningkatkan efisiensi dan mengurangi beban kerja manusia di tengah lonjakan volume penerbangan.",
+      "takeaways": [
+        "FAA berniat mengotomatisasi pemantauan lalu lintas udara demi efisiensi operasional.",
+        "Integrasi AI diharapkan dapat mengurangi tingkat kelelahan pengawas penerbangan manusia.",
+        "Keamanan penerbangan menjadi perhatian utama dalam uji coba penerapan sistem AI ini."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Universitas FIU Manfaatkan AI untuk Akselerasi Riset dan Dunia Kedokteran",
+      "original_title": "FIU uses artificial intelligence to advance medicine and research",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1Y2bEs4QjJnYjZVdFFUT0RQcUpSVUduQUhnc2xua2lrcE1Ld0dheUtVSHl3Q3N1VFRwUzVtY2QwbXpZQUZFVTFOZ3pXYXhlcHRDbHdxSUdvVVNhU29CUHVJam1FTVhvNFcwUTZ5RmZzdTJqSUZwSHNQbEFScHhINjh2b3E5RVlydFphNVRBUjM1MVd0V193VTlNNXZCemhaOC1RYVZyU3JHMFpqQ1BFYQ?oc=5",
+      "source": "NewsNation",
+      "published_date": "2026-12-20",
+      "summary": "Florida International University (FIU) menerapkan teknologi kecerdasan buatan mutakhir dalam penelitian biomedis dan layanan kesehatan. Penggunaan AI ini dirancang untuk mempercepat penemuan obat baru serta meningkatkan akurasi diagnosis medis.",
+      "takeaways": [
+        "AI mempercepat proses analisis data klinis dan pencarian molekul obat baru.",
+        "Pemanfaatan teknologi ini mendorong terobosan riset kesehatan di lingkup akademis.",
+        "Diagnosis medis menjadi lebih presisi dengan bantuan algoritma kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Sepakati Penyelesaian FTC, Google Izinkan Sekolah Nonaktifkan Fitur AI dalam Pencarian",
+      "original_title": "Google will allow students to use its search tools without artificial intelligence features as part of a billion-dollar settlement with the Federal Trade Commission, the tech giant said Wednesday.\n\nRead More at https://radiofreehubcity.com/2026/12/18/google-to-allow-schools-to-opt-out-of-its-ai-features-in-billion-dollar-ftc-settlement/",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUmgxbUI0SzRVdEpNYm5EUm01NXNWU0VINEZ2NjhtTWEzZ1BKUzZtVzRSaEd4a3h0bXBUNkpGOXhadTNnOFdwV1FIa08tV3ZzTUh3OXBBQ0tZNzctMExtLUt3LVRMbFJjMlNhazRnMzZCc0lwblJxWHduWjk4dmNjS3VwaC1uRXA4bVgwNjc3T2ZjRzBod1ZackIzNUZ2RjBqbjBiV1pscTMzczR1QUlVUXBlQU9zVU9MYjZvcG5rcHhhc0tzc0Q3MFBfYlhmNzJhRVV6NmJDdUhrai1jVzBNbw?oc=5",
+      "source": "Facebook",
+      "published_date": "2026-12-20",
+      "summary": "Google menyetujui kesepakatan bernilai miliaran dolar dengan Federal Trade Commission (FTC) untuk mengizinkan siswa dan sekolah menonaktifkan fitur AI pada mesin pencari. Keputusan ini diambil guna merespons kekhawatiran terkait privasi data anak serta akurasi informasi dalam proses pembelajaran.",
+      "takeaways": [
+        "Sekolah kini memiliki kendali penuh untuk mematikan fitur AI Google pada mesin pencari.",
+        "Kesepakatan bernilai miliaran dolar dipicu oleh regulasi privasi dan perlindungan anak oleh FTC.",
+        "Mencerminkan tingginya kehati-hatian dalam mengintegrasikan AI generatif di sektor pendidikan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Sekjen PBB Desak Kerangka Keselamatan AI Global dan Peringatkan Pergeseran Kekuasaan",
+      "original_title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ21mcjBCa0s5dXpNSVVoTUc3WVdTemVVclVxUE1lVG5TUEgzaDFZbnE0aHIwQ3Y4SGhjWFlqTnJnZmV4X01rS2lmYUxEUW0tcVJ3b0F1MTNmTFlKTTk5enBDX0hGdm1VT3Jfd2NLdVdXSkp5bHBDOGpwWnVuZjFJXzhheE42WUZvQnJPelZCMHNETnJqU2FneWs2VGZjbGNXREpYbVd3eUIySm9pY1E?oc=5",
+      "source": "Welcome to the United Nations",
+      "published_date": "2026-12-20",
+      "summary": "Sekretaris Jenderal PBB menyerukan pembentukan kerangka kerja keselamatan AI internasional secara mendesak guna menganticipasi risiko kecerdasan buatan. PBB juga memperingatkan adanya pergeseran kekuasaan historis dari negara ke entitas teknologi pemilik AI.",
+      "takeaways": [
+        "PBB mendorong regulasi keselamatan AI yang seragam di tingkat global.",
+        "Dominasi perusahaan AI berpotensi menggeser pengaruh dan kedaulatan negara tradisional.",
+        "Diperlukan tata kelola inklusif agar manfaat AI dapat dirasakan secara adil di seluruh dunia."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Di Era Matematika AI, Cendekiawan Hong Kong Pertanyakan Peran Akal Manusia",
+      "original_title": "In age of AI maths, Hong Kong scholar ponders purpose of human minds",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmtmdlVneXhmNDhhY1hWQW5id3NVdlhrWURkNWdyY1pwT3hVSldrdV9femc0cncyWTBCay16WHJVTG1ackRzbEN0QXk4UlczS2lFQU9taWZKcTFnZVhUSlEzeC0tUzVGdjd5MGFTNUZldmx2ZlFHT3pDc3BHSm1RZ2tTTmpoVGZVNUlzUWYtS0MyT2psS3NmZ0pjcHFZSkJyQjRsMEp6WHI3UjhyNng1WlpVUFUtY0JKdzhiZVZBVXpLbWVM?oc=5",
+      "source": "South China Morning Post",
+      "published_date": "2026-12-20",
+      "summary": "Seiring makin mampunya sistem kecerdasan buatan memecahkan rumus matematika kompleks, akademisi di Hong Kong mengajak publik merenungkan kembali esensi pemikiran manusia. Diskusi ini menyoroti bagaimana intuisi dan kesadaran manusia tetap tidak terikat oleh sekadar pemrosesan algoritma.",
+      "takeaways": [
+        "Kemampuan AI dalam menyelesaikan masalah matematika rumit mengubah lanskap pendidikan riset.",
+        "Peneliti membedakan komputasi mesin murni dengan pemahaman mendalam yang dimiliki manusia.",
+        "Diskusi filosofis ini menekankan pentingnya kreativitas manusia yang tak tergantikan."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Organisasi Kerja Sama AI Dunia Memasuki Fase Operasional Substantif Baru",
+      "original_title": "World AI Cooperation Organization enters new phase of substantive operation",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczFuczFlTmFNc194QUlJbHl1cDduZm5Ldi05dnJDSnlwaGVqdUpNRzJjQTlXQ0IzQnFZeF94QnljSWI2UHJnY2tXYjk5MXhJUlZodnJtX2d5eTF3NWgxWFFfSWpXcUFiVV9idkk3ZEdRYjlqX1V1TFhRLVhKdUhZbEw1YmRjN2R3?oc=5",
+      "source": "English.gov.cn",
+      "published_date": "2026-12-20",
+      "summary": "Organisasi Kerja Sama AI Dunia (WAICO) secara resmi melangkah ke fase operasional substantif baru untuk memperkuat kolaborasi lintas negara. Langkah ini bertujuan membangun standar etika bersama dan memfasilitasi pertukaran teknologi AI antarnegara.",
+      "takeaways": [
+        "WAICO mulai menjalankan program operasional riil untuk tata kelola AI internasional.",
+        "Fokus utama mencakup harmonisasi standar etika dan regulasi penggunaan kecerdasan buatan.",
+        "Membuka akses riset dan pengembangan teknologi AI secara kolaboratif antar negara anggota."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Pejabat FAA Dorong Penggunaan AI untuk Mengambil Alih Sebagian Tugas Pengontrol Lalu Lintas Udara",
       "original_title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
@@ -45,6 +143,48 @@
       "category": "Artificial Intelligence"
     },
     {
+      "title": "Dinamika AI 2026: Ancaman Agen Liar, Persaingan AS-Tiongkok, hingga Skandal Nvidia",
+      "original_title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying U.S.-China Tech Race and Nvidia’s Scandal",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVdha21Lb3RxWlJOV2xlMjItVGM3dGVwc3ppakdKU3pGQzF3cGNfSWZxV2h6NkR0WUhXMDZra3ljemNfZVg2Nmc4Y2JuNG1vWGlxQk5OZVIxQ0NtbUFpdVBydk5IUGt6clZBT2pMeWxMVlhaV2c1NC1QVDBEUG5PeTlxWXN3WWJTanRBNW41THFrYVlSNFBLX1BkNExUdjV2eDRsdlVkVVg1Qmh6NUgzbFBweEMtUldTdXRR?oc=5",
+      "source": "Broadband Breakfast",
+      "published_date": "2026-12-19",
+      "summary": "Tahun 2026 menjadi periode penuh tantangan bagi industri kecerdasan buatan dengan munculnya kasus agen AI liar serta persaingan teknologi yang kian sengit antara AS dan Tiongkok. Di samping itu, skandal yang melibatkan raksasa chip Nvidia turut menambah gejolak pasar teknologi global.",
+      "takeaways": [
+        "Kemunculan agen AI otonom yang tidak terkontrol memicu kekhawatiran keamanan siber baru.",
+        "Geopolitik teknologi antara AS dan Tiongkok semakin ketat dalam memperebutkan supremasi AI.",
+        "Kontroversi industri chip berdampak signifikan terhadap rantai pasok infrastruktur AI dunia."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "AI Merenovasi Sektor Konstruksi: Dari Silo Data Menjadi Pengambilan Keputusan Real-Time",
+      "original_title": "AI is redefining construction: From data silos to real-time, insight-driven decisions",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGI0LW1kNFMtLU1iOGh1S0xXSEtqMmVWQjRsb1hnaXZTR2Y0ODdVVFRBc3RFbm16cVFXT3V5VkM2Z0VwT1lIQ2dFTVhOQ2dfYzBWVmdDNy1uTTFkZi1LV3plV1N4X0xxenVuTzRlWW14cEJJUFVxR1BfczUybl9TYWFERlE5OVpZelh4NzVyWUg3SkpSaUI3OXdTNVlWYzlzQmYySmtYMnNnOGNNZmMzZFBOZkdOQUloMkNvWkx4bXMwajVLYnlQZGRiUVJpaVE?oc=5",
+      "source": "The Washington Post",
+      "published_date": "2026-12-19",
+      "summary": "Pemanfaatan kecerdasan buatan mengubah industri konstruksi secara drastis dengan mendobrak sekat-sekat data yang terisolasi. Sistem AI kini memungkinkan analisis berbasis data secara langsung (real-time) untuk meningkatkan efisiensi dan keamanan proyek pembangunan.",
+      "takeaways": [
+        "Integrasi AI mengurangi keterlambatan proyek dengan prediksi kendala berbasis data real-time.",
+        "Terjadi transformasi dari alur kerja tradisional ke sistem pengawasan berbasis analitik cerdas.",
+        "Efisiensi biaya dan manajemen risiko proyek meningkat signifikan berkat otomatisasi AI."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Insinyur Google Neel Nanda Mengundurkan Diri Akibat Kekhawatiran Etika AI",
+      "original_title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UdIB5gFBVV95cUxNG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UQ?oc=5",
+      "source": "ABC7 Los Angeles",
+      "published_date": "2026-12-19",
+      "summary": "Insinyur terkemuka Google, Neel Nanda, memutuskan mengundurkan diri dan menyulut sorotan publik terkait isu etika dan keselamatan pengembanan AI di internal perusahaan. Pengunduran diri ini menyusul langkah serupa dari peneliti kawakan Jeff Klingner sebelumnya.",
+      "takeaways": [
+        "Gelombang pengunduran diri peneliti menyoroti konflik internal terkait keselamatan pengembangan AI.",
+        "Kekhawatiran pakar teknologi semakin tajam terhadap laju komersialisasi AI yang mengabaikan etika.",
+        "Tekanan publik dan internal terus meningkat agar raksasa teknologi memperketat keselamatan AI."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
       "title": "Uji Kelayakan Awal AI untuk Deteksi Tumor Kandung Kemih Lewat Sistoskopi Cahaya Biru",
       "original_title": "Early Feasibility Results of Artificial Intelligence Tumor Detection in Blue Light Cystoscopy - Roger Li",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV1VmbE1EbFF4ajRsMWFXV3EzZzRSY3hlT0NYMm5YUW5Va2VNUnlGcTRIa0pWcjk5R243a3BKVEN3b0o0Tmk2MF9mc0ZaLVZDTXJNeVc4VEJpTTRPQmoxMEhfTXhLYk9UNzdsV1BzaFV6YzByYVpmREFnbDhLX2ZzbUlrRHhWbmh4Wm8tNThwWnBYQW5KdUZmNmZacVU2bnd4Q2dwSWRfSlphdGE5MmRWTHdPa0V1dmp5SGFZRW0tZC1zZkJYM2IwdlR4QVl0azVKR1ZFdTBhbV9CWE5wNFFuVkgxdXhpcTFMWkxwRlg3XzM4RzZydHlYQXcyUQ?oc=5",
@@ -83,20 +223,6 @@
         "Illinois menjadi negara bagian terdepan yang mengesahkan regulasi komprehensif AI.",
         "Mewajibkan transparansi penggunaan algoritma dalam keputusan krusial seperti perekrutan.",
         "Menjadi tolok ukur bagi kebijakan keselamatan dan etika AI di tingkat regional."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Embodied AI Disebut Sebagai Tahap Evolusi Utama Berikutnya dalam Dunia Kecerdasan Buatan",
-      "original_title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
-      "source": "Robotics Tomorrow",
-      "published_date": "2026-12-18",
-      "summary": "Tren AI bergeser dari sekadar perangkat lunak pengolah kata menuju Embodied AI, yaitu sistem kecerdasan yang menyatu langsung dengan perangkat fisik atau robotika. Konsep ini memungkinkan robot memahami, beradaptasi, dan berinteraksi secara fisik dengan lingkungan nyata secara real-time. Inovasi ini membuka peluang besar bagi otomatisasi manufaktur dan pelayanan kesehatan.",
-      "takeaways": [
-        "Embodied AI menggabungkan model bahasa besar dengan sistem mekanis robotika fisik.",
-        "Robot menjadi lebih adaptif dan cerdas saat berinteraksi dengan lingkungan fisik sekitar.",
-        "Penerapan teknologi ini berpotensi merevolusi otomatisasi pabrik, logistik, dan pelayanan medis."
       ],
       "category": "Artificial Intelligence"
     },
@@ -2561,48 +2687,6 @@
         "Rencana penalti ditujukan untuk mendesak perusahaan teknologi menanamkan investasi fasilitas komputasi di dalam negeri.",
         "Langkah ini didasari alasan keamanan kedaulatan data dan perlindungan infrastruktur vital.",
         "Kebijakan ini berisiko meningkatkan biaya operasional dan memperlambat skalabilitas global perusahaan teknologi."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Pemerintah New York Memulai Pembangunan Pusat Superkomputer Empire AI untuk Kepentingan Publik",
-      "original_title": "Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVdqNHRVcGw2amM1QVZ4SkxNZzNtdTBmb0JZdkNMYXZTRlZia0tJdDVTWHVoNnJBUWFlcUtjQXQ4NGZYMEZKNEkyUi02eWcwN214QTdtOWdRVkxUS0lobmY3SklZUUthR05TWnJUcGZXampFbjU0b0NqTGVxazJsS0phSjB1d0R0QjdDd0ppQW5hck82WTNCdEt1LVZxc0ZacFhONnE1V1pvRS1TM3JZRkY2dDZMV2RTNkE?oc=5",
-      "source": "Governor Kathy Hochul (.gov)",
-      "published_date": "2026-11-19",
-      "summary": "Gubernur New York memulai peletakan batu pertama untuk pembangunan fasilitas permanen Pusat Superkomputer Empire AI. Fasilitas ini dirancang untuk memfasilitasi penelitian AI terdepan yang berfokus pada masalah-masalah sosial dan kepentingan publik. Langkah ini mengukuhkan posisi New York sebagai pusat inovasi teknologi dan kepemimpinan AI nasional.",
-      "takeaways": [
-        "Pusat superkomputer Empire AI dibangun khusus untuk mendukung riset kecerdasan buatan demi kepentingan publik.",
-        "Fasilitas ini menyediakan infrastruktur komputasi skala besar bagi universitas dan lembaga riset nirlaba.",
-        "Inisiatif ini menempatkan New York di barisan depan kepemimpinan etis dan inovasi AI di tingkat nasional."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Anggota Kongres AS Bikin Kaukus AI Lintas Partai untuk Awasi Perkembangan Teknologi",
-      "original_title": "Rep. George Whitesides leads new bipartisan House artificial intelligence caucus",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlpSOS1TRUhGMU9URjNMejRMRHRSUjdmWDhHWU9pcjVtZnk0OTRYZ25IdldISjlNczdiZUNjZE9BaXpUZkRxRXEzc2dudVdHWkh4V1ktSTFNXzQzV3NveldZSS00ek00bkxlZW5oMlpWRm1XNWt1OTVLNkpLdmFkN19VamJkOGZOWk9uZVVGOF84M3Bwd1FMcmN1QTBXM2VFaUplWkhwN1A0MW9XV1VUZEF6dWZneGxG?oc=5",
-      "source": "Los Angeles Daily News",
-      "published_date": "2026-11-19",
-      "summary": "Anggota DPR AS memprakarsai pembentukan kaukus kecerdasan buatan bipartisan baru guna merumuskan kebijakan nasional terkait AI. Kaukus ini berfokus pada keseimbangan antara pendorongan inovasi teknologi dan perlindungan risiko keamanan serta ketenagakerjaan. Langkah ini menunjukkan meningkatnya kepedulian pembuat kebijakan terhadap dampak transformatif AI pada masyarakat.",
-      "takeaways": [
-        "Kaukus bipartisan didirikan untuk merancang regulasi dan kebijakan legislatif terkait AI di AS.",
-        "Fokus utama mencakup keamanan nasional, dampaknya terhadap tenaga kerja, dan perlindungan privasi.",
-        "Pendekatan lintas partai ini bertujuan memastikan regulasi inovasi AI dapat berjalan secara seimbang."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Kota San Francisco Gunakan AI Senilai $55 Juta untuk Pengawasan Jalur Transit dan Pelanggaran Parkir",
-      "original_title": "SFMTA approves $55 million contract with Hayden AI to use artificial intelligence to help ID parking, transit lane violations",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM084U21SbTNOMDgtTk1LWTZDbFM5TTlpTU92aDBLNFhVUmFfVXVvQTlKSWVpOW51S1VDYW5zeU5yX25TTjVyZURCQnE0OEpKRU1OUFIybk5rOWFVT1djY25oWkh5a1liSjNlMEZ1QlNVRTV4ZkJGZUVPa3pYWUY3eUJWTXlwOU82bWlBVUpLV2ViaTViZ0lqY0xjOHAzMzhnblRmRV_IRUQ1bTA4cWhuazlQcXJsZDVVNjlEZVBhLVBoejBNVWtESnJPU1dROVRja1FBcU01SmpxdlNRc2t6Znln0gHnAUFVX3lxTE90U01DeU80MGVJc1pIeF_0MG1DYlhXVEJHNHFMUkdDcmhSRl9ySDdXWDJxUXdqY1dEWHhSck9pSWlMbHhuRTZZY1VYSmpHVGJqQndRTUthb0xPVm9Bbkp1allBRTdxSjJ0U1ppeGMtQTFNYTRSSWFnNEREeGo3NHR0ME1aTTdpYV_6Y215TGVCdUVKd3c3X0tIcl_0cWVKYUxKOVlOcTRlWTJhUUpyaWJOSWZJaHAyb1Y3a05oR2lidkJWckNZbURiN2dFZTlaVmZhVWtwMEpreGxEaTNhZHR3N2VsVE9SWQ?oc=5",
-      "source": "ABC7 Bay Area",
-      "published_date": "2026-11-19",
-      "summary": "Otoritas Transportasi San Francisco (SFMTA) menyetujui kontrak senilai $55 juta untuk menerapkan kamera berbasis AI pada armada bus kota. Sistem AI ini bertugas mengidentifikasi pelanggaran kendaraan yang memblokir jalur bus dan tempat parkir terlarang secara otomatis. Penerapan teknologi ini diharapkan meningkatkan efisiensi angkutan umum serta kesadaran berlalu lintas.",
-      "takeaways": [
-        "San Francisco menginvestasikan $55 juta untuk teknologi pemantauan lalu lintas otomatis berbasis AI.",
-        "Kamera cerdas dipasang di bus untuk mendeteksi mobil yang menghalangi jalur transit secara real-time.",
-        "Inisiatif ini dirancang guna mempercepat laju angkutan umum dan mengurai kemacetan kota."
       ],
       "category": "Artificial Intelligence"
     }
