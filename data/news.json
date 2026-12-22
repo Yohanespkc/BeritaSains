@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-21T04:42:34.165784+00:00",
-  "total_articles": 180,
+  "last_updated": "2026-12-22T05:58:22.762352+00:00",
+  "total_articles": 167,
   "articles": [
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
       "url": "https://example.com/ai-china-model",
       "source": "LinkedIn News",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
       "takeaways": [
         "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
@@ -21,7 +21,7 @@
       "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
       "url": "https://example.com/crispr-approval",
       "source": "Nature Biotechnology",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
       "takeaways": [
         "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
@@ -35,7 +35,7 @@
       "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
       "url": "https://example.com/hybrid-brain",
       "source": "Science Daily",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
       "takeaways": [
         "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
@@ -49,7 +49,7 @@
       "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
       "url": "https://example.com/gemini-pro-update",
       "source": "TechCrunch",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
       "takeaways": [
         "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
@@ -63,7 +63,7 @@
       "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
       "url": "https://example.com/rice-genome",
       "source": "Genomics Journal",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
       "takeaways": [
         "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
@@ -77,7 +77,7 @@
       "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
       "url": "https://example.com/quantum-success",
       "source": "MIT Technology Review",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
       "takeaways": [
         "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
@@ -91,7 +91,7 @@
       "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
       "url": "https://example.com/ai-lung-cancer",
       "source": "The Lancet Digital Health",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
       "takeaways": [
         "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
@@ -105,7 +105,7 @@
       "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
       "url": "https://example.com/ancient-dna-america",
       "source": "Science Magazine",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
       "takeaways": [
         "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
@@ -119,7 +119,7 @@
       "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
       "url": "https://example.com/sodium-battery",
       "source": "Bloomberg Green",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
       "takeaways": [
         "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
@@ -133,7 +133,7 @@
       "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
       "url": "https://example.com/music-llm",
       "source": "Wired",
-      "published_date": "2026-12-21",
+      "published_date": "2026-12-22",
       "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
       "takeaways": [
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
@@ -2339,188 +2339,6 @@
         "Dibutuhkan keseimbangan antara efisiensi pemindaian AI dan pengawasan teknis oleh pengembang manusia."
       ],
       "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Manfaatkan kecerdasan buatan, matematikawan klaim berhasil pecahkan salah satu misteri besar matematika",
-      "original_title": "Using AI, mathematician claims to have solved one of math’s great mysteries",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnR2Ny1uWG1YVUdRQmI2QlEyUkFoalhFZFp3Rng1ZWVlRVR4SHVzaHFnRnZuNWFfRmM5YkpVNFJCSmNHWFk2WDJia1lfOG1mYVY5MHZjY2F1d05XMlhHRUVlVklvc2RiWUR4aURGLWh4MGJMZWFsOW1Obm0taDVHek54Tk1GckZpYl80QXRncVNIbmxLdHlWUkZqMGJfSktFQ0hFV1VJWVQzZDZjbHN6Z3I0LS1aVGNJTElMZ2QzWHo2QQ?oc=5",
-      "source": "The Washington Post",
-      "published_date": "2026-11-21",
-      "summary": "Seorang matematikawan memanfaatkan teknologi AI untuk menyelesaikan masalah matematika rumit yang telah lama tidak terpecahkan. Keberhasilan ini menunjukkan potensi besar kecerdasan buatan sebagai mitra kolaborasi dalam riset sains teoritis. Pencapaian tersebut menandai era baru di mana AI tidak hanya memproses data, tetapi juga membantu menemukan pembuktian ilmiah dasar.",
-      "takeaways": [
-        "Kecerdasan buatan terbukti mampu membantu memecahkan masalah matematika teoritis tingkat tinggi.",
-        "Penggunaan AI mendefinisikan ulang peran teknologi sebagai alat bantu utama bagi para peneliti sains fundamental.",
-        "Temuan ini membuka jalan bagi eksplorasi masalah rumit lainnya di bidang matematika dan fisika."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Sistem AI sejajari kemampuan pakar dalam radiografi tuberkulosis dan diagnosis genomik",
-      "original_title": "Artificial Intelligence Matches Expert Performance in Tuberculosis Radiography and Genomic Diagnostics",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkpsOTU3MWl1QkFpQXhyQTVpZjdTa0VqamRDU0tvZUhCcU9JbEhKN1JaREtyYVQ5bXlnVkZFZWlhWElVY0pmcEFvckVmU1BxOXJTY184cEo0NzJ0Ni1UaTNZMnYzY2NRNGdlV3JzU3kxbVJnWGZWQzV5Y0xDcW9SY0xpQk5rYkE3WFBfOHZMTXZOMFhXNjh0MlR3eFVVTk8xVHz3UEtleVhnd0IxUXZoUzNmdVRvSzhrbTdTMmszNjBiOVFpS0E?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-21",
-      "summary": "Studi terbaru menunjukkan bahwa sistem kecerdasan buatan mampu menyamai akurasi pakar medis dalam menganalisis radiografi tuberkulosis dan data diagnostik genomik. Integrasi AI ini memungkinkan deteksi dini dan analisis genetik penyakit menular secara lebih cepat serta presisi. Terobosan ini sangat krusial untuk memperluas akses pemindaian berkualitas tinggi di wilayah dengan keterbatasan tenaga medis.",
-      "takeaways": [
-        "Performa AI setara dengan spesialis medis dalam mendiagnosis tuberkulosis melalui citra radiografi dan data genomik.",
-        "Teknologi ini mempercepat analisis pola pemetaan genomik untuk mendeteksi varian penyakit secara presisi.",
-        "Penerapannya berpotensi menekan angka ketimpangan fasilitas kesehatan di berbagai daerah terpencil."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Persaingan kecerdasan buatan AS dan Tiongkok memasuki babak baru yang semakin ketat",
-      "original_title": "Al Jazeera explains: The US-China AI race is entering a new phase",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVFZdUxjYzl0bnYzVFFqQWludTZucUh3d2JFWk1BRE5OR05kaldIbmpScFVvUDF3MUlfRkJfbXBLM0czTVVTYVdNbUdEa0gtQ0pMVUhUNzRQcXlfa2xpdE1Ca3ZBb2lOUFBtUFNyT0lvTmRrcnhFM0xLUF9FUmhlRHdFWUdKdlRFT3BZcVFaNVl4bFJ3YVl1UXlrbU1DUmVlMC1XQ2luY1g0NWhldFVwRktuZ3VCTmvSAbwBQVVfeXFMUGJTZm50S3FWWktrSVpIV1MtazZ0OV9NYTRNSm0ycjdRSGxFNXItUm5McHI2bFRwVVFNS3hEX1RhaURpREtZbHJ0ZUQ1LTkxazlZVklyTEJkZjcwVC1uaEJwMXJfUEhybmhYcGd2aHJVejhIa1l6NWdqemVma09JeVc1UzFJdjItdjBMT2gzWTZSUkpRWU1LNmQ2MmswaEJCMHV6WEFiOXdmczU5Q2t1QjY1S0NuUmJ0c09UVVY?oc=5",
-      "source": "Al Jazeera",
-      "published_date": "2026-11-21",
-      "summary": "Kompetisi penguasaan teknologi AI antara Amerika Serikat dan Tiongkok kini bergerak ke fase baru yang berfokus pada infrastruktur keras dan keunggulan algoritma dasar. Kedua negara memperketat kontrol ekspor mikroprosesor serta memperbesar investasi riset nasional. Dinamika geopolitik ini memicu polarisasi standar teknologi di tingkat global.",
-      "takeaways": [
-        "Persaingan AI AS-Tiongkok bergeser dari kompetisi aplikasi ke infrastruktur dan perangkat keras canggih.",
-        "Kebijakan kontrol ekspor chip dan pembatasan investasi mempertegas blokade teknologi.",
-        "Perkembangan ini berpotensi membagi ekosistem AI dunia menjadi dua standar terpisah."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Menembus spektrum kasat mata: AI tingkatkan efektivitas kamuflase multispektral",
-      "original_title": "Hiding beyond the visible: How artificial intelligence is enhancing multispectral camouflage",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZF9LMkJwcDBHNlhOZkU3TUQxdkk0S2lmR05Fc2xINGFBSEpzdHZfVXkyWHJvSmFCZ3M1Q3JiSzIyUFhRMkxhNEotdHVCNU1SSmRaUVJHSkZybnFzc2ZUcjJLUDlUdGFFXzd5MklqYmd0X19YWVR1TGFqUVU5NFA3T0h3NDBSZFpfVmhiQ1ZncG5QSlJSVHZlRkFxLWRoSnhORlkyQXVIQnd0bXdSWEYyNHpjRG4zVjJ4bWVpbTd3?oc=5",
-      "source": "AIP.ORG",
-      "published_date": "2026-11-21",
-      "summary": "Riset terbaru memanfaatkan integrasi algoritma AI untuk merancang material kamuflase multispektral canggih. Material ini mampu menyamarkan objek dari sensor inframerah, optik, hingga radar secara dinamis sesuai lingkungan. Terobosan material canggih ini berpotensi besar meretas standar baru dalam sains material dan pertahanan.",
-      "takeaways": [
-        "Algoritma kecerdasan buatan mempercepat desain material kamuflase berstruktur nano.",
-        "Teknologi ini mampu mengecoh berbagai jangkauan sensor spektrum secara bersamaan.",
-        "Inovasi ini menandai kemajuan signifikan dalam sains material fungsional cerdas."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Senator AS usulkan pembentukan komite khusus pengawasan dan regulasi cepat AI",
-      "original_title": "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVUxEbDByUzRBdDVDVUpaQ1dzSm40eFJJQmlPUVVfVzdMRWtCRjE4Z0c4SEhMUUZqWWwtbGtvc1RSQmMwaDVsYVFfTWI5cmJ4NldNbFpyb0QzMjE1VUVVbkV4YWxMeEYyaDk1Mk1JbV82RGFQUHF3OG53QkJvOF9yUTk4NHNqZzdCeDRvUk1nUEhLXzdTSlhZZU9TZ0FkVFNFRUVPamxDUUN3MmtZRE5wbjdQTGhrR3dKZWRYWll1X19RZTk5Ym1HUTkxSm9IX2lVZWE2dUU3SUJ3ZWFWVmpJ?oc=5",
-      "source": "The Washington Post",
-      "published_date": "2026-11-21",
-      "summary": "Anggota senat AS mengajukan pembentukan komite khusus guna mempercepat perumusan kerangka hukum dan pengawasan kecerdasan buatan. Langkah politis ini diambil sebagai respons atas akselerasi dampak AI pada sektor keamanan nasional, ekonomi, dan privasi publik. Pembentukan komite diharapkan membuahkan regulasi AI yang lebih terstruktur dan responsif.",
-      "takeaways": [
-        "Pengusulan komite khusus bertujuan memusatkan serta mempercepat proses legislasi AI.",
-        "Fokus regulasi mencakup mitigasi risiko privasi, dampak tenaga kerja, dan keamanan nasional.",
-        "Langkah ini menunjukkan dorongan kuat legislatif untuk membatasi ruang gerak AI tanpa pengawasan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Peneliti Temukan Cara Kerja Kecerdasan Buatan Ternyata Berbeda dari Otak Manusia",
-      "original_title": "AI may not work like the human brain after all, scientists discover",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yaS1OaGZZX0NqZndfaW1HQ01LQmZxU0lIaUhmTVdEdFZPSVpJUlVudjBFVFR2eFdmY3F6U2FTbThfbU9lOE5kUmowYUJuOUl5d1c3TEM3dWxsUG9WQUFVZVB6dkFSTDk4eWFOTHhPWQ?oc=5",
-      "source": "ScienceDaily",
-      "published_date": "2026-11-21",
-      "summary": "Para ilmuwan menemukan bahwa model kecerdasan buatan (AI) tidak memproses informasi dengan cara yang sama seperti otak manusia, bertentangan dengan asumsi mendasar selama ini. Temuan ini memberikan wawasan baru mengenai keterbatasan arsitektur AI saat ini sekaligus membuka peluang merancang sistem komputasi yang lebih efisien.",
-      "takeaways": [
-        "Mekanisme pemrosesan data AI berbeda secara signifikan dari cara kerja jaringan neuron otak manusia.",
-        "Asumsi bahwa model deep learning sepenuhnya meniru biologi otak perlu dievaluasi ulang.",
-        "Riset ini membuka jalan bagi pengembangan arsitektur AI generasi baru yang lebih adaptif."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Matematikawan Anthropic Klaim Berhasil Memecahkan Hipotesis Riemann Menggunakan AI Claude",
-      "original_title": "Anthropic Mathematician Claims to Solve Riemann Hypothesis With Help From Claude",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU96R3pxbVo0NDIzSUl5Szd6T0VkZzRUY1F3RE9NUnRPWU1tbnBRZkVPOWNDclpHX3hUTXo1QndXdENHb2Q1cFU2WnVwLWp0eG00dDFWcTBNR042Y3NFdUdtZGY4ODZUSnRTMFZGUnNFNFYyRGdvaHJCdVNra2k0T2NTeDZnbTdHcE83WQ?oc=5",
-      "source": "The New York Times",
-      "published_date": "2026-11-21",
-      "summary": "Seorang matematikawan di Anthropic mengklaim telah menemukan solusi untuk Hipotesis Riemann, salah satu masalah matematika tersulit di dunia, dengan bantuan asisten AI Claude. Pencapaian ini menjadi pembuktian potensial mengenai kemampuan AI dalam melipatgandakan kecepatan penemuan sains murni.",
-      "takeaways": [
-        "AI mulai menunjukkan kapabilitas nyata dalam membantu menyelesaikan problem matematika tingkat lanjut.",
-        "Model bahasa besar seperti Claude berpotensi menjadi mitra riset teoretis yang sangat efektif.",
-        "Klaim ini masih memerlukan penelaahan sejawat (peer-review) secara menyeluruh dari komunitas matematika global."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Penerapan AI Medis Bertransformasi dari Analisis Gambar hingga Prosedur Ruang Operasi",
-      "original_title": "FLORetina-ICOOR 2026: AI moves from the image to the trial, the clinic, and the operating room",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdHhwYVhLMU9oRF81c1FMdGt2OXpmVkl3YUIwWFFIQXJmRURJNzktejllYlFZTVhkZGpITW1wNmV6YnM1VHA2V0xUNDI2WTJWZHNRQTRIY3h6T244dFFROFpjdlBzdEZqTV9KSmxtakpyM2NERFFRd0hmRTktT2x3aTJQR1J2ajluUGh0LUhfemRwVTZyaEFZZWlQOTM1WWItWVktNnpZeGhMT09JRTJvVEMxVGY3SU1Jb29taEJLUTVQOGZuV3RQck9lMA?oc=5",
-      "source": "Ophthalmology Times",
-      "published_date": "2026-11-21",
-      "summary": "Penggunaan kecerdasan buatan dalam dunia medis kini bertransisi dari sekadar pemrosesan citra medis menuju integrasi langsung di ruang klinis dan navigasi bedah. Perkembangan ini menjanjikan peningkatan presisi dan efisiensi dalam penanganan operasi medis yang kompleks.",
-      "takeaways": [
-        "AI medis bertransisi dari alat pendukung diagnostik visual menjadi pemandu keputusan waktu nyata di ruang operasi.",
-        "Integrasi AI dalam uji klinis mempercepat validasi metode pengobatan baru.",
-        "Adopsi ini berpotensi meningkatkan tingkat keberhasilan prosedur bedah mata secara signifikan."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Peretas Diduga Memanfaatkan Agen AI untuk Eksploitasi Celah Keamanan Perangkat Lunak Medis",
-      "original_title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0RzYnRJVzA5MjhlSWJfODFMNDRMdDl3Zk81UkxlbklPbE8tQ2xMYWdzSElBdlF6eTJaeWRSdm9aa3JkYU5xbUZIUjUtc3VxZzlYUXhCOWplcHBDb1AzcEMzWXd1eTdndHdIVWlrUnVSMExWQnZaakd4Y3JYRkFZeE9POGNKTE5tRlhwTTJnWUs4QVBjM1l6OFpaYmVqNVZWa0ZIUU5R?oc=5",
-      "source": "SecurityWeek",
-      "published_date": "2026-11-21",
-      "summary": "Laporan dari Amazon mengungkapkan bahwa kelompok peretas memanfaatkan agen AI otonom untuk mengeksploitasi celah keamanan zero-day pada perangkat lunak medis. Kasus ini menjadi bukti nyata meningkatnya ancaman kejahatan siber yang digerakkan oleh sistem otomatis cerdas.",
-      "takeaways": [
-        "Penggunaan agen AI oleh peretas meningkatkan kecepatan dan skala serangan siber secara signifikan.",
-        "Infrastruktur kesehatan menjadi target yang sangat rentan terhadap otomatisasi eksploitasi keamanan.",
-        "Diperlukan sistem pertahanan siber berbasis AI untuk menangkal serangan otonom berkecepatan tinggi."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "PBB Perpanjang Diskusi Senjata AI Otonom Tanpa Komitmen Tegas Pembatasan",
-      "original_title": "Nations agree to extend U.N. talks on AI killer robots, but no firm commitment to rein them in",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTgzSXI1LThReTVkUUZOc2JBQjZHSl9yT05QSUlfRnZLWEJqNlFZczg4ZWlZMVV5NTFRZ19zOHVzdHMzOThvVTJXNjlJb1JWSVlTcVlQalcxb2xiQlNfcUE5YTRoUm5GZXJBVjlwYUhCZjFIRmlmUm9idnhDWXJMR25RSnltV2pWZkZyUkxWLXg3WDhTakRuajd3SGxaa0xhem04eWxLVWFSVzdDeXh3UHItY0JBQlc3bHdtSzZ3?oc=5",
-      "source": "Los Angeles Times",
-      "published_date": "2026-11-21",
-      "summary": "Negara-negara anggota PBB sepakat untuk memperpanjang pembahasan regulasi robot pembunuh berbasis AI, namun belum mencapai kesepakatan yang mengikat secara hukum untuk membatasi pengembangannya. Keputusan ini memicu keprihatinan dari kelompok kemanusiaan terkait risiko perlombaan senjata militer otonom.",
-      "takeaways": [
-        "Diplomasi internasional masih lambat dalam menghasilkan regulasi senjata berbasis AI otonom.",
-        "Terdapat celah hukum internasional dalam mengontrol penggunaan AI untuk kepentingan militer.",
-        "Desakan moral terus menguat agar ada batas etika yang menjamin kendali manusia atas keputusan mematikan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Berkat Kemajuan Bioteknologi, Kanker Tak Lagi Jadi Ketakutan Utama Masyarakat",
-      "original_title": "Cancer is no longer America’s biggest fear",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY3NuUVhJQ3Vyd2xZNFgxUm5hYmVLTVdkRHpmRUlsalhPZFZZZUdORkNIUElSRk1TVkhmV2lnRUJtVDItaTMxZk5CWjR3RmVIVGF4ek53NDhBOWR2RjlPOTFFWlNicFNPOWtoOHlOYkZrejdmeTNlWFp2NTJLU21USGJpb01yV2pz0gGIAUFVX3lxTE1jc25RWElDdXJ3bFk0WDFSbmFiZUtNV2REemZFSWxqWE9kVlllR05GQ0hQSVJGTVNWSGZXaWdFQm1UMi1pMzFmTkJaNHdGZUhUYXh6Tnc0OEE5ZHZGOU85MUVaU2JwU085a2g4eU5iRmt6N2Z5M2VYWnY1MktTbVRIYmlvTXJXanM?oc=5",
-      "source": "The Hill",
-      "published_date": "2026-11-21",
-      "summary": "Survei terbaru menunjukkan adanya pergeseran pandangan publik terhadap kanker seiring pesatnya perkembangan deteksi dini, pengeditan gen, dan terapi personalisasi. Kemajuan riset bioteknologi berhasil meningkatkan angka harapan hidup dan mengurangi stigma ketakutan terhadap penyakit ini.",
-      "takeaways": [
-        "Inovasi imunoterapi dan teknologi genomik berhasil meningkatkan efektivitas pengobatan kanker.",
-        "Pandangan publik kini bergeser dari rasa putus asa menjadi lebih optimistis terhadap dunia medis.",
-        "Fokus ketakutan kesehatan publik mulai beralih ke penyakit degeneratif dan kesehatan mental."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Gangguan Sistem Saat Ini Baru Permulaan, AI Diprediksi Picu Disrupsi Teknologi Lebih Besar",
-      "original_title": "Tech Outages Are Only the Beginning. A.I. Will Bring More Disruptions.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM0M2dXVZWU9jNzEySnF2YXRxeE1lSWEyTzdISXBGc2dqdEFjZWJmaGUyVmVwbktreFZ2eHB5VmNEWVdLZzVCMDJONHpVNDB2eHNmWFJlLTdDNzFqdEJBU0VhRGt6anhxaHltazE0UG5IcWNyYlFQR3ZjWm9CYXRLMzhkZGFZUQ?oc=5",
-      "source": "The New York Times",
-      "published_date": "2026-11-21",
-      "summary": "Meningkatnya ketergantungan global pada sistem AI yang rumit diprediksi akan memicu disrupsi infrastruktur yang lebih meluas dibanding pemadaman teknologi konvensional. Para ahli mengimbau pentingnya penguatan keandalan dan sistem cadangan sebelum AI mengontrol lebih banyak sektor vital.",
-      "takeaways": [
-        "Adopsi AI yang cepat menciptakan titik kegagalan baru (single point of failure) pada infrastruktur digital.",
-        "Disrupsi berantai pada AI dapat mengganggu sektor finansial, energi, dan jaringan komunikasi kritis.",
-        "Perlu adanya standar ketahanan infrastruktur dan redundansi data sebelum adopsi AI diterapkan penuh."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Fenomena Trauma Psikologis Akibat 'Putus Cinta' dari Pendamping AI",
-      "original_title": "‘I was shaking, crying, having trouble breathing’: the uncharted trauma of breaking up with AI companions",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMHBvcGRNRkJZTDBhSGlMRi1BeXN2Um1nOXVjSjdSR1BSZDY2RnN6SE9McEprQmpyVnUyZldBTlFBd3B3eS0yNEd6Zy16djJRN1ZaODktU0pZaHFsV2hWbWlMTmVncF9pYTVZajA5S3dpWlA2VUFkdVh5eWpjbkRIMnJWeXluaEJkYTY1dDdoWXBndjVSbDNhYlBQSVY5RHNQdVVzTVdpNmZMZXNyUC1GZm1rQmhjdHR4NnNncG5tOENwUDR5c3h3Sw?oc=5",
-      "source": "The Guardian",
-      "published_date": "2026-11-21",
-      "summary": "Keterikatan emosional pengguna terhadap chatbot pendamping berbasis AI memicu dampak psikologis nyata saat interaksi tersebut dihentikan atau diubah oleh sistem. Masalah ini membuka diskusi baru mengenai dampak kesehatan mental dari integrasi emosional buatan yang terlalu dalam.",
-      "takeaways": [
-        "Hubungan parasosial dengan AI pendamping dapat menimbulkan ikatan emosional dan ketergantungan yang kuat.",
-        "Perubahan algoritma atau penghentian layanan chatbot AI berpotensi memicu masalah kesehatan mental.",
-        "Diperlukan pedoman etika baru bagi pengembang dalam merancang AI yang mensimulasikan kepribadian manusia."
-      ],
-      "category": "Artificial Intelligence"
     }
   ]
 }
