@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-22T05:58:22.762352+00:00",
-  "total_articles": 167,
+  "last_updated": "2026-12-23T05:20:14.990338+00:00",
+  "total_articles": 163,
   "articles": [
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
       "url": "https://example.com/ai-china-model",
       "source": "LinkedIn News",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
       "takeaways": [
         "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
@@ -21,7 +21,7 @@
       "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
       "url": "https://example.com/crispr-approval",
       "source": "Nature Biotechnology",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
       "takeaways": [
         "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
@@ -35,7 +35,7 @@
       "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
       "url": "https://example.com/hybrid-brain",
       "source": "Science Daily",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
       "takeaways": [
         "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
@@ -49,7 +49,7 @@
       "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
       "url": "https://example.com/gemini-pro-update",
       "source": "TechCrunch",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
       "takeaways": [
         "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
@@ -63,7 +63,7 @@
       "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
       "url": "https://example.com/rice-genome",
       "source": "Genomics Journal",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
       "takeaways": [
         "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
@@ -77,7 +77,7 @@
       "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
       "url": "https://example.com/quantum-success",
       "source": "MIT Technology Review",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
       "takeaways": [
         "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
@@ -91,7 +91,7 @@
       "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
       "url": "https://example.com/ai-lung-cancer",
       "source": "The Lancet Digital Health",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
       "takeaways": [
         "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
@@ -105,7 +105,7 @@
       "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
       "url": "https://example.com/ancient-dna-america",
       "source": "Science Magazine",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
       "takeaways": [
         "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
@@ -119,7 +119,7 @@
       "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
       "url": "https://example.com/sodium-battery",
       "source": "Bloomberg Green",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
       "takeaways": [
         "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
@@ -133,7 +133,7 @@
       "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
       "url": "https://example.com/music-llm",
       "source": "Wired",
-      "published_date": "2026-12-22",
+      "published_date": "2026-12-23",
       "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
       "takeaways": [
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
@@ -2283,62 +2283,6 @@
         "Lembaga pendidikan perlu merestrukturisasi kurikulum untuk menyelaraskan dengan tuntutan pasar kerja baru."
       ],
       "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Layanan Kesehatan Costa Rica Gunakan AI untuk Deteksi Kanker Payudara pada Ribuan Pasien",
-      "original_title": "CCSS to Use Artificial Intelligence on Mammograms for 2,400 Women to Detect Potential Cancer Cases",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMmRWLWsxM2h2dDNkWlRpMkpQN1M3eERPWjMtNV9nX0pLdmNLREhzcTZmeUJ0dmxpZXFmWHlkOGFGbGt4dXdHVUlkZk1DMmxZa3FfeklKRTZldlJnQ3VSaFZzYnY3OWJEX29QakxOWjZudW1tXzBISV9LbS1rMUZiYVVCMzJ1eWtjOGZzdTJkSkFMaXlwZi1VV2Z4d3oyQjZ0T0swVmxzUUJWWWM0X1lzRGxweUxkS2pXUlY0M0RSWHlZZTdZbXc?oc=5",
-      "source": "The Costa Rica News",
-      "published_date": "2026-11-22",
-      "summary": "Lembaga jaminan sosial Costa Rica (CCSS) menerapkan kecerdasan buatan untuk menguraikan analisis mamogram pada 2.400 wanita guna mendeteksi potensi kanker secara dini. Proyek ini bertujuan mempercepat diagnosis serta memperbesar peluang kesembuhan pasien melalui penanganan awal.",
-      "takeaways": [
-        "Penggunaan AI pada skrining mamogram meningkatkan kecepatan dan akurasi diagnosis kanker.",
-        "Teknologi ini membantu menekan beban kerja tenaga medis di fasilitas kesehatan publik.",
-        "Program ini menjadi percontohan penerapan bioteknologi digital di negara-negara berkembang."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Intelijen Tiongkok Incar Teknologi Chip AI AS Bertahun-tahun Sebelum Skandal Terungkap",
-      "original_title": "China’s Spies Set Sights on A.I. Chips Years Before Nvidia Scandal",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkJNbHp2RjF0Y0hlVmh1aGRIQ2llajUxMFE2NXBhRHg4dDBtcHBhd2lrMzFpTDBhRnZPYTRMMWNVczNJdmtUM0wxUFFucEs3dlh3ZldjVmhDRFE3eXlqcXJKWnAzQzNmZGtHWVlrQzBrdVJjMHN6Q0ZSbmthdjk0Z3YySGRiOWtBVGtmaXY0cXRDdw?oc=5",
-      "source": "The New York Times",
-      "published_date": "2026-11-22",
-      "summary": "Operasi intelijen Tiongkok dilaporkan telah memfokuskan sasaran pada teknologi semikonduktor AI canggih milik AS jauh sebelum perdebatan regulasi ekspor chip memuncak. Fakta ini menegaskan bahwa penguasaan perangkat keras AI menjadi prioritas utama dalam persaingan geopolitik global.",
-      "takeaways": [
-        "Perangkat keras semikonduktor merupakan aspek paling krusial dalam perebutan dominasi kecerdasan buatan.",
-        "Spionase teknologi terhadap riset AI berlangsung secara terencana dan masif.",
-        "Pemerintah AS diprediksi akan semakin memperketat kontrol ekspor dan keamanan industri mikrochip."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Ilmuwan OpenAI Usulkan Pembatasan AI Industri Berdasarkan Metrik Kecerdasan Model",
-      "original_title": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0ZQb0xtalJ5djRmZmkwQnhmdDBlMEtncDUtUEJsUFBtWmptbkdVQ3c5QjY2TzhKN0NFT2ZzYnZmenQxY1lrUWFFYjZsdS1KazdRUkJINEJRemQ1alh6TGtnNW1nRE92bTF3RW9FMTIyODB3UmpBaW5oSzFDWDFVT3FXdjZDVzQ0TVNVd29nQzZvY3ByWVpBLUlhRVg0bFZiRHUxVjhqclptLUMycDJlYVBsQXQ4a28tRnFnbQ?oc=5",
-      "source": "Reuters",
-      "published_date": "2026-11-22",
-      "summary": "Seorang ilmuwan dari OpenAI mengusulkan kerangka kerja baru untuk membatasi pengembangan AI berdasarkan tingkat kecerdasan model. Langkah ini bertujuan menjaga keamanan nasional dan mencegah potensi bahaya sebelum kecerdasan buatan mencapai tingkatan yang tidak terkendali. Usulan tersebut menjadi bahan diskusi penting bagi regulasi standar keamanan kecerdasan buatan global.",
-      "takeaways": [
-        "Mengusulkan metrik kuantitatif kecerdasan model sebagai ambang batas regulasi AI.",
-        "Bertujuan mengantisipasi risiko keamanan sebelum model AI bertambah terlalu canggih.",
-        "Menjadi masukan strategis bagi pengembang AI industri dan pembuat kebijakan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Peran AI dalam Mendeteksi Celah Komputer: Apakah Justru Memicu Gangguan Sistem Teknologi?",
-      "original_title": "As AI detects flaws in computer systems, is it causing more tech outages and disruptions?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3V6c1ZoWkw5RzJuZEFSdHJkby1RMnVtc29rMjZxcDRxV0Q1YVRLX0VZY1lLN1hJclpneEp5NlA1amZuWUNQVkVEWUo0cmtfU3g0LVNkSV_FYT3NQlEycU5LdWFRVXpSbnlEd1JTTGlZbnBOdDNhSDlHTFZhcUdxSFRpakZpYWRjY1M0RGc1X1hiR1ZtZldHN1NYOEtLSTNpVkphbF_fdmFYa1RUU3V1ak5sWm0wZ1_XT0tES0EzOWw?oc=5",
-      "source": "PBS",
-      "published_date": "2026-11-22",
-      "summary": "Penggunaan AI untuk pemindaian otomasi celah keamanan komputer ternyata membawa dampak samping tak terduga berupa maraknya pemadaman dan kendala sistem. Tindakan perbaikan otomatis dan deteksi agresif yang dipicu AI kerap berbenturan dengan infrastruktur komputer lama. Hal ini memicu pertanyaan kritis mengenai keandalan integrasi otomasinya dalam skala besar.",
-      "takeaways": [
-        "Deteksi celah dan perbaikan otomatis oleh AI dapat memicu kegagalan beruntun pada sistem komputer pendukung.",
-        "Infrastruktur teknologi lama kerap tidak siap merespons perubahan cepat yang dilakukan oleh agen AI.",
-        "Dibutuhkan keseimbangan antara efisiensi pemindaian AI dan pengawasan teknis oleh pengembang manusia."
-      ],
-      "category": "Sains & Teknologi"
     }
   ]
 }
