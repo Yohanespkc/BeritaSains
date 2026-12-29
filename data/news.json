@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-27T04:54:50.886307+00:00",
-  "total_articles": 153,
+  "last_updated": "2026-12-29T06:26:46.901696+00:00",
+  "total_articles": 132,
   "articles": [
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
       "url": "https://example.com/ai-china-model",
       "source": "LinkedIn News",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
       "takeaways": [
         "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
@@ -21,7 +21,7 @@
       "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
       "url": "https://example.com/crispr-approval",
       "source": "Nature Biotechnology",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
       "takeaways": [
         "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
@@ -35,7 +35,7 @@
       "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
       "url": "https://example.com/hybrid-brain",
       "source": "Science Daily",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
       "takeaways": [
         "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
@@ -49,7 +49,7 @@
       "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
       "url": "https://example.com/gemini-pro-update",
       "source": "TechCrunch",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
       "takeaways": [
         "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
@@ -63,7 +63,7 @@
       "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
       "url": "https://example.com/rice-genome",
       "source": "Genomics Journal",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
       "takeaways": [
         "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
@@ -77,7 +77,7 @@
       "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
       "url": "https://example.com/quantum-success",
       "source": "MIT Technology Review",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
       "takeaways": [
         "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
@@ -91,7 +91,7 @@
       "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
       "url": "https://example.com/ai-lung-cancer",
       "source": "The Lancet Digital Health",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
       "takeaways": [
         "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
@@ -105,7 +105,7 @@
       "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
       "url": "https://example.com/ancient-dna-america",
       "source": "Science Magazine",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
       "takeaways": [
         "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
@@ -119,7 +119,7 @@
       "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
       "url": "https://example.com/sodium-battery",
       "source": "Bloomberg Green",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
       "takeaways": [
         "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
@@ -133,7 +133,7 @@
       "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
       "url": "https://example.com/music-llm",
       "source": "Wired",
-      "published_date": "2026-12-27",
+      "published_date": "2026-12-29",
       "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
       "takeaways": [
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
@@ -1849,300 +1849,6 @@
         "Tekanan ekspor mendorong pengembangan inovasi arsitektur komputasi alternatif."
       ],
       "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Pakar Peringatkan Laboratorium AI Menyimpan Rahasia Besar yang Berpotensi Memicu Kekacauan Global",
-      "original_title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "source": "The Guardian",
-      "published_date": "2026-11-28",
-      "summary": "Para pakar kecerdasan buatan memperingatkan bahwa pengembang AI terkemuka saat ini menyembunyikan penemuan penting terkait kemampuan atau risiko sistem AI canggih. Informasi ini dinilai cukup berdampak besar hingga dapat mengganggu stabilitas politik dan ekonomi global jika dirilis tanpa pengawasan. Para ahli mendesak adanya transparansi dan regulasi yang lebih ketat sebelum teknologi tersebut dilepas ke publik.",
-      "takeaways": [
-        "Laboratorium AI diduga memegang penemuan kemampuan AI yang jauh lebih canggih daripada yang diketahui publik.",
-        "Kurangnya transparansi dari perusahaan AI dinilai berisiko memicu destabilisasi ekonomi dan keamanan global.",
-        "Tuntutan terhadap pengawasan independen dan regulasi ketat semakin mendesak untuk mencegah dampak buruk teknologi ini."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Mampukah AI Membobol Enkripsi? Terobosan Matematika Baru Mengancam Keamanan Siber",
-      "original_title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHAxM3BibFJQcXdRTThreUROWVplVFpnQnVjRktrbHJROHZxLWs0a1JnejVVeW93RjVOb0dZX25JcXhVUWttUFNwQnVkenRQM3p6ZHN1ankwazRIWFI2SWdKZlNkQkRxSHJ5cEFsbXZMV28yZTZ5SmZVeWdWbHBpck5uM3BCbEVhQ0tUVWtVRnhTYm52ZmdJdXExOUF5dWtGUVg2NkUwaUZjTUFpd29XbF9IWVMxSlJZVFlLUmR6djJyN3hEMjI3NVZXYw?oc=5",
-      "source": "The Guardian",
-      "published_date": "2026-11-28",
-      "summary": "Pemanfaatan AI dalam memecahkan masalah matematika kompleks memicu kekhawatiran baru di industri keamanan siber, terutama terkait ketahanan sistem enkripsi modern. Kemampuan AI untuk menemukan pola sistematis dalam data teoretis dapat mempercepat peretasan enkripsi yang selama ini dianggap aman. Hal ini mendorong institusi global untuk mempercepat transisi menuju standar kriptografi pasca-kuantum dan berbasis AI.",
-      "takeaways": [
-        "Perkembangan pemodelan matematika berbasis AI mengancam metode enkripsi standar saat ini.",
-        "Potensi peretasan daya tinggi menuntut modernisasi infrastruktur siber di sektor perbankan dan pemerintahan.",
-        "Dunia keamanan siber harus beradaptasi cepat dengan mengembangkan pertahanan berbasis algoritma baru."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Uji Coba Masif Libatkan 700.000 Wanita Berpotensi Mengubah Standar Diagnosis Kanker Payudara",
-      "original_title": "Nearly 700,000 women to be involved in a trial that could change breast cancer diagnosis",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlBvT0Uyb3E3VG5OcXpDRlg5UGRGd2hsNHdKLWN0dUVFR3hxNVNFMXpzajFsNS1rZXdva19NQjZVWUh2NmhwWnkyZmU5eWVQcWFCNS01MTNuSUhvWWRZMWc1YTgyNTVaRV9MWmxVdThjWFpRZGZxZjEwc0xIRkVFeXFvVW5iTXR4WWhLVGZ3OFJFc0x4c0NCSG5Eb24tWWJpQ1Bwc2p1NUNlTFRLXzRr0gGuAUFVX3lxTE16a1JlcFcxWXV2TDJieXUzNG94M2M1Sk54R2xRVU9sQ1o1NzFFT1VEMEIwemFYSk01MndtZjRpdmJDeXIyWTJQQXE5aHNHWFViUmxZYUl4dmZUSWJpeVNMb3YwVmM0d3UwckVBcktkWHg5eWs3RF82U0s2WUpiOUtURHRhX2FZTGRwdXM5MXZTbEktak9iWlVZeFc4X29wTXZXSTRUeXhwWm04cWhYQQ?oc=5",
-      "source": "Ukrainske Natsionalne Novyny (UNN)",
-      "published_date": "2026-11-28",
-      "summary": "Sebuah uji klinis medis skala besar yang melibatkan hampir 700.000 wanita diluncurkan untuk merevolusi pendekatan skrining dan diagnosis kanker payudara. Studi ini menggabungkan analisis genomik dan alur pemindaian baru untuk mendeteksi tumor secara dini dengan akurasi yang lebih tinggi. Keberhasilan uji coba ini diharapkan dapat menekan angka kematian serta menghadirkan perawatan medis yang lebih terpersonalisasi.",
-      "takeaways": [
-        "Uji klinis terbesar ini bertujuan meningkatkan ketepatan deteksi dini kanker payudara secara global.",
-        "Integrasi profil genomik memungkinkan penanganan medis disesuaikan dengan risiko spesifik tiap pasien.",
-        "Hasil penelitian berpotensi memperbarui protokol kesehatan masyarakat dalam diagnosis medis mendasar."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Pengembang AI Asal Tiongkok, DeepSeek, Mengkhawatirkan Risiko Kehilangan Kontrol atas Sistem AI",
-      "original_title": "DeepSeek is China’s latest developer to worry about losing control of AI",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwYw?oc=5",
-      "source": "South China Morning Post",
-      "published_date": "2026-11-28",
-      "summary": "DeepSeek, salah satu pengembang laboratorium AI terkemuka di Tiongkok, menyuarakan keprihatinan serius mengenai potensi hilangnya kendali manusia atas model kecerdasan buatan serbaguna. Kekhawatiran ini mencerminkan pergeseran pandangan di industri AI Tiongkok yang kini mulai menyelaraskan fokus pada keselamatan AI bersama isu akselerasi teknologi. Langkah ini mendorong seruan kolaborasi lintas negara terkait standar keamanan AI.",
-      "takeaways": [
-        "Isu keselamatan dan kendali AI (alignment risk) kini menjadi perhatian utama para peneliti terdepan di Tiongkok.",
-        "Adanya kesadaran global bersama bahwa risiko otonomi AI yang tidak terkendali melampaui batas-batas negara.",
-        "Regulasi keselamatan AI diperkirakan akan semakin diperketat oleh otoritas di Asia."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Universitas Cornell Mendirikan Pusat Riset Robotika dan AI untuk Modernisasi Pertanian",
-      "original_title": "Cornell establishes center to bring robotics, artificial intelligence to New York agriculture",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONmUzb0duWTJJeXdzaGlPdXU3LWRsSjcwRV80Rkx0SG1OeWQ4RnhqT2ZxbkFoWVdEd1U0U2p0ZHJoV1g5cThjcTl5bWxSMi1pbVVCa0ZQV0dVYXlXX0dodXFJQlg4UFdzZVpQVEVXQkpWaGJ3NFpQN3dnQS1XNWs4TFV0WHF3ZmtTMTJQU1BoTlg1VXJGaXQ3Q0R2U0N1ekVtenByU3V2UE4ydklKOHhNT1hRSlg4cEltanlrYXQta0djYVZfc1ZEaHRuY1lURFhKU2dIMWhmV1dtV1Y1NXVrNElGMlJWWnpSa2h5TlUzVGJxd2N5YzhFUmNZRGdPWWVfMGhvaDlPOU5vU243bEcxWjdPLXBNY2szNTI4?oc=5",
-      "source": "nny360.com",
-      "published_date": "2026-11-28",
-      "summary": "Universitas Cornell meresmikan pusat riset baru yang didedikasikan untuk mengintegrasikan teknologi robotika dan AI ke dalam sektor pertanian New York. Inisiatif ini bertujuan menanggulangi kelangkaan tenaga kerja, meningkatkan efisiensi panen, serta mengoptimalkan penggunaan sumber daya alam secara berkelanjutan. Langkah ini memperlihatkan bagaimana teknologi canggih diterapkan langsung pada industri pangan fisik.",
-      "takeaways": [
-        "Pusat riset baru berfokus pada otomasi tugas-tugas pertanian berat menggunakan AI dan robotika.",
-        "Penerapan teknologi otomatisasi diharapkan mampu menjaga ketahanan pangan dan efisiensi biaya operasional.",
-        "Menggabungkan kecerdasan buatan dengan agrikultur menjadi tren utama dalam memodernisasi sektor agronomi."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Standar Dermatologis: Kerangka Evaluasi Model AI Analisis Kulit Konsumen",
-      "original_title": "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLVNwSWJFaUFLSndEbnk0QVlNUHlZeXc5MXdtZmdxRmxnb21OY2ZQUTY0SjRWa2h3aHJDbzBLWGRNTU0xc3JTcUFrOXpWN3lRSGpKT2dqZEcwRmpNSUJZRUZ4d1BOUF9JbkpDcjhaM2hmbEV0cXFkTldiaXRMOWNJTHduYW1jT0FVMS1yM25PX2kwYXVxZXBydFBzR3hvQ2dkdTdjSEpNMjVXcWhGTlZIYUtiSnc4SkhJajRFR3hETDNJdEJPVUJZYVUyQVNxYkFlVHYxdWpQNzRXdElFbVdzQjNfenh2Ui0xYWJB?oc=5",
-      "source": "Cureus",
-      "published_date": "2026-11-28",
-      "summary": "Para peneliti mengusulkan kerangka kerja baru bernama 'Dermatologist Standard' untuk menguji akurasi aplikasi AI analisis kulit. Panduan ini bertujuan untuk memastikan bahwa alat kesehatan berbasis AI aman dan memberikan hasil diagnosis awal yang presisi bagi konsumen. Kerangka ini penting untuk mencegah klaim kesehatan palsu dari aplikasi dermatologi berbasis AI.",
-      "takeaways": [
-        "Pengembangan kerangka evaluasi standar medis untuk aplikasi AI dermatologi.",
-        "Memastikan keakuratan diagnosis kulit guna melindungi keselamatan konsumen.",
-        "Menjadi acuan bagi pengembang aplikasi medis dalam memenuhi kualifikasi klinis."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Alat Berat Konstruksi 5 Ton Mampu Melakukan Gerakan Akrobatik Berkat AI",
-      "original_title": "AI teaches a 5-metric-ton construction loader to perform acrobatics",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CdkIyOWtBMlJzVGdRSFNKemVXTWpvc19VTnlLM1N5aFA0ck8wSVVZMFVFT0o1V3NGM2hYTFdYLVhjTXJzSXBnM1ZBYkN6M18ydTZRNlNjTDQ4Z2w1RDVOQVBtRnRmbmlSblNEdExScjF1VktMLTg4WjA3YjQ?oc=5",
-      "source": "Tech Xplore",
-      "published_date": "2026-11-28",
-      "summary": "Para peneliti berhasil melatih loader konstruksi seberat 5 ton menggunakan algoritma AI untuk melakukan manuver gerakan yang sangat presisi dan kompleks. Eksperimen ini menunjukkan potensi luar biasa kontrol otonom pada mesin berat di lingkungan ekstrem. Perkembangan ini membawa otomatisasi industri konstruksi ke tingkat yang jauh lebih cerdas.",
-      "takeaways": [
-        "AI memungkinkan kontrol presisi tingkat tinggi pada kendaraan dan alat berat.",
-        "Gerakan akrobatik menunjukkan fleksibilitas dan respon sistem otonom cerdas.",
-        "Membuka peluang baru untuk efisiensi dan keselamatan di lokasi konstruksi berbahaya."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Kecerdasan Buatan dan Krisis Kriptografi Global yang Mengancam Keamanan Siber",
-      "original_title": "Artificial intelligence and the impending crisis of global cryptography",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTFVZVBwUHpVeUNzYnFXODUxRUd5c2loVTRvSTV5TE1mZlZRMWs0WTM3b3R5clFWZDE1UWZ5VXNEMzk0M3NTTVpsTERzTWRJbGJXa3ZpbWZmU25TT1Fkdl9kXzNyQ0xwVlMtMWtaMDlYVE9aNEZMdHA0czRfcWxSRVNHY3Y0R3YtWDZSSzdMVjF1MXBySEVCTzNtZmRKVUVBOFBlZW93?oc=5",
-      "source": "www.lvivherald.com",
-      "published_date": "2026-11-28",
-      "summary": "Perkembangan kapabilitas AI dalam memecahkan skema enkripsi konvensional mengancam keandalan sistem keamanan siber global saat ini. Para ahli memperingatkan perlunya transisi cepat menuju standar kriptografi baru yang tahan terhadap dekripsi berbasis AI. Penemuan ini mendesak penguatan infrastruktur keamanan data dunia.",
-      "takeaways": [
-        "Kemampuan komputasi AI berpotensi meretas enkripsi keamanan data tradisional.",
-        "Ancaman terhadap kerahasiaan transaksi keuangan dan komunikasi global.",
-        "Urgensi untuk mengadopsi algoritma kriptografi generasi baru yang lebih tangguh."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Uji Coba Irigasi Berbasis AI oleh Peneliti NMSU untuk Konservasi Air Pertanian",
-      "original_title": "NMSU tests AI-powered irrigation as researchers seek ways to conserve water",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc08ya0hiaGNjRkctcTZGVFBMNTVrQzRtbUYxb2pSbE5odndsLU1BUFhrR1hXWXRpajBqdUpEOHNjREp2Y3RpUzZDWkNwVEkxLWtwSS1DRGVWQldIMXpoajdFdXNDYm4wdGgtcXlMejQyQjFXa3JsSi05eElwZlRiT1RnMnZYMWxoSzR0RndzSQ?oc=5",
-      "source": "Organ Mountain News",
-      "published_date": "2026-11-28",
-      "summary": "Peneliti dari New Mexico State University menguji sistem irigasi cerdas bertenaga AI untuk mengoptimalkan penggunaan air pertanian. Teknologi ini mengarahkan pengairan berdasarkan kelembapan tanah dan data cuaca secara real-time guna menghemat sumber daya air yang kian terbatas. Inovasi ini menawarkan solusi adaptasi iklim bagi para petani.",
-      "takeaways": [
-        "Penerapan AI dalam mengukur kebutuhan air tanaman secara tepat dan presisi.",
-        "Solusi efektif untuk menghemat penggunaan air pertanian di wilayah kering.",
-        "Mendukung keberlanjutan sektor pertanian dalam hadapi perubahan iklim."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Nasib Paten Obat Saat Perusahaan Bioteknologi Berbasis AI Mengalami Kegagalan",
-      "original_title": "What Happens to Drug Patents When AI Biotech Companies Fail?",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSVZ2YnJQRS0yeHkwaV9US08tNDZYX01DLUhfOWs5WDBOeVVhVkExOEFqcWRjdXZpMTcxVzMwRk9WOFpBWVZWV3VONWNqd0RwYWRzMGstNXdsOFZ5Z1pJbDV3c0swNXV2R1FqaExUcm1sLXNFejE3MlZqc3lvVS05MkpNY3JWQV83cDZGUC10OXd2ckpTOVVCX1hUYw?oc=5",
-      "source": "The Scientist",
-      "published_date": "2026-11-27",
-      "summary": "Artikel ini membahas kepemilikan dan nasib kekayaan intelektual atau paten obat ketika perusahaan bioteknologi yang mengandalkan AI mengalami kebangkrutan. Ketidakpastian hukum ini berdampak signifikan pada keberlanjutan riset obat-obatan yang ditemukan oleh algoritma kecerdasan buatan. Hal ini memicu diskusi mendalam mengenai pengelolaan aset biologis berbasis kecerdasan buatan di industri farmasi modern.",
-      "takeaways": [
-        "Kegagalan bisnis perusahaan biotek berbasis AI menimbulkan ketidakpastian hak paten obat hasil komputasi.",
-        "Diperlukan regulasi dan kejelasan hukum mengenai pengalihan kepemilikan kekayaan intelektual berbasis AI.",
-        "Keberlanjutan riset obat dapat terhambat jika lisensi dan paten tertahan dalam proses kepailitan."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Pemanfaatan Kecerdasan Buatan dan Fitur Gambar untuk Mendeteksi Subtipe Kanker Paru-Paru",
-      "original_title": "Integrating engineered image features with artificial intelligence to distinguish non-small cell lung cancer histological subtypes",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aRDBSWjBKZ3ZoOU10WUhRMzI3dkdSeGhtREd2VkdxaFUtaUpiUF96WUV4R1JQTTBIeFBpSWM0dHROM2FtdWdRM1UzRi1PVzBlYkhBR2FUTEhqbTRlOVR3UGhLdUxkU2tjakRV?oc=5",
-      "source": "Baishideng Publishing Group",
-      "published_date": "2026-11-27",
-      "summary": "Penelitian terbaru mengintegrasikan teknik pemrosesan citra medis lanjutan dengan kecerdasan buatan untuk mengklasifikasikan subtipe histologis kanker paru non-sel kecil. Pendekatan berbasis bioteknologi komputasional ini mampu meningkatkan akurasi diagnosis medis secara signifikan dibanding metode konvensional. Inovasi ini membuka jalan bagi penanganan medis yang lebih presisi dan kustomisasi terapi bagi pasien kanker.",
-      "takeaways": [
-        "Penggabungan analisis citra dan AI meningkatkan presisi pembedaan subtipe kanker paru-paru.",
-        "Diagnosis otomatis membantu dokter menentukan metode pengobatan medis yang lebih cepat dan tepat.",
-        "Perkembangan ini memperkuat peran bioteknologi komputasional dalam dunia onkologi modern."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Alur Kerja AI yang Dapat Dijelaskan Tingkatkan Akurasi Penilaian Histopatologi Cedera Paru",
-      "original_title": "Explainable Artificial Intelligence Workflow Boosts Accuracy in Lung Injury Histopathology Scoring",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbktNTnA1TzM1dlFhTEVjaWlGbjNhTllFVXkwTDM2T1lKX2xIQ1FYMzRwNWctT1Y4OUJuRkhrdlFId1FRbWZhbXJxSFVLd2s0OTBZYVpCdkVIdmoxSUVSSE5kZ1pyblZ3VTdvRVYyazRaWFNmV0w4eVpWRlgzQmV4NEJqTjBrcXJxQ3pGSWJxY0tNbGd2ZHlmeU95Tm1zMzBmNVp2dGZvM0tNQXVkRFJDZTBEWkFXcFNOM3Q2bnUwRkQ?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-27",
-      "summary": "Penerapan Explainable AI (XAI) dalam penilaian histopatologi cedera paru berhasil meningkatkan akurasi analisis jaringan biologis. Sistem ini tidak hanya memberikan hasil prediktif tetapi juga transparansi logika di balik penilaian klinis tersebut. Inovasi ini mempermudah kolaborasi antara ahli patologi dan sistem kecerdasan buatan dalam riset biomedis.",
-      "takeaways": [
-        "Explainable AI memberikan transparansi pada interpretasi gambar jaringan histopatologi.",
-        "Akurasi penilaian cedera paru meningkat signifikan dan mengurangi risiko kesalahan diagnosis manusia.",
-        "Model AI yang dapat dijelaskan mempermudah adopsi teknologi oleh para tenaga medis profesional."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "FCC Izinkan SpaceX Meluncurkan 1 Juta Satelit untuk Pusat Data AI di Luar Angkasa",
-      "original_title": "FCC authorizes SpaceX to deploy 1 million satellites for AI data centers in space",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXpPcVRac25ubWQ5S1ppNmxmbl9JUFozSHRDSE40X1c0OFF2VXhyV3BhX1Zac2h1V1BYc2VzYWVfal9PdEhQYUE5Mi04UGMxWVNDUkxtUmVCcm94bG9Xd1pndzJjV0RLV0d2V2poejl5R2RmbThxVVU0UFFSYU9kR2NydXNaRHBLaWNqaGZmdC1neFZ0YzdMbGVnd1R0MEZZSkkzMk5KSdIBuwFBVV95cUxPN21ZU1NQN2VKQWI0emVBS0d1SVJLUUVrUmVDZ0R3ZWs0bTNSWktkMTNKdmJMRHNESHpXbW1FZjgxNW82Z0loOTM2OUVRLTQzWF95bHc0cTdWMDl2QkdVM3FZTEJTNV91T1lFS0pVOHZFcVFURFdYSW92bmctN3BPNWtkaDJ6UkhQMGZnS3Rxa0NfT2FRNlRIc29LTHNkMjVpTWc3b3I3Rzh2R2tOMmVrVGdJa01Yei10RnNR?oc=5",
-      "source": "WBTV",
-      "published_date": "2026-11-27",
-      "summary": "Komisi Komunikasi Federal AS (FCC) memberikan izin kepada SpaceX untuk menempatkan hingga 1 juta satelit yang berfungsi sebagai pusat data berbasis AI di orbit bumi. Langkah ambisius ini bertujuan mengatasi keterbatasan energi dan lahan di bumi untuk pemrosesan data komputasi intensif. Ini menandai era baru dalam infrastruktur komputasi kecerdasan buatan berbasis antariksa.",
-      "takeaways": [
-        "SpaceX mendapat lampu hijau untuk membangun infrastruktur pusat data AI di luar angkasa.",
-        "Inisiatif ini dirancang untuk mengurangi beban konsumsi energi pemrosesan AI di bumi.",
-        "Langkah ini mengubah lanskap komputasi global dan teknologi satelit komunikasi."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Raksasa Perangkat Lunak SAP Pertimbangkan PHK 10.000 Pekerja Demi Dorong Efisiensi AI",
-      "original_title": "German software major SAP weighs cutting at least 10,000 jobs in AI push: Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lTGV4dzdlZWk5ZWE2am5QZkwxS3VDNW9ROHVRZ3hXQnd0VXlPR3FTRlg5R2RILVRhbE9iZWt6OTluU1Z3ZEpMa2xabXktU3UzN3FMZWpIVnVwd1FwVWMzSmZWYVFlOENLbzNJbWphMW5PLXJJ?oc=5",
-      "source": "CNBC",
-      "published_date": "2026-11-27",
-      "summary": "Perusahaan perangkat lunak asal Jerman, SAP, berencana mengeliminasi setidaknya 10.000 posisi kerja sebagai bagian dari restrukturisasi besar-besaran untuk fokus pada otomatisasi berbasis kecerdasan buatan. Perubahan ini dilakukan untuk mengalokasikan modal yang lebih besar bagi pengembangan solusi AI enterprise. Fenomena ini mencerminkan tren transformasi tenaga kerja di industri teknologi global akibat adopsi AI.",
-      "takeaways": [
-        "SAP melakukan restrukturisasi organisasi untuk memprioritaskan integrasi produk berbasis AI.",
-        "Sekitar 10.000 pekerjaan terancam terkena imbal balik dari efisiensi dan alokasi modal AI.",
-        "Transformasi tenaga kerja menjadi konsekuensi langsung dari adopsi AI di korporasi besar."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Harvard Meluncurkan Inisiatif Khusus untuk Memandu Penggunaan AI dalam Pembelajaran",
-      "original_title": "Harvard Graduate School of Education Launches Initiative To Guide AI Use in Learning",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1NETHR2NWYzOXVxVzUzTTZPYzlHd3Y1SXEwWHVJUURDSWVSQmtSd1JiX1RaRm1Rb0xuY3JoSnlqR19HRUcxSVVhUXQtSWpDNHVPNHJhZlBxUHFHcFhya21uazE1ZTNYQThVVVZkZzRHdTA5X0tCa3dSSzVXeUt4Z3pJZDFoRTF6REE?oc=5",
-      "source": "The Harvard Crimson",
-      "published_date": "2026-11-27",
-      "summary": "Harvard Graduate School of Education meresmikan program inisiatif baru yang ditujukan untuk memberikan panduan etis dan metodologis penggunaan AI di dunia pendidikan. Inisiatif ini dirancang agar para pendidik mampu memanfaatkan kecerdasan buatan tanpa mengorbankan integritas akademik dan perkembangan berpikir kritis siswa. Pedoman ini diharapkan menjadi acuan global bagi institusi pendidikan lainnya.",
-      "takeaways": [
-        "Harvard menerbitkan panduan strategis penerapan AI di lingkungan pendidikan.",
-        "Fokus utama adalah menjaga mutu pembelajaran, etika, dan kemampuan berpikir kritis siswa.",
-        "Program ini menjadi rujukan integrasi AI secara bertanggung jawab bagi institusi pendidikan."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Peran Kecerdasan Buatan dalam Mengorganisasi dan Mengelola Pengetahuan Global",
-      "original_title": "AI and the Promise of Organized Knowledge",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBX0hZdUdDVlFRWnBka3BncVZfM29NNkhEN0JrMTVoOXFnZXRQTVdBY1NVMl8za051cmdRRnJocDJ1dW9NRkRVcGNBUjA1c0pzUFY0NS1FMkhCMGZ2VzFnUE9iQWlwbW92a3psMU9fLXhMQWFjaWo4MDRBQkFBQQ?oc=5",
-      "source": "Issues in Science and Technology",
-      "published_date": "2026-11-27",
-      "summary": "Artikel ini mengulas potensi AI dalam merevolusi cara manusia menstrukturkan dan mengelola data serta pengetahuan ilmiah yang melimpah. Dengan kemampuan ekstraksi informasi yang pesat, AI mampu menghubungkan berbagai disiplin ilmu untuk mempercepat penemuan teknologi baru. Namun, tantangan validitas data dan kedaulatan informasi tetap menjadi isu kritis.",
-      "takeaways": [
-        "AI mengubah cara akses dan pengorganisasian literatur serta data ilmiah berukuran besar.",
-        "Sintesis informasi lintas disiplin ilmu menjadi lebih cepat berkat kemampuan komputasi cerdas.",
-        "Memastikan akurasi dan mencegah penyebaran disinformasi menjadi tantangan utama pengelolaan pengetahuan berbasis AI."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Dampak dan Risiko Saat Model Kecerdasan Buatan Mulai Mampu Memperbaiki Diri Sendiri",
-      "original_title": "What happens when AI models can improve themselves?",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUURuYlRLWElRQzFNZzF1dW56T09RTmFfSjVSdzhfOTI2X19MajlnaEplcm1nTnlOMjY1RnM0MDJhSU1rRzdYNzJELWU5R1FhcXdoV0tiUFJfZGFMSzZ1TWltMWptSWJjaUQycW1lZHhpdEhVMUlvVjJrUlRxc0xBQW1lYnNxQllrSTlSRGRNVjhWczM2eDFGTTkzOA?oc=5",
-      "source": "NPR",
-      "published_date": "2026-11-27",
-      "summary": "Kemampuan model AI untuk melatih dan memperbaiki kode serta algoritma mereka sendiri tanpa campur tangan manusia menandai babak baru dalam riset AI. Fenomena ini mempercepat laju kemajuan teknologi, tetapi juga meningkatkan kecemasan mengenai hilangnya kontrol manusia terhadap proses pembelajaran mesin. Peneliti meneliti bagaimana menjaga batas aman saat AI memasuki fase peningkatan mandiri.",
-      "takeaways": [
-        "AI kini mampu mendeteksi kelemahan dan mengoptimalkan kode pengembangannya secara mandiri.",
-        "Kemajuan berulang secara mandiri (self-improvement loop) berpotensi memicu lonjakan eksponensial dalam kecerdasan buatan.",
-        "Kebutuhan akan kontrol keselamatan (safety alignment) menjadi sangat krusial guna menghindari hasil yang tidak terprediksi."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "AI dan Hipotesis Riemann: Kemenangan Kecerdasan Buatan dan Ujian Bagi Demokrasi",
-      "original_title": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNck85T2V2MDhYbndMQnZoUE1qRHB4a0FnUmRfS3FhemZZMlJaZmtmb0hWVEhIaTZVX09TYlprdExOMGcyNFZlM2h5X1JQZXNuUHAtT1dDWGYwTjNRNkZLUm1tX082bjFLSThPYVF6ZW4xU085dWZOXzA2ZGRFUTlQekRtaDhzNEZmYldIM09oTjVuV1VfYlRmcm04T2FoTnlGMnIwMkQ0YmlaZnpTNDlfU2NnTnpjTHgwcG9YM3pCWFQzVW5SeXJEQjJYNzFnYWJlcC0tdElYb0lHUVlqMXk0NkVndTU?oc=5",
-      "source": "The Guardian",
-      "published_date": "2026-11-27",
-      "summary": "Keberhasilan AI dalam membantu memecahkan atau memberikan wawasan baru terhadap Hipotesis Riemann—salah satu teka-teki matematika terbesar—menandai pencapaian penting sains. Namun, kepemilikan dan akses terhadap teknologi AI berdaya tinggi ini menimbulkan tantangan demokrasi mengenai siapa yang mengontrol pengetahuan dasar. Tulisan editorial ini menyoroti pentingnya menjaga keterbukaan akses sains untuk publik.",
-      "takeaways": [
-        "AI membuktikan kemampuannya memecahkan masalah teoretis paling rumit dalam sejarah sains.",
-        "Dominasi korporasi atas infrastruktur AI memicu kecemasan akan komersialisasi riset matematika murni.",
-        "Pemerintah dan lembaga ilmiah dituntut memastikan hasil penemuan AI tetap menjadi domain publik."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Langkah Strategis Jensen Huang Diprediksi Menentukan Arah Persaingan AI Global",
-      "original_title": "What Jensen Huang does next could shape the global race for AI dominance",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVVId25KSXJqbHR2LXZBTmhILXQzU1RYQnFfSjVaWDE5ODROSGFLN295dHRlNEJUeHNIaUlxSzktR2hzZzVWcGVKaE5Kb2tObGFXUzlJb25BY1M3MXpoTjJtWTUzZnZMSVNPa2NNNS15UzcxOWppNFVWZU00WWdudDA5aXMzLXdoRVBTMzUtaXZVcVV3amlRcm5BSUVMUUxJZ2xBdGZxR3diNWhnT2MyVC16b1J0bDl5Rmc?oc=5",
-      "source": "The Washington Post",
-      "published_date": "2026-11-27",
-      "summary": "Keputusan bisnis dan inovasi arsitektur chip berikutnya dari CEO Nvidia, Jensen Huang, berada di pusat perhatian geopolitik dan pasar teknologi dunia. Sebagai penyedia utama infrastruktur komputasi AI, langkah Nvidia akan menentukan negara dan korporasi mana yang memimpin kompetisi AI. Laporan ini mengulas implikasi pasokan semikonduktor terhadap persaingan teknologi antar-negara.",
-      "takeaways": [
-        "Ketersediaan unit pemrosesan grafis (GPU) canggih menjadi faktor penentu utama dalam balapan dominasi AI.",
-        "Kebijakan kepemimpinan Nvidia berpengaruh langsung terhadap rantai pasok teknologi global dan geopolitik.",
-        "Pengembangan perangkat keras masa depan akan menentukan efisiensi dan skala model AI generasi berikutnya."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Sekolah di Los Angeles Blokir Fitur AI Google dan Pertimbangkan Hentikan Penggunaan Produknya",
-      "original_title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX28yVGlpUUl3UEpZMGJaTDRFbXBWR09uX1diWWotVXFuQ2JOTDlZRVVCUXRtN3FyUUNzczI2SG9sTXZXanlELUZfYU1YTHZ3enQ1NUoyUGU4NmwzNzJYV3l5ZjM0cHF0NHlhMDl2R3gwaWROaHREY3Zrd3BBd2hHd202WnFqWTJwSF9pSThfUk5wRV9TQkdBVC1zc09hbHh6M1BVVHJ5MUdmc2JzQmJ2YUJLaEkzSGJXNHc?oc=5",
-      "source": "AP News",
-      "published_date": "2026-11-27",
-      "summary": "Distrik sekolah Los Angeles (LAUSD) mengambil langkah tegas dengan memblokir fitur-fitur AI bawaan Google dari perangkat siswa karena kekhawatiran atas privasi data dan akurasi informasi. Pihak sekolah bahkan mengevaluasi pemutusan kerja sama dengan raksasa teknologi tersebut. Keputusan ini mencerminkan ketegangan yang makin meningkat antara penyedia teknologi AI dan kebijakan perlindungan anak di institusi pendidikan.",
-      "takeaways": [
-        "Kekhawatiran privasi dan dampak klinis/psikologis memicu penolakan adopsi AI generatif secara mentah-mentah di ruang kelas.",
-        "Institusi pendidikan menuntut kontrol penuh atas data murid dan jaminan akurasi dari penyedia teknologi.",
-        "Langkah LAUSD berpotensi menjadi preseden bagi distrik sekolah lain dalam mengevaluasi kemitraan teknologi raksasa."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Kecerdasan Buatan Eksternal Pandu Drone Murah untuk Penyerbukan Kelapa Sawit",
-      "original_title": "Offboard Artificial Intelligence Guides Low Cost Drone for Oil Palm Pollination",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUxDd3BjV05wQ3VERnFscjN4Q1lJQTY4MGVTZEFkSjdob1FxOUtybV9aWDN4VDhvWFNMcGQ4VlN3dG5UVFk1aC1MVHZrVGcxTDdBc20wZVpRWjl2Ym1WZEZJVHR2dnN2bGxXaWZnVzhGeDNoTjZ6aGVxc21OSTFySGM1OUpEUEhvNGxBQzdyR0tlTFZmdFBLR29STlR1UXc2YUs2UlBtNA?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-27",
-      "summary": "Peneliti mengembangkan sistem pertukaran data AI eksternal (offboard AI) untuk mengarahkan armada drone berbiaya murah dalam proses penyerbukan tanaman kelapa sawit secara presisi. Dengan memindahkan komputasi AI yang berat ke server terpisah, drone dapat diproduksi lebih hemat biaya namun tetap memiliki kemampuan navigasi tinggi. Inovasi ini menawarkan solusi efisien bagi industri perkebunan skala besar.",
-      "takeaways": [
-        "Penggunaan pemrosesan AI offboard berhasil menekan biaya produksi perangkat keras drone secara signifikan.",
-        "Teknologi navigasi presisi membantu meningkatkan keberhasilan proses penyerbukan alami pada komoditas kelapa sawit.",
-        "Inovasi ini membuka peluang adopsi teknologi otomatisasi berbasis AI yang terjangkau bagi negara berkembang."
-      ],
-      "category": "Sains & Teknologi"
     }
   ]
 }
