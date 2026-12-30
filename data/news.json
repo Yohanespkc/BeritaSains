@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-29T06:26:46.901696+00:00",
-  "total_articles": 132,
+  "last_updated": "2026-12-30T05:33:34.874803+00:00",
+  "total_articles": 134,
   "articles": [
+    {
+      "title": "Pasar Kerja Inggris Diklaim Mulai 'Tergerus' Perkembangan Kecerdasan Buatan",
+      "original_title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvV1EwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
+      "source": "The Guardian",
+      "published_date": "2026-12-30",
+      "summary": "Pimpinan perusahaan perekrutan terkemuka di Inggris, Reed, mengungkapkan bahwa kecerdasan buatan mulai menggeser berbagai peran pekerjaan administratif dan profesional dengan cepat. Otomatisasi berbasis AI membuat perusahaan memangkas jumlah karyawan demi efisiensi operasional. Temuan ini menjadi peringatan keras bagi para pekerja untuk segera melakukan peningkatan keterampilan yang relevan dengan era digital.",
+      "takeaways": [
+        "Dampak otomatisasi AI mulai terasa secara nyata pada pengurangan lapangan kerja di sektor jasa.",
+        "Perubahan mendasar dalam kebutuhan keterampilan tenaga kerja global.",
+        "Tuntutan bagi pemerintah dan lembaga pendidikan untuk mempercepat program pemulihan keterampilan (upskilling)."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Agen AI Diprediksi Merevolusi Operasi Keamanan Siber pada Tahun 2027",
+      "original_title": "AI agents will reshape security operations and threat hunting in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeG1ydTEtcDh3eGllSlN2eW1ZWEtTS2JTZnRMOC1vcm9HR1ZuV05MdHBuc2NPZkxGM1lPcHlVNkZEVi1YMUlVZHQxWXMtbnhRU1hlZVVwVmVCRG1PbTdERlk4R3pjZjFmc1FXYTVhXzBzd2FWQXFrczZ0WDlqdEFXT3dzOVFsWHVVNUtfQ0FBQlVSUHNuRnZfMEtYdjZBSV9PMFpr?oc=5",
+      "source": "SC Media",
+      "published_date": "2026-12-30",
+      "summary": "Pakar keamanan siber memprediksi bahwa agen kecerdasan buatan otonom akan menjadi garda terdepan dalam mendeteksi dan merespons ancaman digital mulai 2027. Agen AI ini mampu memprediksi serangan siber kompleks dan melakukan mitigasi risiko secara real-time tanpa campur tangan manusia. Peralihan ini akan mengubah secara mendasar bagaimana sistem pertahanan infrastruktur kritis dijalankan.",
+      "takeaways": [
+        "Transisi sistem keamanan siber dari respons manual menjadi mitigasi otonom berbasis agen AI.",
+        "Peningkatan kecepatan deteksi ancaman kompleks sebelum serangan berdampak luas.",
+        "Perubahan peran profesional siber menuju pengawasan strategi ketimbang analisis manual."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Undang-Undang Baru AI Colorado Mulai Berlaku untuk Lindungi Konsumen dan Anak-Anak",
+      "original_title": "New Colorado AI laws taking effect Jan. 1 aim to protect consumers, children",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUl3bmhRREhHVk5qa3p3b1FQeWxhUlhFZEREVVBvbXNteTN1WVRLcE9hbmFSOFMzcjgxY0RMMVpqbjBmZUliZEtVVEtOOUpqOW92WWNsMlFadHVSaXk1TFBiN0NDOXdpTnlEN1ZXQ2ZZWFE2Mi1JLVFFVENvTDBSdUhJX25OQjZ1ZTZQYmJGWXk5WmljMzhTX2tnQkptYnRkMk53X2M4MEd5QVk0a0JhTg?oc=5",
+      "source": "KKTV",
+      "published_date": "2026-12-30",
+      "summary": "Negara Bagian Colorado resmi memberlakukan undang-undang AI komprehensif mulai 1 Januari untuk melindungi konsumen serta anak-anak dari ancaman privasi dan bias algoritma. Regulasi ini mengharuskan perusahaan teknologi memberikan transparansi tinggi saat menggunakan algoritma AI dalam keputusan krusial seperti pinjaman, pekerjaan, dan perlindungan data pribadi. Langkah ini berpotensi menjadi acuan bagi negara bagian lain di Amerika Serikat.",
+      "takeaways": [
+        "Colorado menjadi pionir pemberlakuan hukum kewajiban transparansi AI tingkat negara bagian.",
+        "Perlindungan khusus bagi anak-anak dari potensi eksploitasi data oleh sistem AI.",
+        "Tuntutan kepatuhan ketat bagi pengembang sistem kecerdasan buatan yang beroperasi di wilayah tersebut."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pakar Peringatkan Ancaman Penipuan Berbasis Penyamaran AI Meningkat di 2027",
+      "original_title": "AI impersonation scams could be a major threat in 2027, tech expert warns",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzdmWWNwd3psVmJHak52dG1mMmplUHAtdFdWTTk2UVZ3OEZfdVk3eVd1WVdTbm5ka1NYaFlaUUIwUlUwUFJIQ0FlZnBGQXJPZjRZbi1tNkJzd0hkckpfZ0JaSkpRQWh5bjlzTHkyU3pDWmttYTAwbUJaa3l2TWFlNXA0RnNYb3prajlHdzB4VEtfZHlQVE1sN2ZDNzFEZGxJTHfSAbYBQVVfeXFMTUp3bEtwQUhIcW4yR25DTXJ5WG9PRDNrMy1zbFY4a2RPY21XRnprVU04ZnRZRlQzbjV6VVFZc09mSE01dUFuVlptNjZWcnJVWUpRY1oweVlxSVdOVi1ZcU5ULUNoQjNnN3hqUnUtRVVweTFBOXlydVdRYUVVR2ExX2x0YmNvRzg3UkJvZGxCR2podDhhbTl2OVVjaTRGOW85RWVmV3NjOWlXa09YS2VhS0JsZEZ3VXc?oc=5",
+      "source": "WGEM",
+      "published_date": "2026-12-30",
+      "summary": "Ancaman kejahatan berbasis penyamaran identitas yang memanfaatkan teknologi AI kloning suara dan deepfake diprediksi akan melonjak pesat pada 2027. Penipu dapat mereplikasi wajah dan suara anggota keluarga atau pejabat perusahaan dengan akurasi yang sangat tinggi untuk mengeluh uang. Masyarakat dan lembaga keuangan diimbau untuk mengadopsi protokol verifikasi berlapis guna menangkal modus baru ini.",
+      "takeaways": [
+        "Kloning suara dan kejahatan deepfake berbasis AI menjadi semakin sulit dibedakan dari realitas.",
+        "Pentingnya peningkatan kesadaran keamanan digital di tingkat individu dan organisasi.",
+        "Kebutuhan mendesak akan teknologi autentikasi identitas biometrik generasi baru."
+      ],
+      "category": "Sains & Teknologi"
+    },
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
@@ -141,6 +197,90 @@
         "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
       ],
       "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Bos AI Metaebut Manusia Sebagai 'Spesies Lemah' yang Akan Digantikan Kecerdasan Buatan",
+      "original_title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+      "source": "The New York Times",
+      "published_date": "2026-12-29",
+      "summary": "Petinggi divisi kecerdasan buatan di Meta memicu kontroversi setelah melontarkan pernyataan tajam mengenai masa depan peradaban manusia dalam sebuah acara tertutup. Ia menyebut kapabilitas manusia akan kalah jauh dan pada akhirnya akan tergeser oleh evolusi pesat kecerdasan buatan. Pernyataan ini memicu perdebatan sengit mengenai etika pengembangan AI di kalangan pimpinan teknologi global.",
+      "takeaways": [
+        "Pernyataan pimpinan Meta AI mencerminkan pandangan ekstrem sebagian pengembang kecerdasan buatan terhadap evolusi AGI.",
+        "Meningkatnya kekhawatiran publik mengenai kontrol dan etika dalam pengembangan AI skala besar.",
+        "Pentingnya regulasi untuk memastikan kecerdasan buatan dikembangkan demi melengkapi, bukan melenyapkan peran manusia."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Musk, Zuckerberg, Altman, dan Amodei Dipanggil Kongres AS Terkait Keamanan AI",
+      "original_title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5",
+      "source": "The Guardian",
+      "published_date": "2026-12-29",
+      "summary": "Para pemimpin raksasa teknologi termasuk Elon Musk, Mark Zuckerberg, Sam Altman, dan Dario Amodei dijadwalkan hadir dalam persidangan Kongres Amerika Serikat. Dengar pendapat ini bertujuan untuk mengevaluasi dampak, risiko keselamatan, serta perlindungan privasi dari pesatnya kemajuan teknologi AI. Hasil dari dengar pendapat ini diproyeksikan akan menentukan arah regulasi kecerdasan buatan global di masa depan.",
+      "takeaways": [
+        "Kongres AS memperketat pengawasan terhadap para pemimpin industri kecerdasan buatan utama.",
+        "Fokus utama pemeriksaan mencakup keselamatan riset AI, privasi data, dan potensi ancaman eksistensial.",
+        "Langkah ini menandai babak baru dalam pembentukan regulasi AI di tingkat kedaulatan negara."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Ray Dalio Peringatkan AI Sebagai 'Spesies Baru' yang Berpotensi Melampaui Manusia",
+      "original_title": "Ray Dalio warns humans have invented a ‘new species’ that could eclipse them as AI progresses",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ1ZMNXQ4cXlfdFA4UVV0VXp0WmhKckEzOUNXMlpvbUZMUDNhR3U2TEpnY0lkNnd3dEFkVWszU3g2WExIOUNsNjh4b3dNMXRDNGVlT1lzenJCcTNRSnR1ZkpReDNOakZBQmdiN3oxd2dyM1lLTXNhSVdhZ3kyT2pWMlY0UWZlOHZKQ2dpU0F2VnZwa1ZycE5hWWtMajQ0Y1hqUF95LVVsTFh6cG9MLUpXc1hrR05yNGNVOFdKUVB0bzRIQzdDNHhJ?oc=5",
+      "source": "Fortune",
+      "published_date": "2026-12-29",
+      "summary": "Investor kawakan Ray Dalio memberikan peringatan serius bahwa pengembangan kecerdasan buatan pada hakikatnya menciptakan 'spesies baru' digital yang dapat melampaui kemampuan intelektual manusia. Ia menekankan bahwa pergeseran ini akan merombak struktur ekonomi, pasar keuangan, dan geopolitik secara mendasar. Tanpa batasan hukum dan etika yang jelas, dominasi AI dapat memicu ketimpangan ekonomi global yang belum pernah terjadi sebelumnya.",
+      "takeaways": [
+        "AI dipandang bukan sekadar alat pembantu, melainkan entitas otonom yang berkembang sangat cepat.",
+        "Pengaruh perkembangan AI terhadap stabilitas pasar keuangan dan struktur kerja global.",
+        "Perlunya kesiapan sosial dan ekonomi dalam menghadapi transisi menuju era dominasi kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Gugus Tugas Gedung Putih Instruksikan Penggunaan Wewenang Federasi Lawan Pelanggaran AI",
+      "original_title": "White House Super Intelligence Force Directs Federal Agencies to Use Existing Authorities Against AI-Related Misconduct",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXhiTGlUdTBUZkt1c2lTblNuZ0JIMlJoYkpGYnA1SEN5c1NJNGxEV1BOV0xzcHVFYWh6RXRCQkRYaFBRN0xiaHk1UkdWOEUwbHNLeUhIcENTTnBvcFBvaTRhRHRfdHMwTEFrd3BDTXptXzRZV0wwNHN6OE9IcWZIbkhrZUdEYkcxejZiZGNDa0NqY0NVTmRVUENvMDFDMkF0Q2hCdE9KQWMyaGN3VGlvTVVoc05Tb2k0YUlqdjdCZkZZb05CNVdMcVRWQkNLUFNobGI2eWpJcDhYSk5yQWUteUlxM3pXdkxfS2dZdFU1cmNqcFVuc2o0Q2lfY201MmtZUTJoLWxLVVhxX3pwWlE?oc=5",
+      "source": "McGuireWoods",
+      "published_date": "2026-12-29",
+      "summary": "Gugus Tugas Khusus Gedung Putih mengarahkan seluruh badan federal untuk memaksimalkan undang-undang yang ada guna menindak penyalahgunaan teknologi AI. Langkah ini diambil untuk menanggulangi ancaman penipuan, pelanggaran privasi, dan penyebaran disinformasi berbasis AI tanpa harus menunggu regulasi baru yang memakan waktu. Ini menunjukkan komitmen ketat pemerintah dalam mengendalikan lanskap keamanan AI.",
+      "takeaways": [
+        "Pemerintah AS mengambil langkah proaktif dalam menindak kejahatan berteknologi AI.",
+        "Pemanfaatan kerangka hukum existing untuk memberikan penegakan hukum secara cepat.",
+        "Fokus pada perlindungan publik dari disinformasi dan penipuan digital terkini."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Mengkaji Ulang Persaingan AI Antara Amerika Serikat dan Tiongkok",
+      "original_title": "Rethinking the 'race' between the U.S. and China to develop AI",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1WXlvVXVaMHgtaUl5UFNBNGw1eUFOLXdvRmxSQ25iQU11WXBFaUI1UVdVV09CS1dSbXhUc3lQUUxlNDJVVnlMOXV4NkpNV2VnZ3FuR2dPWTROejNRZElId0RrYnJoVm9xZVZz?oc=5",
+      "source": "WBUR",
+      "published_date": "2026-12-29",
+      "summary": "Sebuah analisis komprehensif menilai kembali narasi 'perlombaan senjata AI' antara AS dan Tiongkok, dengan menyoroti perbedaan fokus strategi kedua negara. Sementara AS unggul dalam inovasi model bahasa besar dan infrastruktur komputasi awan, Tiongkok memprioritaskan integrasi AI pada manufaktur industri dan aplikasi praktis skala luas. Pemahaman ini penting untuk merumuskan kebijakan geopolitik dan perdagangan teknologi internasional.",
+      "takeaways": [
+        "Persaingan AI global bukan sekadar soal siapa yang tercepat, melainkan perbedaan fokus strategi aplikasi.",
+        "AS memimpin di sektor inovasi AI fundamental, sedangkan Tiongkok kuat di sisi implementasi industri.",
+        "Dinamika geopolitik ini sangat memengaruhi rantai pasok semikonduktor dan teknologi global."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Memahami 'Reuse Layer': Cara Tim Rekayasa AI Membangun Nilai Tambah Jangka Panjang",
+      "original_title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbG5WaHQ2VG5iOGp4NHFVVlVSeUVYRkJqbGVVTlpqVFVnazNibE11VEdSS3BCQ05UZE5RSUJ1Q0Zia2xpY3VZRFduYjFRcFNEcmlKS1pfQnE1T1NTSXZ3UlFtaTJUbHg4Mmt0U2wwSVE0NlhXQm5PeWZDanduWjVDODJVbm9YdUswbFJSVXhmZUZnZzM1d2xmZnQ0czdMczZ3Wm1CRzI5bEpjUQ?oc=5",
+      "source": "Amazon Web Services",
+      "published_date": "2026-12-29",
+      "summary": "Artikel teknis dari AWS ini mengupas konsep 'Reuse Layer' dalam arsitektur perangkat lunak berbasis AI yang memungkinkan sistem terus belajar dan berkembang secara mandiri. Arsitektur ini memastikan bahwa aset pengetahuan dan model AI tetap memberikan nilai akumulatif bahkan setelah tim insinyur selesai membangunnya. Pendekatan ini menjadi kunci efisiensi biaya dan keberlanjutan pengembangan AI skala besar.",
+      "takeaways": [
+        "Pentingnya membangun arsitektur AI yang dapat digunakan kembali (reusable) untuk efisiensi sistem.",
+        "Nilai akumulatif dari data dan pengetahuan yang tersimpan dalam infrastruktur cloud.",
+        "Strategi pengembangan AI yang berkelanjutan tanpa ketergantungan terus-menerus pada insinyur."
+      ],
+      "category": "Sains & Teknologi"
     },
     {
       "title": "Embodied AI Disebut Sebagai Era Evolusi Utama Berikutnya Kecerdasan Buatan",
@@ -1737,118 +1877,6 @@
         "Standardisasi data energi menjadi faktor penentu suksesnya efisiensi manajemen daya."
       ],
       "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Kecerdasan Buatan dan Hak Asasi Manusia: Menjaga Martabat Manusia di Era AI",
-      "original_title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5",
-      "source": "UNESCO",
-      "published_date": "2026-11-29",
-      "summary": "UNESCO menyoroti pentingnya perlindungan martabat dan hak asasi manusia di tengah pesatnya adopsi kecerdasan buatan secara global. Berita ini menekankan perlunya regulasi etis dan pengawasan agar pengembangan AI tidak merugikan privasi maupun kebebasan individu. Upaya ini menjadi krusial untuk memastikan teknologi berkembang secara inklusif dan bertanggung jawab.",
-      "takeaways": [
-        "Perkembangan AI harus berlandaskan pada prinsip perlindungan hak asasi manusia.",
-        "Regulasi etis global diperlukan untuk mencegah penyalahgunaan data dan pelanggaran privasi.",
-        "UNESCO mendorong kolaborasi internasional untuk menciptakan AI yang aman dan adil."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Lonjakan Inspeksi FDA Didorong oleh Penerapan Teknologi Kecerdasan Buatan",
-      "original_title": "503B FDA Inspection Surge Driven by Artificial Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5",
-      "source": "Pharmacy Practice News",
-      "published_date": "2026-11-29",
-      "summary": "Penggunaan kecerdasan buatan oleh FDA telah memicu peningkatan drastis dalam inspeksi fasilitas peracikan obat 503B. Sistem AI membantu menganalisis data risiko secara real-time untuk mengidentifikasi potensi pelanggaran standar farmasi secara lebih cepat. Inovasi ini meningkatkan pengawasan keselamatan obat bagi publik.",
-      "takeaways": [
-        "FDA memanfaatkan AI untuk mendeteksi risiko keselamatan obat secara efisien.",
-        "Inspeksi fasilitas peracikan obat menjadi lebih terarah dan intensif.",
-        "Penyedia jasa farmasi dituntut meningkatkan kepatuhan standar kualitas."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "GS Memulai Pembangunan Kampus Pusat Data AI Terbesar di Asia",
-      "original_title": "GS lays first stone of Asia's biggest AI data center campus",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oN0JaWWpmNnZkSVkwOWJEd2xQZEpaNkVUelYtLVpGNVBzR3VIRFBSc2t3SVpld3ltNGtQemdZVUFpSVgxZ1ZOU3R6NFhfY0hnS3ZYMXhtUQ?oc=5",
-      "source": "The Korea Herald",
-      "published_date": "2026-11-29",
-      "summary": "GS Group resmi memulai peletakan batu pertama pembangunan fasilitas kampus data center AI terbesar di Asia. Proyek skala besar ini dirancang untuk menampung infrastruktur komputasi beban tinggi guna mendukung pertumbuhan industri AI generatif. Kehadiran kampus ini memperkuat posisi Asia sebagai hub teknologi masa depan.",
-      "takeaways": [
-        "Pembangunan pusat data terbesar di Asia guna menopang lonjakan kebutuhan komputasi AI.",
-        "Infrastruktur modern dirancang untuk mendukung performa AI beban berat.",
-        "Menandai investasi strategis dalam ekosistem komputasi global."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Programmer Berliterasi AI Tinggi Lebih Jarang Terjebak Kode Generatif Cacat",
-      "original_title": "Programmers With High AI Literacy Rely Less on Flawed Generative Code",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3JfWVN1SzdpYi1zZUNxTFpMU1hQRmZzOXRzdnI0aGhCeU9TVkVWMnlkOXlXYXBpRWlKY2UyQUJOXzlqaHdkZlJIVE0wR3IzeWxWdXFqMjV0YmRUMFJNcGl5T1lCaC1rOVFWRlFEeDlBcnBEWklzaHQ4SWxmcGpWN0pGZzFuRUtfa1ZZZVdNVWZ6NUl6bzJsbVpB?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-29",
-      "summary": "Studi terbaru menunjukkan bahwa pengembang perangkat lunak dengan literasi AI yang baik cenderung lebih kritis terhadap kode buatan AI generatif. Mereka mampu mengidentifikasi bug atau bug keamanan tersembunyi yang dihasilkan oleh model bahasa besar. Hal ini menegaskan bahwa keahlian manusia tetap vital dalam pengembangan perangkat lunak berbasis AI.",
-      "takeaways": [
-        "Literasi AI yang tinggi membantu programmer mendeteksi kesalahan pada kode buatan AI.",
-        "Ketergantungan buta pada AI generatif dapat menurunkan kualitas dan keamanan perangkat lunak.",
-        "Keahlian manusia tetap menjadi kunci dalam validasi sistem perangkat lunak."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "AI Generatif Akselerasi Desain Sirkuit, Reinforcement Learning Tingkatkan Efisiensi",
-      "original_title": "Generative AI Accelerates Circuit Design While Reinforcement Learning Leads Optimization Efficiency",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlBwQm5MX1FBRGdWTTd3UGpDaXFXeWI3QzhmQU5VMHdFSVFLV25yVlZoY1ZDVzVnMWUyVXdSM0xHcDVTaFh4ckU4OUt6LVF4N1NmR2dOQnFfU2I1RUVxbVhYcFBDU2h1OTBCYmh5dDcweWlfMURlczliSzNZc2NCdVhjQ0E4Qk5YVjlWbnhJbXZRRTFEUDU5WmFYWHpkS21VT1ktWFlIWC1oeHpwUUM2U1V1MV9HVzJ5V2xhelo1OU1mUQ?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-29",
-      "summary": "Kombinasi AI generatif dan reinforcement learning terbukti mampu mempercepat pembuatan tata letak sirkuit mikro elektronik secara signifikan. Riset ini menunjukkan peningkatan efisiensi otomatisasi desain semikonduktor tanpa mengorbankan performa energi. Inovasi ini memicu percepatan dalam industri manufaktur chip modern.",
-      "takeaways": [
-        "AI generatif memangkas waktu proses merancang sirkuit elektronik kompleks.",
-        "Reinforcement learning mengoptimalkan efisiensi daya dan performa sirkuit.",
-        "Mendorong revolusi otomatisasi dalam industri pembuatan semikonduktor."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Bagaimana Physical AI Memberi Mesin Indera Penglihatan, Sentuhan, dan Logika",
-      "original_title": "How physical AI gave machines eyes, touch, and common sense in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTi1UWjlSNDdoRHlPQXVQMUpQRl9Fbmp3OGZZRnpiMi1kVlpvOThCZWxjMmNNQXpFRW5pNkJMdVJOX1dsZ2Yzc2pzblRhZGNlSmFFYWxkb25MUGk5b3JIR1dyeTFDYmsyMDJtUzhjS3Y6T1QzbE1VU2laTDg0SmFqMzh0ckltZkQ0X2ln?oc=5",
-      "source": "Interesting Engineering",
-      "published_date": "2026-11-29",
-      "summary": "Perkembangan Physical AI di tahun 2026 berhasil mengintegrasikan sensor multimodal mutakhir dengan kecerdasan buatan, memungkinkan robot memiliki indera peraba, penglihatan mendalam, dan nalar praktis. Teknologi ini membuat interaksi mesin dengan dunia fisik menjadi jauh lebih alami dan aman. Inovasi ini mengubah lanskap industri robotika secara mendasar.",
-      "takeaways": [
-        "Physical AI menggabungkan pemrosesan sensorik kompleks dengan logika keputusan.",
-        "Mesin kini mampu merespons lingkungan fisik dengan tingkat presisi layaknya manusia.",
-        "Mendorong lompatan besar dalam pembuatan robot pelayan dan robot manufaktur."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Dunia Matematika Beradaptasi di Tengah Gelombang Solusi Teorema Berbasis AI",
-      "original_title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
-      "source": "The Guardian",
-      "published_date": "2026-11-29",
-      "summary": "Kemampuan AI dalam menyelesaikan masalah matematika yang belum terpecahkan selama puluhan tahun memicu reaksi campuran dari para ilmuwan. Sementara sebagian merayakan efisiensi baru ini, yang lain mempertanyakan peran intuisi manusia dalam pembuktian ilmiah murni. Fenomena ini memaksa komunitas akademis meredefinisi arti penemuan dan pemahaman dalam sains dasar.",
-      "takeaways": [
-        "Solusi AI terhadap masalah matematika lama memicu debat filosofis tentang peran intuisi manusia.",
-        "Komunitas akademis berupaya mengintegrasikan AI tanpa mengabaikan pemahaman konsep murni.",
-        "Kolaborasi antara kecerdasan manusia dan AI mengubah standar pembuktian teoretis."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Kesenjangan AI AS-Tiongkok Berpotensi Melebar Akibat Pembatasan Akses Chip",
-      "original_title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
-      "source": "CNBC",
-      "published_date": "2026-11-29",
-      "summary": "Kebijakan pengetatan ekspor semikonduktor canggih oleh pemerintah Amerika Serikat diperkirakan akan memperlebar jurang kemampuan AI antara AS dan Tiongkok. Pembatasan ini menyulitkan perusahaan teknologi Tiongkok untuk melatih model bahasa besar yang membutuhkan daya komputasi tinggi. Situasi geopolitik ini memicu dorongan kuat bagi Tiongkok untuk mempercepat kemandirian teknologi dalam negeri.",
-      "takeaways": [
-        "Pembatasan akses chip canggih menghambat akselerasi pelatihan model AI skala besar di Tiongkok.",
-        "Persaingan geopolitik mempertegas peran vital rantai pasok semikonduktor global.",
-        "Tekanan ekspor mendorong pengembangan inovasi arsitektur komputasi alternatif."
-      ],
-      "category": "Artificial Intelligence"
     }
   ]
 }
