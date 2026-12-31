@@ -1,7 +1,147 @@
 {
-  "last_updated": "2026-12-30T05:33:34.874803+00:00",
-  "total_articles": 134,
+  "last_updated": "2026-12-31T05:35:45.976215+00:00",
+  "total_articles": 126,
   "articles": [
+    {
+      "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
+      "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
+      "url": "https://example.com/ai-china-model",
+      "source": "LinkedIn News",
+      "published_date": "2026-12-31",
+      "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
+      "takeaways": [
+        "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
+        "Perusahaan-perusahaan Silicon Valley menghadapi tekanan kompetitif yang lebih besar.",
+        "Aksesbilitas model ini mempercepat inovasi global di tingkat pengembang."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Terapi Gen CRISPR Pertama untuk Penyakit Genetik Langka Disetujui",
+      "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
+      "url": "https://example.com/crispr-approval",
+      "source": "Nature Biotechnology",
+      "published_date": "2026-12-31",
+      "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
+      "takeaways": [
+        "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
+        "Teknologi pengeditan gen terbukti aman dan efektif dalam uji klinis fase akhir.",
+        "Persetujuan ini menandai era baru dalam kedokteran presisi dan terapi genetik."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Ilmuwan Ciptakan Jaringan Otak Hibrida Menggunakan Chip Silikon dan Sel Saraf",
+      "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
+      "url": "https://example.com/hybrid-brain",
+      "source": "Science Daily",
+      "published_date": "2026-12-31",
+      "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
+      "takeaways": [
+        "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
+        "Sistem bio-elektronik ini bekerja dengan mentransmisikan sinyal listrik dua arah secara real-time.",
+        "Aplikasi masa depan berfokus pada prostetik canggih dan pemulihan cedera sumsum tulang belakang."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Google Meluncurkan Gemini Pro Terbaru dengan Konteks Window Lebih Besar",
+      "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
+      "url": "https://example.com/gemini-pro-update",
+      "source": "TechCrunch",
+      "published_date": "2026-12-31",
+      "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
+      "takeaways": [
+        "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
+        "Peningkatan efisiensi waktu pemrosesan dokumen teks dan video berdurasi panjang.",
+        "Fitur baru ini mempermudah developer dalam membangun aplikasi AI tingkat enterprise."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Sekuens Genom Lengkap Membuka Rahasia Evolusi Tanaman Padi Purba",
+      "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
+      "url": "https://example.com/rice-genome",
+      "source": "Genomics Journal",
+      "published_date": "2026-12-31",
+      "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
+      "takeaways": [
+        "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
+        "Ditemukan gen ketahanan kekeringan spesifik yang hilang dalam varietas padi modern.",
+        "Penemuan ini dapat membantu insinyur pertanian menciptakan padi modern yang lebih tangguh."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Superkomputer Masa Depan: Eksperimen Komputasi Kuantum Skala Besar Berhasil",
+      "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
+      "url": "https://example.com/quantum-success",
+      "source": "MIT Technology Review",
+      "published_date": "2026-12-31",
+      "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
+      "takeaways": [
+        "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
+        "Sistem 100-qubit mampu memecahkan kalkulasi kimia kompleks dalam hitungan detik.",
+        "Langkah krusial menuju komputer kuantum skala industri yang andal."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "AI Deteksi Dini Kanker Paru Melalui Pemindaian X-ray Biasa",
+      "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
+      "url": "https://example.com/ai-lung-cancer",
+      "source": "The Lancet Digital Health",
+      "published_date": "2026-12-31",
+      "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
+      "takeaways": [
+        "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
+        "Meningkatkan peluang kesembuhan pasien secara dramatis melalui penanganan dini.",
+        "Akan diintegrasikan ke klinik-klinik dengan sumber daya medis terbatas."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Teknologi DNA Kuno Ungkap Pola Migrasi Manusia Pertama ke Amerika",
+      "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
+      "url": "https://example.com/ancient-dna-america",
+      "source": "Science Magazine",
+      "published_date": "2026-12-31",
+      "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
+      "takeaways": [
+        "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
+        "Hubungan genetik terdeteksi antara populasi Siberia kuno dan suku asli Amerika Utara.",
+        "Mengubah narasi sejarah prasejarah benua Amerika secara signifikan."
+      ],
+      "category": "Genom & Biotek"
+    },
+    {
+      "title": "Baterai Garam Baru Menawarkan Alternatif Murah untuk Penyimpanan Energi Hijau",
+      "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
+      "url": "https://example.com/sodium-battery",
+      "source": "Bloomberg Green",
+      "published_date": "2026-12-31",
+      "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
+      "takeaways": [
+        "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
+        "Memiliki keamanan termal yang sangat baik dan ramah lingkungan untuk didaur ulang.",
+        "Solusi ideal untuk penyimpanan energi stasioner pada jaringan listrik kota."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Perkembangan Pengkodean Musik Otomatis Menggunakan LLM Khusus Nada",
+      "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
+      "url": "https://example.com/music-llm",
+      "source": "Wired",
+      "published_date": "2026-12-31",
+      "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
+      "takeaways": [
+        "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
+        "Mampu menghasilkan file MIDI multi-instrumen yang dapat diedit secara profesional.",
+        "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Pasar Kerja Inggris Diklaim Mulai 'Tergerus' Perkembangan Kecerdasan Buatan",
       "original_title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
@@ -57,146 +197,6 @@
         "Kebutuhan mendesak akan teknologi autentikasi identitas biometrik generasi baru."
       ],
       "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
-      "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
-      "url": "https://example.com/ai-china-model",
-      "source": "LinkedIn News",
-      "published_date": "2026-12-29",
-      "summary": "Startup AI asal China meluncurkan model open-source baru yang mengejutkan industri teknologi AS karena kemampuannya yang sangat kompetitif. Model ini menantang dominasi perusahaan besar Silicon Valley dengan performa tinggi yang dapat diakses secara gratis oleh pengembang.",
-      "takeaways": [
-        "Model open-source baru dari China menunjukkan kemajuan pesat dalam penelitian AI.",
-        "Perusahaan-perusahaan Silicon Valley menghadapi tekanan kompetitif yang lebih besar.",
-        "Aksesbilitas model ini mempercepat inovasi global di tingkat pengembang."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Terapi Gen CRISPR Pertama untuk Penyakit Genetik Langka Disetujui",
-      "original_title": "First CRISPR Gene Therapy for Rare Genetic Disorder Approved by FDA",
-      "url": "https://example.com/crispr-approval",
-      "source": "Nature Biotechnology",
-      "published_date": "2026-12-29",
-      "summary": "FDA secara resmi menyetujui terapi pengeditan gen berbasis CRISPR untuk mengobati kelainan genetik langka yang merusak sel saraf. Keputusan bersejarah ini membuka jalan bagi penyembuhan penyakit genetik kronis lainnya yang sebelumnya tidak dapat disembuhkan.",
-      "takeaways": [
-        "FDA memberikan persetujuan untuk terapi berbasis CRISPR pertama yang menyasar penyakit sel saraf.",
-        "Teknologi pengeditan gen terbukti aman dan efektif dalam uji klinis fase akhir.",
-        "Persetujuan ini menandai era baru dalam kedokteran presisi dan terapi genetik."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Ilmuwan Ciptakan Jaringan Otak Hibrida Menggunakan Chip Silikon dan Sel Saraf",
-      "original_title": "Scientists Create Hybrid Brain Network Using Silicon Chips and Neurons",
-      "url": "https://example.com/hybrid-brain",
-      "source": "Science Daily",
-      "published_date": "2026-12-29",
-      "summary": "Tim peneliti gabungan berhasil menghubungkan sel saraf biologis hidup dengan chip silikon komputer menggunakan antarmuka bio-elektronik baru. Teknologi ini berpotensi digunakan untuk memulihkan fungsi sensorik pasien lumpuh serta mempercepat komputasi neuromorfik.",
-      "takeaways": [
-        "Integrasi sel saraf hidup dengan silikon membuka jalan bagi komputer biologis.",
-        "Sistem bio-elektronik ini bekerja dengan mentransmisikan sinyal listrik dua arah secara real-time.",
-        "Aplikasi masa depan berfokus pada prostetik canggih dan pemulihan cedera sumsum tulang belakang."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Google Meluncurkan Gemini Pro Terbaru dengan Konteks Window Lebih Besar",
-      "original_title": "Google Launches Upgraded Gemini Pro with Larger Context Window",
-      "url": "https://example.com/gemini-pro-update",
-      "source": "TechCrunch",
-      "published_date": "2026-12-29",
-      "summary": "Google resmi merilis pembaruan untuk model Gemini Pro yang kini mendukung pemrosesan dokumen panjang hingga jutaan token secara bersamaan. Pembaruan ini secara dramatis meningkatkan akurasi dalam menganalisis kode pemrograman kompleks dan laporan keuangan panjang.",
-      "takeaways": [
-        "Context window Gemini Pro diperluas untuk mendukung analisis data skala besar.",
-        "Peningkatan efisiensi waktu pemrosesan dokumen teks dan video berdurasi panjang.",
-        "Fitur baru ini mempermudah developer dalam membangun aplikasi AI tingkat enterprise."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Sekuens Genom Lengkap Membuka Rahasia Evolusi Tanaman Padi Purba",
-      "original_title": "Full Genome Sequencing Unlocks Secrets of Ancient Rice Evolution",
-      "url": "https://example.com/rice-genome",
-      "source": "Genomics Journal",
-      "published_date": "2026-12-29",
-      "summary": "Para peneliti genetika berhasil memetakan sekuens genom lengkap dari sampel padi purba berusia 3.000 tahun yang ditemukan di situs arkeologi. Data genetik ini mengungkap bagaimana nenek moyang kita melakukan seleksi tanaman terhadap kekeringan dan hama.",
-      "takeaways": [
-        "Pemetaan genom padi purba memberikan wawasan tentang adaptasi iklim masa lalu.",
-        "Ditemukan gen ketahanan kekeringan spesifik yang hilang dalam varietas padi modern.",
-        "Penemuan ini dapat membantu insinyur pertanian menciptakan padi modern yang lebih tangguh."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Superkomputer Masa Depan: Eksperimen Komputasi Kuantum Skala Besar Berhasil",
-      "original_title": "Future Supercomputing: Large-scale Quantum Computing Experiment Succeeds",
-      "url": "https://example.com/quantum-success",
-      "source": "MIT Technology Review",
-      "published_date": "2026-12-29",
-      "summary": "Fisikawan berhasil menjalankan algoritma koreksi kesalahan kuantum yang stabil pada sistem 100-qubit untuk pertama kalinya. Hasil ini menunjukkan bahwa komputer kuantum komersial yang bebas dari error tingkat tinggi kini semakin dekat menjadi kenyataan.",
-      "takeaways": [
-        "Algoritma koreksi kesalahan kuantum berhasil menstabilkan sistem qubit dari gangguan luar.",
-        "Sistem 100-qubit mampu memecahkan kalkulasi kimia kompleks dalam hitungan detik.",
-        "Langkah krusial menuju komputer kuantum skala industri yang andal."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "AI Deteksi Dini Kanker Paru Melalui Pemindaian X-ray Biasa",
-      "original_title": "AI Detects Early-Stage Lung Cancer Using Standard Chest X-rays",
-      "url": "https://example.com/ai-lung-cancer",
-      "source": "The Lancet Digital Health",
-      "published_date": "2026-12-29",
-      "summary": "Sebuah sistem kecerdasan buatan baru yang dilatih pada jutaan radiografi dada mampu mendeteksi tanda-tanda awal kanker paru dengan akurasi 94%. Sistem ini dapat mendeteksi nodul kecil yang sering terlewatkan oleh radiolog manusia pada pemeriksaan rutin.",
-      "takeaways": [
-        "Sistem AI melampaui rata-rata akurasi deteksi radiolog manusia dalam skrining awal.",
-        "Meningkatkan peluang kesembuhan pasien secara dramatis melalui penanganan dini.",
-        "Akan diintegrasikan ke klinik-klinik dengan sumber daya medis terbatas."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Teknologi DNA Kuno Ungkap Pola Migrasi Manusia Pertama ke Amerika",
-      "original_title": "Ancient DNA Technology Reveals Migration Patterns of First Americans",
-      "url": "https://example.com/ancient-dna-america",
-      "source": "Science Magazine",
-      "published_date": "2026-12-29",
-      "summary": "Studi terhadap sisa-sisa DNA kuno berusia 12.000 tahun menunjukkan bahwa pemukim pertama Amerika bermigrasi dalam beberapa gelombang yang berbeda secara genetik. Analisis ini meluruskan teori migrasi tunggal yang selama ini diyakini oleh para arkeolog.",
-      "takeaways": [
-        "Analisis genom kuno membuktikan adanya rute migrasi maritim di samping jembatan darat Beringia.",
-        "Hubungan genetik terdeteksi antara populasi Siberia kuno dan suku asli Amerika Utara.",
-        "Mengubah narasi sejarah prasejarah benua Amerika secara signifikan."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Baterai Garam Baru Menawarkan Alternatif Murah untuk Penyimpanan Energi Hijau",
-      "original_title": "New Sodium-ion Battery Offers Cheap Alternative for Green Energy Storage",
-      "url": "https://example.com/sodium-battery",
-      "source": "Bloomberg Green",
-      "published_date": "2026-12-29",
-      "summary": "Para peneliti berhasil mengembangkan baterai sodium-ion (garam) berkapasitas tinggi dengan siklus hidup yang menyamai baterai lithium-ion. Karena sodium sangat melimpah dan murah, teknologi ini dapat mempercepat transisi ke penyimpanan energi surya dan angin skala besar.",
-      "takeaways": [
-        "Baterai berbasis garam menawarkan biaya produksi 40% lebih murah dibanding lithium.",
-        "Memiliki keamanan termal yang sangat baik dan ramah lingkungan untuk didaur ulang.",
-        "Solusi ideal untuk penyimpanan energi stasioner pada jaringan listrik kota."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Perkembangan Pengkodean Musik Otomatis Menggunakan LLM Khusus Nada",
-      "original_title": "Advancement in Automatic Music Generation Using Pitch-Specific LLMs",
-      "url": "https://example.com/music-llm",
-      "source": "Wired",
-      "published_date": "2026-12-29",
-      "summary": "Model bahasa besar (LLM) terbaru yang dikonfigurasi khusus untuk memahami teori musik dapat menghasilkan aransemen orkestra lengkap secara instan berdasarkan deskripsi teks. Model ini memahami harmoni dan transisi instrumen secara organik layaknya komposer profesional.",
-      "takeaways": [
-        "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
-        "Mampu menghasilkan file MIDI multi-instrumen yang dapat diedit secara profesional.",
-        "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
-      ],
-      "category": "Artificial Intelligence"
     },
     {
       "title": "Bos AI Metaebut Manusia Sebagai 'Spesies Lemah' yang Akan Digantikan Kecerdasan Buatan",
@@ -1765,118 +1765,6 @@
         "Kesaksian ini menekankan keterkaitan erat antara raksasa teknologi dan kebijakan luar negeri."
       ],
       "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Konvergensi Genomik, Patologi, dan AI Ubah Wajah Pengobatan Kanker Presisi",
-      "original_title": "Genomics, pathology and AI converge to redefine precision oncology",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEhIZUxSbEU2clRIZkJjOWJNSnpuMVJXNk5MeWRGV1ZRc1AtZkJKRENlSDF5eUdwb3dUazNlYlFjUDREeE9vWWY1VU5WV0xXWGlSbjdFVmJXSFhuTEhDRkl4XzctMHFsTDlqeTc1LVIzeWZZN182bmg2MXVkUnVqVXlCRmFBWnBSMWE1MHZjRDl3dVZUX3JiTC1OZFNOZEw0MVkwbGhfYmRLR0k?oc=5",
-      "source": "BioSpace",
-      "published_date": "2026-11-30",
-      "summary": "Penggabungan analisis genomik, patologi digital, dan kecerdasan buatan membuka era baru dalam perawatan kanker yang lebih terpersonalisasi. Pendekatan terpadu ini memungkinkan dokter mengidentifikasi varian genetik spesifik dan memprediksi respons terapi pasien secara lebih akurat. Hal ini menjadi langkah besar menuju efektivitas pengobatan kanker yang lebih tinggi dengan efek samping minimal.",
-      "takeaways": [
-        "Integrasi genomik dan AI mempercepat penemuan biomarker kanker spesifik.",
-        "Diagnosis patologi berbasis AI meningkatkan akurasi dan kecepatan analisis jaringan medis.",
-        "Onkologi presisi memungkinkan terapi medis disesuaikan secara personal bagi setiap pasien."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Uji Realita Penemuan Obat Berbasis AI Melalui Kompetisi Global",
-      "original_title": "Competitions Give AI Drug Discovery a Reality Check",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5",
-      "source": "The Scientist",
-      "published_date": "2026-11-30",
-      "summary": "Kompetisi sains terbuka kini menjadi tolok ukur nyata untuk menguji sejauh mana model AI dapat membantu penemuan obat baru. Meskipun AI mampu mempercepat prediksi struktur molekul, validasi laboratorium tetap menjadi tahap kritis yang menentukan. Evaluasi objektif ini membantu memilah metode komputasi yang benar-benar efektif di dunia medis nyata.",
-      "takeaways": [
-        "Kompetisi sains mengungkap kesenjangan antara prediksi simulasi AI dan hasil laboratorium riil.",
-        "Validasi eksperimental tetap menjadi kunci penting dalam pengembangan obat berbasis AI.",
-        "Evaluasi transparan membantu memfokuskan riset pada algoritma yang paling tepercaya."
-      ],
-      "category": "Genom & Biotek"
-    },
-    {
-      "title": "Model AI Mampu Prediksi Risiko Penyakit Hanya dari Bentuk Tubuh Pasien",
-      "original_title": "AI model predicts disease risk using only a patient’s body shape",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeElPYzVHNjltcGNEYkZpVWNFZU5PWGRCZ19FMm1jSGNqVlFRR0hSTjliVHpOZWplT0JGQUFnbTY5TjNEQm95VVNMcUR0c0E2QjZwU2taUGFibDAxUlpsLXE3TVU0Y2IyTU85Y2pKSmVnc1Z6cFRWUUpYWnhiR3NTS3IzRFVQeUF1Sk1IRWxRamYxdjZ3ZmxhMmttcTVvXzl0S1NJdU5CVEc0a2hhWE55WVBUV2IxblNzblJMOXQzZw?oc=5",
-      "source": "Radiology Business",
-      "published_date": "2026-11-30",
-      "summary": "Para peneliti telah mengembangkan model kecerdasan buatan yang mampu mengestimasi risiko berbagai penyakit kronis hanya dengan menganalisis citra bentuk tubuh pasien. Teknologi ini memanfaatkan pembelajaran mendalam untuk menemukan pola pemetaan anatomis yang berkorelasi dengan kondisi kesehatan tertentu. Pendekatan non-invasif ini berpotensi menjadi alat pemindaian awal yang cepat dan terjangkau di fasilitas kesehatan.",
-      "takeaways": [
-        "AI memanfaatkan analisis citra bentuk tubuh untuk memprediksi potensi risiko penyakit kronis.",
-        "Metode skrining non-invasif ini dapat mempermudah deteksi dini kesehatan masyarakat.",
-        "Pola anatomis luar kini dapat dihubungkan dengan risiko penyakit internal secara akurat."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Setelah Mengguncang Dunia Matematika, Bisakah AI Mengubah Fisika?",
-      "original_title": "A.I. Has Upended Math. Is Physics Next?",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5",
-      "source": "The New York Times",
-      "published_date": "2026-11-30",
-      "summary": "Keberhasilan AI dalam memecahkan teorem matematika rumit memicu diskusi mendalam tentang peran teknologi ini dalam ilmu fisika dasar. Para fisikawan mulai menggunakan algoritma AI untuk merumuskan hipotesis baru dan menganalisis fenomena kuantum yang kompleks. Transisi ini menandai pergeseran paradigma di mana AI bukan sekadar alat komputasi, melainkan mitra dalam penemuan ilmiah.",
-      "takeaways": [
-        "Kecerdasan buatan mulai membantu fisikawan merumuskan teori dan simulasi kuantum kompleks.",
-        "Eksplorasi matematika berbasis AI membuka jalan bagi terobosan baru dalam fisika teoritis.",
-        "Peran AI bertransformasi dari alat analisis data menjadi agen penemuan ilmiah mandiri."
-      ],
-      "category": "Sains & Teknologi"
-    },
-    {
-      "title": "Google Ungkap Kemampuan Self-Improvement Jadi Pendorong Utama Kemajuan AI",
-      "original_title": "Google Says Self-Improvement Driving AI Advances",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzJVN1VuNHhxM3ZzUEloTVVabmpjNG1FU0hiekFMVWxpSjVrV0hJMjhkaGdBVkZkYzVyeERNeE9ZX09lMkNZVXg3T1dTOHJmVzhRLURrc21fb1JUMWFBOWhXSi1SN2V5aktiNkZJNlRtODNTS1NtLTFPOU81SUJVeTVwWld3blMtdGU1Y1dLNVVSZGlfaE8xRm91VHp5cHpPd0ZUdVlCdm1UQQ?oc=5",
-      "source": "PYMNTS.com",
-      "published_date": "2026-11-30",
-      "summary": "Google mengemukakan bahwa proses di mana model AI dapat mengevaluasi dan memperbaiki kinerjanya sendiri menjadi kunci akselerasi kecerdasan buatan generasi berikutnya. Teknik pembelajaran mandiri ini meminimalkan ketergantungan pada anotasidata manual oleh manusia. Hasilnya adalah pengembangan model yang lebih adaptif, efisien, dan mampu menyelesaikan tugas penalaran tingkat tinggi.",
-      "takeaways": [
-        "Kemampuan perbaikan mandiri (self-improvement) mengurangi ketergantungan AI pada intervensi manusia.",
-        "Proses iteratif otomatis mempercepat pengembangan algoritma penalaran kompleks.",
-        "Teknologi ini membuka jalan menuju sistem AI yang lebih mandiri dan hemat sumber daya."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Anthropic Incar Pusat Data AI Terbesar di Asia yang Berada di Korea Selatan",
-      "original_title": "Anthropic zeroes in on Asia’s largest AI data center in South Korea",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5",
-      "source": "KED Global",
-      "published_date": "2026-11-30",
-      "summary": "Perusahaan pengembang AI Anthropic menargetkan kerja sama dengan pusat data AI terbesar di Asia yang berlokasi di Korea Selatan untuk memperluas infrastruktur komputasinya. Langkah strategis ini bertujuan mendukung kebutuhan pemrosesan data yang melonjak seiring adopsi AI di wilayah Asia-Pasifik. Kemitraan ini memperkuat posisi Korea Selatan sebagai hub infrastruktur komputasi global.",
-      "takeaways": [
-        "Ekspansi Anthropic ke Korea Selatan menyoroti pentingnya infrastruktur data regional di Asia.",
-        "Pusat data berkapasitas tinggi menjadi fondasi vital untuk pengoperasian model AI generasi baru.",
-        "Korea Selatan semakin mengukuhkan posisinya sebagai hub teknologi komputasi awan global."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Tata Kelola AI di PBB: Mampukah Regulasi Global Mengimbangi Perkembangan AI?",
-      "original_title": "Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGlVbVdZb3BtMUVCUldpZ0pSOVN4czFDeWIyeXBmTTJvOUtqYXVfcXJDSnBWbHptZGg0aDQ4Qk0wOG5kZ29nMU5PcFhRelozZmpjeFBrUFJYazBjVlRCblpjcnRhUGE5V2NwTjdBSkJfZDQ1QzNSTGpMbVp4eUpLQ29zS3BpNHR4blhlSTVpaFloRm5MSUVJVkJJTkVwY2lhbE5sd2dDZWU0SGV1SEpROU14SkVEanJTQnc?oc=5",
-      "source": "Inter Press Service",
-      "published_date": "2026-11-30",
-      "summary": "Perserikatan Bangsa-Bangsa (PBB) menyoroti urgensi pembentukan kerangka kerja regulasi internasional untuk mengendalikan pesatnya perkembangan kecerdasan buatan. Tantangan utama yang dihadapi adalah menyelaraskan aturan global tanpa menghambat inovasi teknologi yang bermanfaat. Langkah ini krusial untuk mencegah risiko eksistensial dan penyalahgunaan AI di tingkat global.",
-      "takeaways": [
-        "PBB mendorong pembentukan regulasi internasional untuk memitigasi risiko keamanan AI global.",
-        "Tantangan utama adalah menciptakan pedoman etis yang tidak membatasi potensi positif teknologi.",
-        "Kerja sama lintas negara diperlukan untuk memastikan tata kelola AI yang inklusif dan adil."
-      ],
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Arsitektur Jaringan Listrik dan Tata Kelola Data Batasi Model Prediksi AI",
-      "original_title": "National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNklTUnpJSXZ6SHR6YzNHZ3hkanN6MC1HVU5DZHpzcFdSb3ZZVURoRlc2LWxJVkJZNEp0bFFXcDVpRnJiOXNzOFdZUWJFRkJaRE14SVVxMDh0MlpPanlLSjVQT2Z2LTNEZzViQ1VVVk1KU3gwMWViWUp6WVczLUZUdmZWbXpWbHFqRDBIVmwzSnBiNTlBUW9DcldGY2lEWEZIeGtKcU9oTy1ERjJJd2JmOXNySEZmaEhJeGNmR2RWSTBkTkYwYXdITkxJODRaQQ?oc=5",
-      "source": "Bioengineer.org",
-      "published_date": "2026-11-30",
-      "summary": "Studi terbaru menunjukkan bahwa efektivitas model AI dalam memprediksi konsumsi listrik sangat bergantung pada arsitektur jaringan nasional dan kualitas tata kelola data. Keterbatasan infrastruktur fisik dan fragmentasi data dapat mengurangi akurasi estimasi energi yang dihasilkan oleh sistem AI. Penelitian ini menekankan pentingnya modernisasi jaringan dan integrasi data secara holistik.",
-      "takeaways": [
-        "Akurasi prediksi AI terhadap kebutuhan energi sangat terikat pada tata kelola data dan infrastruktur fisik.",
-        "Modernisasi jaringan listrik diperlukan agar integrasi solusi pintar AI beroperasi optimal.",
-        "Standardisasi data energi menjadi faktor penentu suksesnya efisiensi manajemen daya."
-      ],
-      "category": "Sains & Teknologi"
     }
   ]
 }
