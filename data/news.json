@@ -1,7 +1,49 @@
 {
-  "last_updated": "2026-12-31T05:35:45.976215+00:00",
-  "total_articles": 126,
+  "last_updated": "2027-01-01T05:56:06.937136+00:00",
+  "total_articles": 136,
   "articles": [
+    {
+      "title": "ZeroTrain.ai Perkenalkan Pendekatan Baru AI: Mengompilasi Model Tanpa Pelatihan Tradisional",
+      "original_title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcVIybkpTa0hJazQ2VTdhVGpYd1poYzg0QXlZeHFac1llOHdtUmhueVFGdjFIQUI4dEpJWGRoR19CUWpHVkJockZLUEdfNGVHUkcweVNlRnhYTVo4VUtub3FtZXJIVEc3NVd2ZXJMYWVnLUVmeGlHOGdOTjliLWgyNXVvWXoxRXlKY3ctSmg1amk2SG9GeWpSOWNHeTVzbUV6NDdMSzFxUTVJYjRuaDF4U0ozWl96MUdyNHV0cTIyVURmTjJEWXRmZ0FrMHJLWkJ2enF3N2p0SzZhSFIzQlY0LUVmeGQyWmpYbEFuOU9idWRCQ2tuQWpPbDJVZw?oc=5",
+      "source": "The Des Moines Register",
+      "published_date": "2027-01-01",
+      "summary": "ZeroTrain.ai meluncurkan terobosan baru dalam komputasi AI dengan mengompilasi model secara langsung ketimbang melakukan proses pelatihan yang memakan banyak daya dan waktu. Pendekatan ini berpotensi memangkas biaya komputasi secara signifikan dan mempercepat komersialisasi AI. Metode ini menawarkan paradigma baru dalam efisiensi pengembangan kecerdasan buatan.",
+      "takeaways": [
+        "Teknik kompilasi model AI menawarkan alternatif dari proses training yang memakan waktu dan daya tinggi.",
+        "Berpotensi menghemat konsumsi energi dan biaya infrastruktur pengembangan AI.",
+        "Membuka peluang baru bagi startup dan peneliti untuk memproduksi model AI berkinerja tinggi secara efisien."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Kepala AI Meta Minta Maaf Atas Komentar Terkait AI dan Tenaga Kerja Manusia",
+      "original_title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
+      "source": "The New York Times",
+      "published_date": "2027-01-01",
+      "summary": "Pimpinan divisi AI di Meta menyampaikan permohonan maaf kepada rekan-rekannya setelah melontarkan pernyataan kontroversial mengenai dampak AI pada tenaga kerja manusia. Isu pergeseran pekerjaan akibat otomatisasi AI menjadi topik sensitif baik secara internal perusahaan maupun publik. Peristiwa ini menyoroti ketegangan etis dan dampak sosial dari pengadopsian AI berskala besar.",
+      "takeaways": [
+        "Pernyataan petinggi raksasa teknologi memicu kembali perdebatan mengenai AI yang menggantikan pekerja manusia.",
+        "Perusahaan teknologi besar menghadapi tantangan etika dan komunikasi internal seiring pesatnya perkembangan AI.",
+        "Isu perlindungan tenaga kerja manusia di era AI menjadi perhatian utama publik dan korporasi."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Demokrasi di Era AI: Menjaga Tata Kelola Pemerintahan Tetap di Tangan Manusia",
+      "original_title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
+      "source": "The Fulcrum",
+      "published_date": "2027-01-01",
+      "summary": "Analisis mengenai bagaimana penetrasi kecerdasan buatan dalam pembuatan keputusan politik dan publik berpotensi mengikis prinsip-prinsip demokrasi dasar. Pakar menegaskan pentingnya mempertahankan kendali manusia atas algoritma pengambilan keputusan politik. Pembatasan dan transparansi algoritma menjadi kunci dalam menjaga nilai-nilai kebebasan publik.",
+      "takeaways": [
+        "Terdapat kekhawatiran kecerdasan buatan memengaruhi proses politik dan opini publik secara tak terarah.",
+        "Pentingnya transparansi dan pengawasan ketat agar keputusan pemerintah tidak diserahkan sepenuhnya pada AI.",
+        "Diperlukan pembaharuan etika politik guna melindungi nilai demokrasi di era digital."
+      ],
+      "category": "Artificial Intelligence"
+    },
     {
       "title": "Terobosan Baru: Model AI Terbuka China Saingi Raksasa Silicon Valley",
       "original_title": "Another powerful new artificial intelligence model from China took the US tech industry by surprise",
@@ -139,6 +181,104 @@
         "LLM musik baru menghasilkan musik dengan pemahaman struktural harmoni yang mendalam.",
         "Mampu menghasilkan file MIDI multi-instrumen yang dapat diedit secara profesional.",
         "Membuka perdebatan baru mengenai hak cipta karya seni yang dihasilkan oleh kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pendekatan Berbasis AI Buka Potensi Magnet Lebih Kuat untuk Energi Fusi",
+      "original_title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5",
+      "source": "MIT News",
+      "published_date": "2026-12-31",
+      "summary": "Peneliti memanfaatkan kecerdasan buatan untuk merancang dan mengoptimalkan magnet berkekuatan tinggi yang krusial bagi reaktor fusi nuklir. Pendekatan ini berpotensi mempercepat terwujudnya sumber energi bersih yang hampir tak terbatas. Inovasi ini menjembatani sains material dan AI dalam mengatasi kendala teknis energi fusi.",
+      "takeaways": [
+        "Penggunaan AI mempercepat desain dan pengembangan magnet superkonduktor untuk energi fusi.",
+        "Inovasi ini berpotensi meningkatkan efisiensi dan kestabilan reaksi fusi nuklir.",
+        "Menunjukkan peran penting kecerdasan buatan dalam memecahkan krisis energi global."
+      ],
+      "category": "Sains & Teknologi"
+    },
+    {
+      "title": "Peringatan Langka NSA: Ancaman AI Terhadap Keamanan Digital Mulai Meningkat",
+      "original_title": "NSA issues rare public warning on AI's threat to digital security",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
+      "source": "PBS",
+      "published_date": "2026-12-31",
+      "summary": "Badan Keamanan Nasional Amerika Serikat (NSA) mengeluarkan peringatan publik mengenai risiko kecerdasan buatan dalam mempercanggih serangan siber dan ancaman digital. Penyalahgunaan AI oleh peretas dan aktor berbahaya diprediksi dapat menembus sistem pertahanan siber tradisional. NSA mengimbau penguatan infrastruktur dan regulasi perlindungan data yang lebih ketat.",
+      "takeaways": [
+        "NSA memperingatkan potensi penggunaan AI oleh peretas untuk mengeksekusi serangan siber yang kompleks.",
+        "Ancaman keamanan digital bergeser seiring makin mudahnya akses ke teknologi AI generatif.",
+        "Diperlukan penguatan keamanan siber berbasis AI untuk memitigasi potensi serangan otomatis."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Presiden Donald Trump Umumkan Pembentukan Satgas AI 'Super Intelligence Force'",
+      "original_title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force",
+      "url": "https://news.google.com/rss/articles/CBMilwdBVV95cUxPc0NlTDZrb3pfdGU0SVhSOEZmWmZUTnktS2dPUXhvMER6R1FPcEJBdFN6LWxzZk1xam5Od3JtTmtZVTNWc0pSTjJKZFhnOUtyN3lhNDRJaGp5MWZ0cGhwc2VQbGNaa3I1Sks4cHN2MXlMV1VHTERIRFd6RVJQek56bXc3dmhpZloxWnQzMG5RN2JXOUlzM1VncUJuT3VGZ1gtWS1MemU0QkxrOVNkNDBjY2pscW83NHZHeVNwUi1DRVN2Q2ROZ0FLVm9RRUpYQ1Q0ZHh1cUJzb3h0UXZQYkZjRzY0bEFLTHhiX0YxRkdobDFsOHRjRlZHSTZfRFg1YzVYYldBQ1FZYXFlaWZMdWFKNlAwMnI3bzhiaF9iLTdkNHlkc2hqb1docmhva3A5Yk13X1VRM29Ja244WTQ4eFlHU19SS2QxQWxMVWxvT0VMTzlXdmNSQ3ZyekNhUlJxYnBNaUFrZ09SUndqOU1sMzlWVkpfV0xTRXNsdndQak95RFZrTm9Ka2dMX2Z4Y2JhYkp1aEY5NDdza0swV1ZnVVNhNGZtOWJlRVExN2p2RjFNU0tkUDg4ai1tODVVT2paNmRMNnB4c1l4NVRTR0lTdk1LRExsVUtxdkxLdHFULXRmRm9rbFAzbS1mNGJhNTBfWUI5S3FKRU5ka1I3MlY2cFphX1dSTnlSTVN3OVAxVHJkU3lBUUpkMG5kZGFvSEs3TkJtLVQwX19ITlRLRG9oMWVfZ2tvOG9zZ3dFbEF3X1hzTkpFdnFXX1Y2U1F2czNiWnFzZ2ZoQVRKTkJkaVJGckRveldvZldEZWE1Tm53QmdvUzhRSWI1UzRaQTVEUk01NFQ4UGU1cmpobzhkckl2NTJsMy05b0NEVEtDSHpCT0JmMVhPR3pRVVlkeVNJQXFsa2JmTC1ua2h5TDlQYWl2SkM1YU94OVZVa28zOS1iQXNFRXp4ZGtlTWgwRzVQVE1GY1NVQmNpd1JBSi1SRTU0c0QyXzlyVUNsbXZkNXhIZ2JhYkIwWUw4aElSZHVMMDV6WjZfRjhGZ0FJTzVRRGRmQ1JNeTFUOEpOVkFXVE9nNUFiblFOWC1vdE9tbF9hVElXUk13RzFsQzFWbmstZUlFSldHeGZZRlJyYnpVdDVtUWpTTFZkYno3Z1BvYW02MFpValhBRUFqNGhTUUFwMy1LcFNQN0JHR3I2Z1VjTWQzS2tyZnFkN0dsLU9B?oc=5",
+      "source": "ABC13 Houston",
+      "published_date": "2026-12-31",
+      "summary": "Presiden AS Donald Trump mengumumkan pembentukan satuan tugas baru bernamakan 'Super Intelligence Force' untuk mempercepat perkembangan kecerdasan buatan nasional. Satgas ini berfokus pada daya saing geopolitik, keamanan nasional, serta kepemimpinan AS dalam teknologi AI. Inisiatif ini menandai langkah strategis pemerintah dalam mengarahkan kebijakan dan regulasi AI.",
+      "takeaways": [
+        "Pemerintah AS membentuk unit khusus guna memperkuat posisi kepemimpinan dalam AI global.",
+        "Fokus utama satgas mencakup integrasi AI dalam pertahanan nasional dan infrastruktur strategis.",
+        "Menunjukkan meningkatnya keterlibatan pemerintah dalam membentuk masa depan teknologi kecerdasan buatan."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "FAA Capai Kesepakatan Kepemilikan Saham di Startup AI Penerbangan Air Space Intelligence",
+      "original_title": "FAA strikes deal for ownership stake in air traffic AI company",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5",
+      "source": "Politico",
+      "published_date": "2026-12-31",
+      "summary": "Badan Penerbangan Federal AS (FAA) mendulang kesepakatan bernilai strategis untuk memiliki saham potensial di startup AI Air Space Intelligence. Kerjasama ini bertujuan modernisasi sistem navigasi dan lalu lintas udara menggunakan kecerdasan buatan. Langkah ini jarang terjadi dan menandakan komitmen pemerintah dalam mengintegrasikan AI langsung ke sektor transportasi udara.",
+      "takeaways": [
+        "FAA mengambil opsi kepemilikan saham pada startup AI demi memodernisasi manajemen lalu lintas udara.",
+        "Integrasi AI diharapkan meningkatkan efisiensi navigasi dan keselamatan penerbangan sipil.",
+        "Kemitraan publik-swasta ini menjadi model baru adopsi AI dalam regulasi publik."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pusat Penipuan di Kamboja Ungkap Peran AI dalam Perdagangan Manusia",
+      "original_title": "Cambodian scam compound exposes AI's role in human trafficking",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalN0ZWFmck5rQ05hODYxaG9TQVRtUkpIR25qZ0xBMkZFREQ0T0VjMUpXUDhLWHMtbGhUazlUUXp3UV81WkYwUDBSVGVYcFNyLUNQR19sTVpOUXRnaWRlc3BpcnJqbW5xWXVFQVhXc1hCZmRBZlVlcERlQnhuczd3aERycnc5dw?oc=5",
+      "source": "The Business Journal",
+      "published_date": "2026-12-31",
+      "summary": "Pengungkapan jaringan penipuan berbasis di Kamboja membeberkan bagaimana teknologi AI dimanfaatkan untuk mengeksploitasi korban perdagangan manusia. Pelaku menggunakan AI generatif dan deepfake untuk memalsukan identitas dan memicu skema penipuan skala global. Temuan ini menegaskan pentingnya penegakan hukum terhadap dampak gelap penyalahgunaan teknologi kecerdasan buatan.",
+      "takeaways": [
+        "Sindikat kejahatan menggunakan AI generatif dan deepfake untuk melancarkan penipuan daring.",
+        "Eksploitasi AI memicu lonjakan kasus penipuan terorganisir yang melibatkan korban perdagangan manusia.",
+        "Diperlukan kolaborasi internasional dalam meregulasi dan memberantas kejahatan siber berbasis AI."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Bagaimana Kecerdasan Buatan Mengubah Cara Kerja Software Engineer",
+      "original_title": "How Artificial Intelligence Changes the Work of Software Engineers",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
+      "source": "infoq.com",
+      "published_date": "2026-12-31",
+      "summary": "Penggunaan alat bantu AI dalam pengodean telah menggeser fokus software engineer dari sekadar menulis kode manual menuju arsitektur dan pembuatan keputusan strategis. Peningkatan produktivitas ini mengubah dinamika kerja pengembang perangkat lunak secara fundamental. Meskipun efisiensi meningkat, tantangan baru seperti kualitas kode dan keamanan tetap menjadi perhatian utama.",
+      "takeaways": [
+        "Alat bantu AI mengubah peran pengembang dari penulisan kode manual ke pengawasan dan arsitektur sistem.",
+        "Produktivitas pengodean meningkat pesat, namun pengujian keandalan dan keamanan tetap krusial.",
+        "Keterampilan teknis baru dibutuhkan oleh engineer untuk berkolaborasi secara efektif dengan AI."
+      ],
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Pelopor AI Peringatkan Bahaya Jika AI Dibiarkan Menghasilkan Uang Secara Mandiri",
+      "original_title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdW1fYkFTQmtPSUZubkRpajVsN2cwWVlteEl6RzA0dDdJZzNnRlVuMmVYTUh3aW44X0xxNXpHVWZpVVdCZW9iNGZ6YTNQZmQ3X0pHRndoSW1JbTdUS0xiZnJKWEgyckpmRjNnWnBiMTFFRkhYdXNacGxoRUxRN2tOSGVoaVdDcW1TVzRuTjVNMUhJV1ZpNnpKWWRLVk94UQ?oc=5",
+      "source": "The Spokesman-Review",
+      "published_date": "2026-12-31",
+      "summary": "Seorang tokoh perintis dalam bidang AI memperingatkan risiko besar jika sistem otonom diizinkan bertransaksi dan menghasilkan keuntungan finansial sendiri. Otonomi finansial AI dinilai dapat memicu ketimpangan ekonomi dan hilangnya kontrol atas tindakan mesin. Para ahli mendesak adanya batas regulasi tegas untuk mencegah AI bertindak sebagai entitas ekonomi mandiri.",
+      "takeaways": [
+        "Otonomi finansial pada agen AI dapat menimbulkan ancaman stabilitas ekonomi yang tak terduga.",
+        "Pakar menyerukan pembatasan ketat agar AI tidak memiliki kebebasan bertransaksi modal sendiri.",
+        "Mengakreditasi AI dengan hak finansial berpotensi menghilangkan kendali manusia terhadap pasar."
       ],
       "category": "Artificial Intelligence"
     },
